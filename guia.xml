@@ -3054,54 +3054,6 @@
   <programme channel="CanalUOL.br@SD" start="20270102023000 +0000" stop="20270102030000 +0000">
     <title>Aventura Fotográfica</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228015300 +0000" stop="20261228031700 +0000">
-    <title>Designer Shit</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228031700 +0000" stop="20261228035300 +0000">
-    <title>The Reality Of Hope</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228035300 +0000" stop="20261228041400 +0000">
-    <title>OH YEAH</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228041400 +0000" stop="20261228045000 +0000">
-    <title>MAMUS</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228045000 +0000" stop="20261228064000 +0000">
-    <title>An Honest Liar</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228064000 +0000" stop="20261228081600 +0000">
-    <title>In The Whale</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228081600 +0000" stop="20261228093200 +0000">
-    <title>Sacred Cod</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228093200 +0000" stop="20261228112000 +0000">
-    <title>40 Watts From Nowhere</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228112000 +0000" stop="20261228132000 +0000">
-    <title>Nothing But A Winner - The Alabama Football Story</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228132000 +0000" stop="20261228153200 +0000">
-    <title>Day by Day: The Rise</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228153200 +0000" stop="20261228180300 +0000">
-    <title>Day by Day: The Dynasty</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228180300 +0000" stop="20261228185200 +0000">
-    <title>Life of the Party</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228185200 +0000" stop="20261228202900 +0000">
-    <title>Homeless</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228202900 +0000" stop="20261228222600 +0000">
-    <title>American Dharma</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228222600 +0000" stop="20261228224500 +0000">
-    <title>Dolphin Lover</title>
-  </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20261228224500 +0000" stop="20261229001700 +0000">
-    <title>Now! More! Yes!</title>
-  </programme>
   <programme channel="DocumentaryPlus.us@US" start="20261229001700 +0000" stop="20261229021000 +0000">
     <title>Still Single</title>
   </programme>
@@ -3264,92 +3216,59 @@
   <programme channel="DocumentaryPlus.us@US" start="20261231184600 +0000" stop="20261231203000 +0000">
     <title>The Last Blockbuster</title>
   </programme>
+  <programme channel="DocumentaryPlus.us@US" start="20261231203000 +0000" stop="20261231222100 +0000">
+    <title>Here's To Life! The Story of the Refreshments</title>
+  </programme>
   <programme channel="DocumentaryPlus.us@US" start="20261231222100 +0000" stop="20270101000900 +0000">
     <title>If These Walls Could Rock</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228010400 +0000" stop="20261228015300 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101000900 +0000" stop="20270101015800 +0000">
+    <title>State of Firsts</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228015300 +0000" stop="20261228024200 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101015800 +0000" stop="20270101033200 +0000">
+    <title>Row Of Life</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228024200 +0000" stop="20261228033000 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101033200 +0000" stop="20270101042300 +0000">
+    <title>Built Different</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228033000 +0000" stop="20261228041900 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101042300 +0000" stop="20270101054700 +0000">
+    <title>Dirty Coin</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228041900 +0000" stop="20261228050800 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101054700 +0000" stop="20270101071800 +0000">
+    <title>The Hunt for Lady Olive &amp; the German Submarine</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228050800 +0000" stop="20261228055700 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101071800 +0000" stop="20270101091400 +0000">
+    <title>Six Inches of Soil</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228055700 +0000" stop="20261228064800 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101091400 +0000" stop="20270101093100 +0000">
+    <title>Silver Rush</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228064800 +0000" stop="20261228073600 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101093100 +0000" stop="20270101112100 +0000">
+    <title>Loch Ness: They Created a Monster</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228073600 +0000" stop="20261228082500 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101112100 +0000" stop="20270101122200 +0000">
+    <title>Ship Life</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228082500 +0000" stop="20261228091300 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101122200 +0000" stop="20270101125000 +0000">
+    <title>A Clawsome Tale</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228091300 +0000" stop="20261228100200 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101125000 +0000" stop="20270101140700 +0000">
+    <title>Vanished: The Heather Elvis Case</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228100200 +0000" stop="20261228105100 +0000">
-    <title>Mysteries Unearthed</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101140700 +0000" stop="20270101145600 +0000">
+    <title>Vanished: The Heather Elvis Case</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228105100 +0000" stop="20261228120100 +0000">
-    <title>Debunking Myths of Spartan Warriors</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101145600 +0000" stop="20270101160500 +0000">
+    <title>Vanished: The Heather Elvis Case</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228120100 +0000" stop="20261228123800 +0000">
-    <title>Google's Most Popular Questions on Ancient Greece</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101160500 +0000" stop="20270101165900 +0000">
+    <title>Lizzie Borden:  The Case Reopened</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228123800 +0000" stop="20261228130800 +0000">
-    <title>Debunking the Myths of the Titanic</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101165900 +0000" stop="20270101204900 +0000">
+    <title>Girl Forgotten:  What Happened to Brianna Wells?</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228130800 +0000" stop="20261228141400 +0000">
-    <title>Titanic: The Final Voyage</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228141400 +0000" stop="20261228151400 +0000">
-    <title>October 1949: Parade Of The Waking Giant</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228151400 +0000" stop="20261228161900 +0000">
-    <title>Unsettled History: America, China and the Tokyo Doolittle Raid</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228161900 +0000" stop="20261228171500 +0000">
-    <title>China's Forgotten War</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228171500 +0000" stop="20261228180900 +0000">
-    <title>Asia's Ancient Civilisations: Kingdoms of the East</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228180900 +0000" stop="20261228190200 +0000">
-    <title>Asia's Ancient Civilisations: Kingdoms of the East</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228190200 +0000" stop="20261228195600 +0000">
-    <title>Asia's Ancient Civilisations: Kingdoms of the East</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228195600 +0000" stop="20261228204800 +0000">
-    <title>Asia's Ancient Civilisations: Kingdoms of the East</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228204800 +0000" stop="20261228211700 +0000">
-    <title>Where Were You?</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228211700 +0000" stop="20261228220100 +0000">
-    <title>Beijing Central Axis</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228220100 +0000" stop="20261228230600 +0000">
-    <title>Shanghai 1937: Where World War II Began</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228230600 +0000" stop="20261228235300 +0000">
-    <title>The Room Where It Happened</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20261228235300 +0000" stop="20261229004300 +0000">
-    <title>The Room Where It Happened</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270101222900 +0000" stop="20270102002000 +0000">
+    <title>Separated</title>
   </programme>
   <programme channel="HistoryHit.uk@SD" start="20261229004300 +0000" stop="20261229011900 +0000">
     <title>Google's Most Popular Questions on Ancient Greece</title>
@@ -3582,6 +3501,9 @@
   <programme channel="HistoryHit.uk@SD" start="20261231172400 +0000" stop="20261231183300 +0000">
     <title>Churchill: The Road to Victory</title>
   </programme>
+  <programme channel="HistoryHit.uk@SD" start="20261231183300 +0000" stop="20261231190100 +0000">
+    <title>Secrets of the Churchill War Rooms</title>
+  </programme>
   <programme channel="HistoryHit.uk@SD" start="20261231190100 +0000" stop="20261231200200 +0000">
     <title>World War II In Colour</title>
   </programme>
@@ -3597,119 +3519,86 @@
   <programme channel="HistoryHit.uk@SD" start="20261231230100 +0000" stop="20270101000200 +0000">
     <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227050000 +0000" stop="20261227063000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101000200 +0000" stop="20270101003100 +0000">
+    <title>Where Were You?</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227063000 +0000" stop="20261227070000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101003100 +0000" stop="20270101010000 +0000">
+    <title>Where Were You?</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227070000 +0000" stop="20261227073000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101010000 +0000" stop="20270101015900 +0000">
+    <title>King Arthur - The Legend</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227073000 +0000" stop="20261227080000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101015900 +0000" stop="20270101031200 +0000">
+    <title>Marie Antoinette - The Downfall &amp; Death Of A Queen</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227080000 +0000" stop="20261227083000 +0000">
-    <title>Circa Survivor</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101031200 +0000" stop="20270101034800 +0000">
+    <title>The Road to the Crown - Elizabeth I's Coronation Procession</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227083000 +0000" stop="20261227100000 +0000">
-    <title>3Ice 3-On-3 Hockey</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101034800 +0000" stop="20270101042600 +0000">
+    <title>The Funeral of Queen Elizabeth IIOne Year On: Key Moments of the Day</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227100000 +0000" stop="20261227110000 +0000">
-    <title>International Sumo League</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101042600 +0000" stop="20270101045500 +0000">
+    <title>Where Were You?</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227110000 +0000" stop="20261227123000 +0000">
-    <title>Pickleball</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101045500 +0000" stop="20270101052400 +0000">
+    <title>Where Were You?</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227123000 +0000" stop="20261227130000 +0000">
-    <title>Pros vs. 5.0s</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101052400 +0000" stop="20270101063400 +0000">
+    <title>Churchill: The Road to Victory</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227130000 +0000" stop="20261227133000 +0000">
-    <title>Pickleball Academy with Zane Navratil</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101063400 +0000" stop="20270101070100 +0000">
+    <title>Secrets of the Churchill War Rooms</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227133000 +0000" stop="20261227140000 +0000">
-    <title>Lie Detector Chess</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101070100 +0000" stop="20270101080200 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227140000 +0000" stop="20261227143000 +0000">
-    <title>Golfing the World</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101080200 +0000" stop="20270101090000 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227143000 +0000" stop="20261227150000 +0000">
-    <title>Charlie Moore: No Offense</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101090000 +0000" stop="20270101100100 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227150000 +0000" stop="20261227153000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101100100 +0000" stop="20270101110200 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227153000 +0000" stop="20261227160000 +0000">
-    <title>PLN Picks</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101110200 +0000" stop="20270101120300 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227160000 +0000" stop="20261227170000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101120300 +0000" stop="20270101130300 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227170000 +0000" stop="20261227173000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101130300 +0000" stop="20270101140400 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227173000 +0000" stop="20261227180000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101140400 +0000" stop="20270101150400 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227180000 +0000" stop="20261227183000 +0000">
-    <title>Brewskee-Ball: Legends of the Lane</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101150400 +0000" stop="20270101160400 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227183000 +0000" stop="20261227190000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101160400 +0000" stop="20270101170400 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227190000 +0000" stop="20261227193000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101170400 +0000" stop="20270101180400 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227193000 +0000" stop="20261227200000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101180400 +0000" stop="20270101190400 +0000">
+    <title>World War II In Colour</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227200000 +0000" stop="20261227203000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101200400 +0000" stop="20270101205700 +0000">
+    <title>1945</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227203000 +0000" stop="20261227210000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101205700 +0000" stop="20270101214900 +0000">
+    <title>1945</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227210000 +0000" stop="20261227213000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101214900 +0000" stop="20270101224300 +0000">
+    <title>1945</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227213000 +0000" stop="20261227230000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101224300 +0000" stop="20270101233500 +0000">
+    <title>1945</title>
   </programme>
-  <programme channel="GamePlus.ca@SD" start="20261227230000 +0000" stop="20261228000000 +0000">
-    <title>Major League Table Tennis</title>
-  </programme>
-  <programme channel="GamePlus.ca@SD" start="20261228000000 +0000" stop="20261228003000 +0000">
-    <title>The Mix</title>
-  </programme>
-  <programme channel="GamePlus.ca@SD" start="20261228003000 +0000" stop="20261228010000 +0000">
-    <title>PLN Picks</title>
-  </programme>
-  <programme channel="GamePlus.ca@SD" start="20261228010000 +0000" stop="20261228020000 +0000">
-    <title>The Mix</title>
-  </programme>
-  <programme channel="GamePlus.ca@SD" start="20261228020000 +0000" stop="20261228023000 +0000">
-    <title>The Mix</title>
-  </programme>
-  <programme channel="GamePlus.ca@SD" start="20261228023000 +0000" stop="20261228030000 +0000">
-    <title>The Mix</title>
-  </programme>
-  <programme channel="GamePlus.ca@SD" start="20261228030000 +0000" stop="20261228033000 +0000">
-    <title>Brewskee-Ball: Legends of the Lane</title>
-  </programme>
-  <programme channel="GamePlus.ca@SD" start="20261228033000 +0000" stop="20261228040000 +0000">
-    <title>The Mix</title>
-  </programme>
-  <programme channel="GamePlus.ca@SD" start="20261228040000 +0000" stop="20261228043000 +0000">
-    <title>The Mix</title>
-  </programme>
-  <programme channel="GamePlus.ca@SD" start="20261228043000 +0000" stop="20261228050000 +0000">
-    <title>The Mix</title>
-  </programme>
-  <programme channel="GamePlus.ca@SD" start="20261228050000 +0000" stop="20261228053000 +0000">
-    <title>The Mix</title>
-  </programme>
-  <programme channel="GamePlus.ca@SD" start="20261228053000 +0000" stop="20261228060000 +0000">
-    <title>The Mix</title>
+  <programme channel="HistoryHit.uk@SD" start="20270101233500 +0000" stop="20270102002800 +0000">
+    <title>1945</title>
   </programme>
   <programme channel="GamePlus.ca@SD" start="20261228060000 +0000" stop="20261228063000 +0000">
     <title>The Mix</title>
@@ -3948,38 +3837,80 @@
   <programme channel="GamePlus.ca@SD" start="20261231053000 +0000" stop="20261231070000 +0000">
     <title>The Pat Mayo Experience</title>
   </programme>
-  <programme channel="GBNews.uk@SD" start="20261227000000 +0000" stop="20261227030000 +0000">
-    <title>The Saturday Five Christmas Special</title>
+  <programme channel="GamePlus.ca@SD" start="20261231070000 +0000" stop="20261231073000 +0000">
+    <title>Circa Survivor</title>
   </programme>
-  <programme channel="GBNews.uk@SD" start="20261227030000 +0000" stop="20261227050000 +0000">
-    <title>Alex Armstrong Tonight</title>
+  <programme channel="GamePlus.ca@SD" start="20261231073000 +0000" stop="20261231080000 +0000">
+    <title>Circa Survivor</title>
   </programme>
-  <programme channel="GBNews.uk@SD" start="20261227050000 +0000" stop="20261227060000 +0000">
-    <title>Alex Armstrong Tonight Late Edition</title>
+  <programme channel="GamePlus.ca@SD" start="20261231080000 +0000" stop="20261231100000 +0000">
+    <title>Chess</title>
   </programme>
-  <programme channel="GBNews.uk@SD" start="20261227060000 +0000" stop="20261227110000 +0000">
-    <title>Christmas Breakfast</title>
+  <programme channel="GamePlus.ca@SD" start="20261231100000 +0000" stop="20261231103000 +0000">
+    <title>League on Lock</title>
   </programme>
-  <programme channel="GBNews.uk@SD" start="20261227110000 +0000" stop="20261227120000 +0000">
-    <title>A Royal Year</title>
+  <programme channel="GamePlus.ca@SD" start="20261231103000 +0000" stop="20261231110000 +0000">
+    <title>Lie Detector Chess</title>
   </programme>
-  <programme channel="GBNews.uk@SD" start="20261227120000 +0000" stop="20261227150000 +0000">
-    <title>The Weekend</title>
+  <programme channel="GamePlus.ca@SD" start="20261231110000 +0000" stop="20261231120000 +0000">
+    <title>Chess Moves</title>
   </programme>
-  <programme channel="GBNews.uk@SD" start="20261227150000 +0000" stop="20261227180000 +0000">
-    <title>Nana Akua</title>
+  <programme channel="GamePlus.ca@SD" start="20261231120000 +0000" stop="20261231123000 +0000">
+    <title>Lie Detector Chess</title>
   </programme>
-  <programme channel="GBNews.uk@SD" start="20261227180000 +0000" stop="20261227190000 +0000">
-    <title>Dewbs &amp; Co Christmas Special</title>
+  <programme channel="GamePlus.ca@SD" start="20261231123000 +0000" stop="20261231130000 +0000">
+    <title>Lie Detector Chess</title>
   </programme>
-  <programme channel="GBNews.uk@SD" start="20261227190000 +0000" stop="20261227210000 +0000">
-    <title>Free Speech Nation</title>
+  <programme channel="GamePlus.ca@SD" start="20261231130000 +0000" stop="20261231150000 +0000">
+    <title>Chess</title>
   </programme>
-  <programme channel="GBNews.uk@SD" start="20261227210000 +0000" stop="20261227230000 +0000">
-    <title>Alex Armstrong Tonight</title>
+  <programme channel="GamePlus.ca@SD" start="20261231150000 +0000" stop="20261231180000 +0000">
+    <title>Live: A Numbers Game</title>
   </programme>
-  <programme channel="GBNews.uk@SD" start="20261227230000 +0000" stop="20261228000000 +0000">
-    <title>Alex Armstrong Tonight Late Edition</title>
+  <programme channel="GamePlus.ca@SD" start="20261231180000 +0000" stop="20261231183000 +0000">
+    <title>Live: VSiN Best Bets</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20261231183000 +0000" stop="20261231190000 +0000">
+    <title>Live: VSiN Best Bets</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20261231190000 +0000" stop="20261231193000 +0000">
+    <title>Live: VSiN Best Bets</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20261231193000 +0000" stop="20261231200000 +0000">
+    <title>Live: VSiN Best Bets</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20261231200000 +0000" stop="20261231203000 +0000">
+    <title>Live: VSiN Best Bets</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20261231203000 +0000" stop="20261231210000 +0000">
+    <title>Live: VSiN Best Bets</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20261231210000 +0000" stop="20261231213000 +0000">
+    <title>Live: VSiN Best Bets</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20261231213000 +0000" stop="20261231220000 +0000">
+    <title>Live: VSiN Best Bets</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20261231220000 +0000" stop="20261231223000 +0000">
+    <title>Circa Survivor</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20261231223000 +0000" stop="20261231230000 +0000">
+    <title>Circa Survivor</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20261231230000 +0000" stop="20270101003000 +0000">
+    <title>Pickleball</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20270101003000 +0000" stop="20270101020000 +0000">
+    <title>Pickleball</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20270101020000 +0000" stop="20270101040000 +0000">
+    <title>Pickleball</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20270101040000 +0000" stop="20270101053000 +0000">
+    <title>Pickleball</title>
+  </programme>
+  <programme channel="GamePlus.ca@SD" start="20270101053000 +0000" stop="20270101070000 +0000">
+    <title>Pickleball</title>
   </programme>
   <programme channel="GBNews.uk@SD" start="20261228000000 +0000" stop="20261228010000 +0000">
     <title>Farage Christmas Special</title>
@@ -4103,5 +4034,44 @@
   </programme>
   <programme channel="GBNews.uk@SD" start="20261230230000 +0000" stop="20261231000000 +0000">
     <title>Patrick Christys Tonight Late Edition</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231000000 +0000" stop="20261231010000 +0000">
+    <title>Dewbs &amp; Co</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231010000 +0000" stop="20261231020000 +0000">
+    <title>GBN Tonight</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231020000 +0000" stop="20261231030000 +0000">
+    <title>Jacob Rees-Mogg's State Of The Nation Replay</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231030000 +0000" stop="20261231050000 +0000">
+    <title>Patrick Christys Tonight</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231050000 +0000" stop="20261231060000 +0000">
+    <title>Patrick Christys Tonight Late...</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231060000 +0000" stop="20261231093000 +0000">
+    <title>Breakfast with Stephen and Ellie</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231093000 +0000" stop="20261231120000 +0000">
+    <title>Britain's Newsroom</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231120000 +0000" stop="20261231150000 +0000">
+    <title>Good Afternoon Britain</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231150000 +0000" stop="20261231180000 +0000">
+    <title>Martin Daubney</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231180000 +0000" stop="20261231190000 +0000">
+    <title>Dewbs &amp; Co</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231190000 +0000" stop="20261231200000 +0000">
+    <title>GBN Tonight</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231200000 +0000" stop="20261231210000 +0000">
+    <title>Jacob Rees-Mogg's State Of The Nation</title>
+  </programme>
+  <programme channel="GBNews.uk@SD" start="20261231210000 +0000" stop="20270101010000 +0000">
+    <title>New Year's Eve Live</title>
   </programme>
 </tv>
