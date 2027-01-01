@@ -1,5 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="kodi-epg-tcl">
+  <channel id="SonyChannel.br@SD">
+    <display-name>Sony Channel</display-name>
+  </channel>
+  <channel id="AXN.br@SD">
+    <display-name>AXN</display-name>
+  </channel>
+  <channel id="History.br@SD">
+    <display-name>History</display-name>
+  </channel>
   <channel id="RecordNews.br@SD">
     <display-name>Record News</display-name>
   </channel>
@@ -27,92 +36,1259 @@
   <channel id="GBNews.uk@SD">
     <display-name>GB News</display-name>
   </channel>
-  <programme channel="RecordNews.br@SD" start="20261231030000 +0000" stop="20261231040000 +0000">
-    <title>Jornal da Record</title>
+  <channel id="CINDIETV.br@HD">
+    <display-name>CINDIE TV</display-name>
+  </channel>
+  <channel id="Totalmusic80s.uk@HD">
+    <display-name>Totalmusic 80s</display-name>
+  </channel>
+  <channel id="Totalmusic2000s.uk@HD">
+    <display-name>Totalmusic 2000s</display-name>
+  </channel>
+  <programme channel="SonyChannel.br@SD" start="20270101025000 +0000" stop="20270101034000 +0000">
+    <title>Shaking The Bar</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231040000 +0000" stop="20261231043000 +0000">
-    <title>Nosso Tempo</title>
+  <programme channel="SonyChannel.br@SD" start="20270101034000 +0000" stop="20270101061500 +0000">
+    <title>Especial - Recarregando para a Ação - Homem-Aranha - Sem para Casa</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231043000 +0000" stop="20261231044000 +0000">
-    <title>Jornal da Record 24h</title>
+  <programme channel="SonyChannel.br@SD" start="20270101061500 +0000" stop="20270101064500 +0000">
+    <title>The Nanny</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231044000 +0000" stop="20261231060000 +0000">
-    <title>Conexão Record News</title>
+  <programme channel="SonyChannel.br@SD" start="20270101064500 +0000" stop="20270101071500 +0000">
+    <title>The Nanny</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231060000 +0000" stop="20261231073000 +0000">
-    <title>Link News</title>
+  <programme channel="SonyChannel.br@SD" start="20270101071500 +0000" stop="20270101074500 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231073000 +0000" stop="20261231083000 +0000">
-    <title>Jornal da Record News</title>
+  <programme channel="SonyChannel.br@SD" start="20270101074500 +0000" stop="20270101081000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231083000 +0000" stop="20261231084500 +0000">
-    <title>Jornal da Record 24h</title>
+  <programme channel="SonyChannel.br@SD" start="20270101081000 +0000" stop="20270101083500 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231084500 +0000" stop="20261231093000 +0000">
-    <title>Record News Rural</title>
+  <programme channel="SonyChannel.br@SD" start="20270101083500 +0000" stop="20270101090000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231093000 +0000" stop="20261231100000 +0000">
-    <title>Nosso Tempo</title>
+  <programme channel="SonyChannel.br@SD" start="20270101090000 +0000" stop="20270101105000 +0000">
+    <title>Especial: Recarregando para a Ação: O Último Caçador de …</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231100000 +0000" stop="20261231101500 +0000">
-    <title>Aldeia News</title>
+  <programme channel="SonyChannel.br@SD" start="20270101105000 +0000" stop="20270101122500 +0000">
+    <title>Especial: Recarregando para a Ação: João e Maria - …</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231101500 +0000" stop="20261231103500 +0000">
-    <title>Visão e Negócios</title>
+  <programme channel="SonyChannel.br@SD" start="20270101122500 +0000" stop="20270101142500 +0000">
+    <title>Especial: Recarregando para a Ação: Prisioneiro de Guerra</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231103500 +0000" stop="20261231111500 +0000">
-    <title>Record News Rural</title>
+  <programme channel="SonyChannel.br@SD" start="20270101142500 +0000" stop="20270101161500 +0000">
+    <title>Especial: Recarregando para a Ação: O Predador</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231111500 +0000" stop="20261231113500 +0000">
-    <title>Inovação e Negócios</title>
+  <programme channel="SonyChannel.br@SD" start="20270101161500 +0000" stop="20270101184500 +0000">
+    <title>Especial Sobrevivendo Ao Primeiro Dia: Jurassic World - Domínio</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231113500 +0000" stop="20261231120000 +0000">
-    <title>Zapping</title>
+  <programme channel="SonyChannel.br@SD" start="20270101184500 +0000" stop="20270101202000 +0000">
+    <title>Especial Sobrevivendo Ao Primeiro Dia: A Caçada (2020)</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231120000 +0000" stop="20261231130000 +0000">
-    <title>Fala Brasil</title>
+  <programme channel="SonyChannel.br@SD" start="20270101202000 +0000" stop="20270101225000 +0000">
+    <title>Especial Sobrevivendo Ao Primeiro Dia: Independence Day</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231130000 +0000" stop="20261231150000 +0000">
-    <title>Alerta Brasil</title>
+  <programme channel="SonyChannel.br@SD" start="20270101225000 +0000" stop="20270102013500 +0000">
+    <title>Especial Sobrevivendo Ao Primeiro Dia: Tróia</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231150000 +0000" stop="20261231153000 +0000">
-    <title>Alerta Brasil</title>
+  <programme channel="SonyChannel.br@SD" start="20270102013500 +0000" stop="20270102032500 +0000">
+    <title>Especial Sobrevivendo Ao Primeiro Dia: Fúria de Titãs</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231153000 +0000" stop="20261231170000 +0000">
-    <title>Conexão Record News</title>
+  <programme channel="SonyChannel.br@SD" start="20270102032500 +0000" stop="20270102055500 +0000">
+    <title>Especial Sobrevivendo Ao Primeiro Dia: Jurassic World - Domínio</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231170000 +0000" stop="20261231183000 +0000">
-    <title>Retrospectiva 2026</title>
+  <programme channel="SonyChannel.br@SD" start="20270102055500 +0000" stop="20270102073000 +0000">
+    <title>Especial: Recarregando para a Ação: A Caçada</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231183000 +0000" stop="20261231191000 +0000">
-    <title>Zapping</title>
+  <programme channel="SonyChannel.br@SD" start="20270102073000 +0000" stop="20270102080000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231191000 +0000" stop="20261231210000 +0000">
-    <title>Link News</title>
+  <programme channel="SonyChannel.br@SD" start="20270102080000 +0000" stop="20270102083000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231210000 +0000" stop="20261231214500 +0000">
-    <title>Link News</title>
+  <programme channel="SonyChannel.br@SD" start="20270102083000 +0000" stop="20270102090000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231214500 +0000" stop="20261231220000 +0000">
-    <title>Esporte Record News</title>
+  <programme channel="SonyChannel.br@SD" start="20270102090000 +0000" stop="20270102093000 +0000">
+    <title>The Nanny</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231220000 +0000" stop="20261231224500 +0000">
-    <title>News 19 Horas</title>
+  <programme channel="SonyChannel.br@SD" start="20270102093000 +0000" stop="20270102100000 +0000">
+    <title>The Nanny</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231224500 +0000" stop="20261231231000 +0000">
-    <title>Elas com a Bola</title>
+  <programme channel="SonyChannel.br@SD" start="20270102100000 +0000" stop="20270102103000 +0000">
+    <title>The Nanny</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20261231231000 +0000" stop="20270101000000 +0000">
-    <title>Jornal da Record</title>
+  <programme channel="SonyChannel.br@SD" start="20270102103000 +0000" stop="20270102110000 +0000">
+    <title>The Nanny</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20270101000000 +0000" stop="20270101010000 +0000">
-    <title>Jornal da Record News</title>
+  <programme channel="SonyChannel.br@SD" start="20270102110000 +0000" stop="20270102113000 +0000">
+    <title>The Nanny</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20270101010000 +0000" stop="20270101013000 +0000">
-    <title>News das 10</title>
+  <programme channel="SonyChannel.br@SD" start="20270102113000 +0000" stop="20270102120000 +0000">
+    <title>The Nanny</title>
   </programme>
-  <programme channel="RecordNews.br@SD" start="20270101013000 +0000" stop="20270101023000 +0000">
-    <title>Retrospectiva 2026</title>
+  <programme channel="SonyChannel.br@SD" start="20270102120000 +0000" stop="20270102123000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270102123000 +0000" stop="20270102130000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270102130000 +0000" stop="20270102133000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270102133000 +0000" stop="20270102140000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270102140000 +0000" stop="20270102143000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270102143000 +0000" stop="20270102150000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270102150000 +0000" stop="20270102153000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270102153000 +0000" stop="20270102160000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270102160000 +0000" stop="20270102175000 +0000">
+    <title>Especial: Recarregando para a Ação: Fúria De Titãs</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270102175000 +0000" stop="20270102202000 +0000">
+    <title>Especial: Recarregando para a Ação: Independence Day</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270102202000 +0000" stop="20270102230500 +0000">
+    <title>Especial: Recarregando para a Ação: Tróia</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270102230500 +0000" stop="20270103012500 +0000">
+    <title>Especial: Recarregando para a Ação: O Protetor</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103012500 +0000" stop="20270103032000 +0000">
+    <title>Especial - Recarregando para a Ação - O Protetor - Capítulo</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103032000 +0000" stop="20270103053500 +0000">
+    <title>Especial: Recarregando para a Ação: John Wick 3 - Parabellum</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103053500 +0000" stop="20270103060500 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103060500 +0000" stop="20270103063500 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103063500 +0000" stop="20270103070500 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103070500 +0000" stop="20270103073000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103073000 +0000" stop="20270103080000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103080000 +0000" stop="20270103083000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103083000 +0000" stop="20270103090000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103090000 +0000" stop="20270103093000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103093000 +0000" stop="20270103100000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103100000 +0000" stop="20270103103000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103103000 +0000" stop="20270103110000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103110000 +0000" stop="20270103113000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103113000 +0000" stop="20270103120000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103120000 +0000" stop="20270103123000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103123000 +0000" stop="20270103130000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103130000 +0000" stop="20270103133000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103133000 +0000" stop="20270103140000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103140000 +0000" stop="20270103143000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103143000 +0000" stop="20270103150000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103150000 +0000" stop="20270103153000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103153000 +0000" stop="20270103160000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103160000 +0000" stop="20270103163000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103163000 +0000" stop="20270103170000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103170000 +0000" stop="20270103190000 +0000">
+    <title>Especial: Recarregando para a Ação: Prisioneiro de Guerra</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103190000 +0000" stop="20270103204500 +0000">
+    <title>Especial: Recarregando para a Ação: Rambo - Programado para Matar</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103204500 +0000" stop="20270103230000 +0000">
+    <title>Especial: Recarregando para a Ação: John Wick 3 - Parabellum</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270103230000 +0000" stop="20270104005500 +0000">
+    <title>Especial - Recarregando para a Ação - O Protetor - Capítulo</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104005500 +0000" stop="20270104033000 +0000">
+    <title>Especial: Recarregando Para a Ação: 007 - Cassino Royale</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104033000 +0000" stop="20270104051500 +0000">
+    <title>Especial: Recarregando para a Ação: Rambo - Programado para Matar</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104051500 +0000" stop="20270104054500 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104054500 +0000" stop="20270104061500 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104061500 +0000" stop="20270104064500 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104064500 +0000" stop="20270104071500 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104071500 +0000" stop="20270104074000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104074000 +0000" stop="20270104080500 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104080500 +0000" stop="20270104083000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104083000 +0000" stop="20270104090000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104090000 +0000" stop="20270104100000 +0000">
+    <title>Bettys Diagnose</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104100000 +0000" stop="20270104110000 +0000">
+    <title>Bettys Diagnose</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104110000 +0000" stop="20270104113000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104113000 +0000" stop="20270104120000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104120000 +0000" stop="20270104123000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104123000 +0000" stop="20270104130000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104130000 +0000" stop="20270104133000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104133000 +0000" stop="20270104140000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104140000 +0000" stop="20270104143000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104143000 +0000" stop="20270104145500 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104145500 +0000" stop="20270104152000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104152000 +0000" stop="20270104172500 +0000">
+    <title>Os Bad Boys</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104172500 +0000" stop="20270104175500 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104175500 +0000" stop="20270104182500 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104182500 +0000" stop="20270104185500 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104185500 +0000" stop="20270104192500 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104192500 +0000" stop="20270104210500 +0000">
+    <title>Segurança de Shopping 2</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104210500 +0000" stop="20270104230000 +0000">
+    <title>O Protetor - Capítulo</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270104230000 +0000" stop="20270105015500 +0000">
+    <title>Segundona Com Tudo: John Wick 4 - Baba Yaga</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105015500 +0000" stop="20270105032000 +0000">
+    <title>O Debate</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105032000 +0000" stop="20270105051000 +0000">
+    <title>Olhar de Anjo</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105051000 +0000" stop="20270105054000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105054000 +0000" stop="20270105061000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105061000 +0000" stop="20270105064000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105064000 +0000" stop="20270105071000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105071000 +0000" stop="20270105074000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105074000 +0000" stop="20270105081000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105081000 +0000" stop="20270105090000 +0000">
+    <title>The Night Shift</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105090000 +0000" stop="20270105100000 +0000">
+    <title>Bettys Diagnose</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105100000 +0000" stop="20270105110000 +0000">
+    <title>Bettys Diagnose</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105110000 +0000" stop="20270105113000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105113000 +0000" stop="20270105120000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105120000 +0000" stop="20270105123000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105123000 +0000" stop="20270105130000 +0000">
+    <title>The Nanny</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105130000 +0000" stop="20270105133000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105133000 +0000" stop="20270105140000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105140000 +0000" stop="20270105143000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105143000 +0000" stop="20270105150000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105150000 +0000" stop="20270105164000 +0000">
+    <title>Segurança de Shopping 2</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105164000 +0000" stop="20270105170500 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105170500 +0000" stop="20270105173000 +0000">
+    <title>Eu, A Patroa e as Crianças</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105173000 +0000" stop="20270105191500 +0000">
+    <title>Arraste-Me para o Inferno</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105191500 +0000" stop="20270105221000 +0000">
+    <title>John Wick 4: Baba Yaga</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105221000 +0000" stop="20270105234500 +0000">
+    <title>João E Maria: Caçadores De Bruxas</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270105234500 +0000" stop="20270106011500 +0000">
+    <title>Hotel Transilvânia 4: Transformonstrão</title>
+  </programme>
+  <programme channel="SonyChannel.br@SD" start="20270106011500 +0000" stop="20270106030000 +0000">
+    <title>O Auto da Boa Mentira</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101011000 +0000" stop="20270101031000 +0000">
+    <title>Bacurau</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101031000 +0000" stop="20270101040000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101040000 +0000" stop="20270101045000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101045000 +0000" stop="20270101054000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101054000 +0000" stop="20270101063000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101063000 +0000" stop="20270101072000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101072000 +0000" stop="20270101081000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101081000 +0000" stop="20270101090000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101090000 +0000" stop="20270101095000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101095000 +0000" stop="20270101104000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101104000 +0000" stop="20270101113000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101113000 +0000" stop="20270101122000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101122000 +0000" stop="20270101131000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101131000 +0000" stop="20270101140000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101140000 +0000" stop="20270101145500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101145500 +0000" stop="20270101155000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101155000 +0000" stop="20270101164500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101164500 +0000" stop="20270101174000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101174000 +0000" stop="20270101183000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101183000 +0000" stop="20270101192000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101192000 +0000" stop="20270101201000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101201000 +0000" stop="20270101210000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101210000 +0000" stop="20270101215000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101215000 +0000" stop="20270101224000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101224000 +0000" stop="20270101233000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270101233000 +0000" stop="20270102002000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102002000 +0000" stop="20270102011000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102011000 +0000" stop="20270102020000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102020000 +0000" stop="20270102025500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102025500 +0000" stop="20270102035000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102035000 +0000" stop="20270102044500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102044500 +0000" stop="20270102054000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102054000 +0000" stop="20270102063000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102063000 +0000" stop="20270102072000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102072000 +0000" stop="20270102081000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102081000 +0000" stop="20270102090000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102090000 +0000" stop="20270102095000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102095000 +0000" stop="20270102104000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102104000 +0000" stop="20270102113000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102113000 +0000" stop="20270102122000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102122000 +0000" stop="20270102131000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102131000 +0000" stop="20270102140000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102140000 +0000" stop="20270102145500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102145500 +0000" stop="20270102155000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102155000 +0000" stop="20270102164500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102164500 +0000" stop="20270102174000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102174000 +0000" stop="20270102183000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102183000 +0000" stop="20270102192000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102192000 +0000" stop="20270102201000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102201000 +0000" stop="20270102210000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102210000 +0000" stop="20270102215000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102215000 +0000" stop="20270102224000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102224000 +0000" stop="20270102233000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270102233000 +0000" stop="20270103002000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103002000 +0000" stop="20270103011000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103011000 +0000" stop="20270103020000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103020000 +0000" stop="20270103025500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103025500 +0000" stop="20270103035000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103035000 +0000" stop="20270103044500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103044500 +0000" stop="20270103054000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103054000 +0000" stop="20270103063000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103063000 +0000" stop="20270103072000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103072000 +0000" stop="20270103081000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103081000 +0000" stop="20270103090000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103090000 +0000" stop="20270103095000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103095000 +0000" stop="20270103104000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103104000 +0000" stop="20270103113000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103113000 +0000" stop="20270103122000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103122000 +0000" stop="20270103131000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103131000 +0000" stop="20270103140000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103140000 +0000" stop="20270103145500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103145500 +0000" stop="20270103155000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103155000 +0000" stop="20270103164500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103164500 +0000" stop="20270103174000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103174000 +0000" stop="20270103183000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103183000 +0000" stop="20270103192000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103192000 +0000" stop="20270103201000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103201000 +0000" stop="20270103210000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103210000 +0000" stop="20270103215000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103215000 +0000" stop="20270103224000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103224000 +0000" stop="20270103233000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270103233000 +0000" stop="20270104002000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104002000 +0000" stop="20270104011000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104011000 +0000" stop="20270104020000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104020000 +0000" stop="20270104025500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104025500 +0000" stop="20270104035000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104035000 +0000" stop="20270104044500 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104044500 +0000" stop="20270104054000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104054000 +0000" stop="20270104063000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104063000 +0000" stop="20270104072000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104072000 +0000" stop="20270104081000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104081000 +0000" stop="20270104090000 +0000">
+    <title>S.W.A.T.</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104090000 +0000" stop="20270104095000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104095000 +0000" stop="20270104104000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104104000 +0000" stop="20270104113000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104113000 +0000" stop="20270104122000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104122000 +0000" stop="20270104131000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104131000 +0000" stop="20270104140000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104140000 +0000" stop="20270104145500 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104145500 +0000" stop="20270104155000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104155000 +0000" stop="20270104164500 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104164500 +0000" stop="20270104174000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104174000 +0000" stop="20270104183000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104183000 +0000" stop="20270104192000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104192000 +0000" stop="20270104201000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104201000 +0000" stop="20270104210000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104210000 +0000" stop="20270104215000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104215000 +0000" stop="20270104224000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104224000 +0000" stop="20270104233000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270104233000 +0000" stop="20270105002000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105002000 +0000" stop="20270105011000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105011000 +0000" stop="20270105020000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105020000 +0000" stop="20270105025500 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105025500 +0000" stop="20270105035000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105035000 +0000" stop="20270105044500 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105044500 +0000" stop="20270105054000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105054000 +0000" stop="20270105063000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105063000 +0000" stop="20270105072000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105072000 +0000" stop="20270105081000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105081000 +0000" stop="20270105090000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105090000 +0000" stop="20270105095000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105095000 +0000" stop="20270105104000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105104000 +0000" stop="20270105113000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105113000 +0000" stop="20270105122000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105122000 +0000" stop="20270105131000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105131000 +0000" stop="20270105140000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105140000 +0000" stop="20270105145500 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105145500 +0000" stop="20270105155000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105155000 +0000" stop="20270105164500 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105164500 +0000" stop="20270105174000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105174000 +0000" stop="20270105183000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105183000 +0000" stop="20270105192000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105192000 +0000" stop="20270105201000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105201000 +0000" stop="20270105210000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105210000 +0000" stop="20270105215000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105215000 +0000" stop="20270105224000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105224000 +0000" stop="20270105233000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270105233000 +0000" stop="20270106002000 +0000">
+    <title>9-1-1</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270106002000 +0000" stop="20270106011000 +0000">
+    <title>Sutura</title>
+  </programme>
+  <programme channel="AXN.br@SD" start="20270106011000 +0000" stop="20270106030000 +0000">
+    <title>Reação Em Cadeia</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101024500 +0000" stop="20270101033500 +0000">
+    <title>Alienígenas do Passado</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101033500 +0000" stop="20270101042000 +0000">
+    <title>Alienígenas do Passado</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101042000 +0000" stop="20270101050500 +0000">
+    <title>Alienígenas do Passado</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101050500 +0000" stop="20270101055000 +0000">
+    <title>Alienígenas do Passado</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101055000 +0000" stop="20270101063500 +0000">
+    <title>Alienígenas do Passado</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101063500 +0000" stop="20270101072000 +0000">
+    <title>Alienígenas do Passado</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101072000 +0000" stop="20270101081000 +0000">
+    <title>Alienígenas do Passado</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101081000 +0000" stop="20270101090000 +0000">
+    <title>Alienígenas do Passado</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101090000 +0000" stop="20270101094500 +0000">
+    <title>O Melhor de... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101094500 +0000" stop="20270101103000 +0000">
+    <title>O Melhor de... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101103000 +0000" stop="20270101112000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101112000 +0000" stop="20270101121000 +0000">
+    <title>O Melhor de Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101121000 +0000" stop="20270101130000 +0000">
+    <title>O Segredo do Rancho Skinwalker</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101130000 +0000" stop="20270101135000 +0000">
+    <title>Mistérios Revelados</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101135000 +0000" stop="20270101144000 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101144000 +0000" stop="20270101153000 +0000">
+    <title>Inexplicável: Além Da Evidência</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101153000 +0000" stop="20270101162000 +0000">
+    <title>Mistérios Inexplorados Com Danny Trejo</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101162000 +0000" stop="20270101165000 +0000">
+    <title>Parados Na Fronteira</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101165000 +0000" stop="20270101174000 +0000">
+    <title>O Segredo do Rancho Skinwalker</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101174000 +0000" stop="20270101183000 +0000">
+    <title>O Segredo do Rancho Skinwalker</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101183000 +0000" stop="20270101192000 +0000">
+    <title>O Segredo do Rancho Skinwalker</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101192000 +0000" stop="20270101201000 +0000">
+    <title>Mistérios Inexplorados Com Danny Trejo</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101201000 +0000" stop="20270101210000 +0000">
+    <title>Mistérios Inexplorados Com Danny Trejo</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101210000 +0000" stop="20270101215000 +0000">
+    <title>Mistérios Inexplorados Com Danny Trejo</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101215000 +0000" stop="20270101221500 +0000">
+    <title>Esquadrão UFO</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101221500 +0000" stop="20270101224000 +0000">
+    <title>Esquadrão UFO</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101224000 +0000" stop="20270101233000 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270101233000 +0000" stop="20270102002000 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102002000 +0000" stop="20270102011000 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102011000 +0000" stop="20270102015500 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102015500 +0000" stop="20270102024500 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102024500 +0000" stop="20270102033500 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102033500 +0000" stop="20270102043000 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102043000 +0000" stop="20270102052500 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102052500 +0000" stop="20270102062000 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102062000 +0000" stop="20270102071500 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102071500 +0000" stop="20270102080500 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102080500 +0000" stop="20270102090000 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102090000 +0000" stop="20270102095000 +0000">
+    <title>Mistérios Revelados</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102095000 +0000" stop="20270102104000 +0000">
+    <title>Mistérios Revelados</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102104000 +0000" stop="20270102113000 +0000">
+    <title>Mistérios Revelados</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102113000 +0000" stop="20270102122000 +0000">
+    <title>Mistérios Revelados</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102122000 +0000" stop="20270102124500 +0000">
+    <title>Mistérios Revelados</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102124500 +0000" stop="20270102133500 +0000">
+    <title>Mistérios Inexplorados Com Danny Trejo</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102133500 +0000" stop="20270102142500 +0000">
+    <title>Mistérios Inexplorados Com Danny Trejo</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102142500 +0000" stop="20270102151500 +0000">
+    <title>Mistérios Inexplorados Com Danny Trejo</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102151500 +0000" stop="20270102160500 +0000">
+    <title>Grandes Máquinas Da História Com Dolph Lundgren</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102160500 +0000" stop="20270102165500 +0000">
+    <title>Grandes Roubos da História</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102165500 +0000" stop="20270102174500 +0000">
+    <title>Grandes Fugas</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102174500 +0000" stop="20270102183000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102183000 +0000" stop="20270102192000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102192000 +0000" stop="20270102201000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102201000 +0000" stop="20270102210000 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102210000 +0000" stop="20270102215000 +0000">
+    <title>Grandes Mistérios da História Com Laurence Fishburne</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102215000 +0000" stop="20270102224000 +0000">
+    <title>Mistérios Revelados</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102224000 +0000" stop="20270102233000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270102233000 +0000" stop="20270103002000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103002000 +0000" stop="20270103011000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103011000 +0000" stop="20270103015500 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103015500 +0000" stop="20270103024500 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103024500 +0000" stop="20270103033500 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103033500 +0000" stop="20270103042000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103042000 +0000" stop="20270103050500 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103050500 +0000" stop="20270103055000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103055000 +0000" stop="20270103063500 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103063500 +0000" stop="20270103072000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103072000 +0000" stop="20270103081000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103081000 +0000" stop="20270103090000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103090000 +0000" stop="20270103095000 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103095000 +0000" stop="20270103104000 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103104000 +0000" stop="20270103113000 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103113000 +0000" stop="20270103122000 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103122000 +0000" stop="20270103131000 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103131000 +0000" stop="20270103140000 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103140000 +0000" stop="20270103144500 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103144500 +0000" stop="20270103153000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103153000 +0000" stop="20270103162000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103162000 +0000" stop="20270103171000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103171000 +0000" stop="20270103180000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103180000 +0000" stop="20270103185000 +0000">
+    <title>Trato Feito: Pé Na Estrada</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103185000 +0000" stop="20270103202000 +0000">
+    <title>Trato Feito: Pé Na Estrada</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103202000 +0000" stop="20270103215000 +0000">
+    <title>Trato Feito: Pé Na Estrada</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103215000 +0000" stop="20270103223500 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103223500 +0000" stop="20270103233000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270103233000 +0000" stop="20270104002000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104002000 +0000" stop="20270104004500 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104004500 +0000" stop="20270104011000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104011000 +0000" stop="20270104015500 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104015500 +0000" stop="20270104024500 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104024500 +0000" stop="20270104033500 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104033500 +0000" stop="20270104042500 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104042500 +0000" stop="20270104051500 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104051500 +0000" stop="20270104060000 +0000">
+    <title>O Melhor de... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104060000 +0000" stop="20270104073000 +0000">
+    <title>Trato Feito: Pé Na Estrada</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104073000 +0000" stop="20270104090000 +0000">
+    <title>Trato Feito: Pé Na Estrada</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104090000 +0000" stop="20270104094500 +0000">
+    <title>O Melhor de... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104094500 +0000" stop="20270104103000 +0000">
+    <title>O Melhor de... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104103000 +0000" stop="20270104112000 +0000">
+    <title>O Melhor de Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104112000 +0000" stop="20270104121000 +0000">
+    <title>O Melhor de Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104121000 +0000" stop="20270104123500 +0000">
+    <title>Riquezas Insanas da Antiguidade</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104123500 +0000" stop="20270104132500 +0000">
+    <title>Grandes Mistérios da História</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104132500 +0000" stop="20270104141500 +0000">
+    <title>Mistérios Revelados</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104141500 +0000" stop="20270104151000 +0000">
+    <title>Além de Skinwalker</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104151000 +0000" stop="20270104160000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104160000 +0000" stop="20270104165000 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104165000 +0000" stop="20270104174000 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104174000 +0000" stop="20270104183000 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104183000 +0000" stop="20270104192000 +0000">
+    <title>O Melhor de... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104192000 +0000" stop="20270104201000 +0000">
+    <title>O Melhor De... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104201000 +0000" stop="20270104210000 +0000">
+    <title>O Melhor de... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104210000 +0000" stop="20270104215000 +0000">
+    <title>O Melhor de... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104215000 +0000" stop="20270104224000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104224000 +0000" stop="20270104233000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270104233000 +0000" stop="20270105002000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105002000 +0000" stop="20270105011000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105011000 +0000" stop="20270105013500 +0000">
+    <title>Aberto Para Compras</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105013500 +0000" stop="20270105020000 +0000">
+    <title>Aberto Para Compras</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105020000 +0000" stop="20270105025000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105025000 +0000" stop="20270105034000 +0000">
+    <title>Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105034000 +0000" stop="20270105042500 +0000">
+    <title>Mistérios Inexplorados Com Danny Trejo</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105042500 +0000" stop="20270105051000 +0000">
+    <title>Mistérios Inexplorados Com Danny Trejo</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105051000 +0000" stop="20270105055500 +0000">
+    <title>Mistérios Inexplorados Com Danny Trejo</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105055500 +0000" stop="20270105064500 +0000">
+    <title>Mistérios Inexplorados Com Danny Trejo</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105064500 +0000" stop="20270105073000 +0000">
+    <title>Monsterquest</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105073000 +0000" stop="20270105081500 +0000">
+    <title>Monsterquest</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105081500 +0000" stop="20270105090000 +0000">
+    <title>Monsterquest</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105090000 +0000" stop="20270105094500 +0000">
+    <title>O Melhor de... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105094500 +0000" stop="20270105103000 +0000">
+    <title>O Melhor de... Trato Feito</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105103000 +0000" stop="20270105111500 +0000">
+    <title>O Melhor de Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105111500 +0000" stop="20270105120500 +0000">
+    <title>O Melhor de Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105120500 +0000" stop="20270105123000 +0000">
+    <title>Riquezas Insanas da Antiguidade</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105123000 +0000" stop="20270105132500 +0000">
+    <title>Grandes Mistérios da História</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105132500 +0000" stop="20270105141500 +0000">
+    <title>Mistérios Revelados</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105141500 +0000" stop="20270105150500 +0000">
+    <title>Além de Skinwalker</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105150500 +0000" stop="20270105155500 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105155500 +0000" stop="20270105164500 +0000">
+    <title>Inexplicável</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105164500 +0000" stop="20270105173500 +0000">
+    <title>O Melhor de Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105173500 +0000" stop="20270105182500 +0000">
+    <title>O Melhor de Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105182500 +0000" stop="20270105191500 +0000">
+    <title>O Melhor de Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105191500 +0000" stop="20270105200500 +0000">
+    <title>Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105200500 +0000" stop="20270105205500 +0000">
+    <title>Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105205500 +0000" stop="20270105214500 +0000">
+    <title>Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105214500 +0000" stop="20270105221000 +0000">
+    <title>Aberto Para Compras</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105221000 +0000" stop="20270105224000 +0000">
+    <title>Aberto Para Compras</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105224000 +0000" stop="20270105233000 +0000">
+    <title>Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270105233000 +0000" stop="20270106002000 +0000">
+    <title>Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270106002000 +0000" stop="20270106011000 +0000">
+    <title>Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270106011000 +0000" stop="20270106015500 +0000">
+    <title>Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270106015500 +0000" stop="20270106024500 +0000">
+    <title>Caçadores de Relíquias</title>
+  </programme>
+  <programme channel="History.br@SD" start="20270106024500 +0000" stop="20270106033500 +0000">
+    <title>Caçadores de Relíquias</title>
   </programme>
   <programme channel="RecordNews.br@SD" start="20270101023000 +0000" stop="20270101033000 +0000">
     <title>Virada do Ano</title>
@@ -456,41 +1632,95 @@
   <programme channel="RecordNews.br@SD" start="20270105023000 +0000" stop="20270105030000 +0000">
     <title>Aldeia News</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20261231030000 +0000" stop="20261231050000 +0000">
-    <title>Jornal do SBT News  - reprise</title>
+  <programme channel="RecordNews.br@SD" start="20270105030000 +0000" stop="20270105040000 +0000">
+    <title>Jornal da Record</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20261231050000 +0000" stop="20261231090000 +0000">
-    <title>SBT Notícias</title>
+  <programme channel="RecordNews.br@SD" start="20270105040000 +0000" stop="20270105043000 +0000">
+    <title>Nosso Tempo</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20261231090000 +0000" stop="20261231110000 +0000">
-    <title>News Primeira Edição</title>
+  <programme channel="RecordNews.br@SD" start="20270105043000 +0000" stop="20270105044000 +0000">
+    <title>Jornal da Record 24h</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20261231110000 +0000" stop="20261231113000 +0000">
-    <title>Jornal do Boris</title>
+  <programme channel="RecordNews.br@SD" start="20270105044000 +0000" stop="20270105060000 +0000">
+    <title>Conexão Record News</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20261231113000 +0000" stop="20261231140000 +0000">
-    <title>News Manhã</title>
+  <programme channel="RecordNews.br@SD" start="20270105060000 +0000" stop="20270105073000 +0000">
+    <title>Link News</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20261231140000 +0000" stop="20261231163000 +0000">
-    <title>Radar News</title>
+  <programme channel="RecordNews.br@SD" start="20270105073000 +0000" stop="20270105083000 +0000">
+    <title>Jornal da Record News</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20261231163000 +0000" stop="20261231190000 +0000">
-    <title>Central de Notícias</title>
+  <programme channel="RecordNews.br@SD" start="20270105083000 +0000" stop="20270105084500 +0000">
+    <title>Jornal da Record 24h</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20261231190000 +0000" stop="20261231213000 +0000">
-    <title>Poder Expresso</title>
+  <programme channel="RecordNews.br@SD" start="20270105084500 +0000" stop="20270105093000 +0000">
+    <title>Record News Rural</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20261231213000 +0000" stop="20261231233000 +0000">
-    <title>Jornal do SBT News</title>
+  <programme channel="RecordNews.br@SD" start="20270105093000 +0000" stop="20270105100000 +0000">
+    <title>Nosso Tempo</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20261231233000 +0000" stop="20270101010000 +0000">
-    <title>News Noite</title>
+  <programme channel="RecordNews.br@SD" start="20270105100000 +0000" stop="20270105101500 +0000">
+    <title>Aldeia News</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20270101010000 +0000" stop="20270101020000 +0000">
-    <title>SBT Repórter  - reprise</title>
+  <programme channel="RecordNews.br@SD" start="20270105101500 +0000" stop="20270105103500 +0000">
+    <title>Visão e Negócios</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20270101020000 +0000" stop="20270101030000 +0000">
-    <title>SBT Brasil  - reprise</title>
+  <programme channel="RecordNews.br@SD" start="20270105103500 +0000" stop="20270105111500 +0000">
+    <title>Record News Rural</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105111500 +0000" stop="20270105113500 +0000">
+    <title>Inovação e Negócios</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105113500 +0000" stop="20270105120000 +0000">
+    <title>Zapping</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105120000 +0000" stop="20270105130000 +0000">
+    <title>Fala Brasil</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105130000 +0000" stop="20270105150000 +0000">
+    <title>Alerta Brasil</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105150000 +0000" stop="20270105153000 +0000">
+    <title>Alerta Brasil</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105153000 +0000" stop="20270105170000 +0000">
+    <title>Conexão Record News</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105170000 +0000" stop="20270105183000 +0000">
+    <title>Conexão Record News</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105183000 +0000" stop="20270105191000 +0000">
+    <title>Zapping</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105191000 +0000" stop="20270105210000 +0000">
+    <title>Link News</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105210000 +0000" stop="20270105214500 +0000">
+    <title>Link News</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105214500 +0000" stop="20270105220000 +0000">
+    <title>Esporte Record News</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105220000 +0000" stop="20270105224500 +0000">
+    <title>News 19 Horas</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105224500 +0000" stop="20270105231000 +0000">
+    <title>Elas com a Bola</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270105231000 +0000" stop="20270106000000 +0000">
+    <title>Jornal da Record</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270106000000 +0000" stop="20270106010000 +0000">
+    <title>Jornal da Record News</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270106010000 +0000" stop="20270106013000 +0000">
+    <title>News das 10</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270106013000 +0000" stop="20270106020000 +0000">
+    <title>Mulheres Positivas</title>
+  </programme>
+  <programme channel="RecordNews.br@SD" start="20270106020000 +0000" stop="20270106030000 +0000">
+    <title>Aldeia News</title>
   </programme>
   <programme channel="SBT NEWS HD" start="20270101030000 +0000" stop="20270101050000 +0000">
     <title>Jornal do SBT News  - reprise</title>
@@ -636,188 +1866,68 @@
   <programme channel="SBT NEWS HD" start="20270104034500 +0000" stop="20270104090000 +0000">
     <title>SBT Notícias</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20270104090000 +0000" stop="20270104130000 +0000">
-    <title>Programação SBT News</title>
+  <programme channel="SBT NEWS HD" start="20270104090000 +0000" stop="20270104110000 +0000">
+    <title>News Primeira Edição</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20270104130000 +0000" stop="20270104170000 +0000">
-    <title>Programação SBT News</title>
+  <programme channel="SBT NEWS HD" start="20270104110000 +0000" stop="20270104113000 +0000">
+    <title>Jornal do Boris</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20270104170000 +0000" stop="20270104210000 +0000">
-    <title>Programação SBT News</title>
+  <programme channel="SBT NEWS HD" start="20270104113000 +0000" stop="20270104140000 +0000">
+    <title>News Manhã</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20270104210000 +0000" stop="20270105010000 +0000">
-    <title>Programação SBT News</title>
+  <programme channel="SBT NEWS HD" start="20270104140000 +0000" stop="20270104163000 +0000">
+    <title>Radar News</title>
   </programme>
-  <programme channel="SBT NEWS HD" start="20270105010000 +0000" stop="20270105050000 +0000">
-    <title>Programação SBT News</title>
+  <programme channel="SBT NEWS HD" start="20270104163000 +0000" stop="20270104190000 +0000">
+    <title>Central de Notícias</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231023000 +0000" stop="20261231043000 +0000">
-    <title>Sem Censura</title>
+  <programme channel="SBT NEWS HD" start="20270104190000 +0000" stop="20270104213000 +0000">
+    <title>Poder Expresso</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231043000 +0000" stop="20261231053000 +0000">
-    <title>Um Milagre</title>
+  <programme channel="SBT NEWS HD" start="20270104213000 +0000" stop="20270104224500 +0000">
+    <title>Jornal do SBT News</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231053000 +0000" stop="20261231073000 +0000">
-    <title>Sessão de Cinema: Espumas ao Vento</title>
+  <programme channel="SBT NEWS HD" start="20270104224500 +0000" stop="20270104234500 +0000">
+    <title>SBT Brasil</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231073000 +0000" stop="20261231080000 +0000">
-    <title>Caminhos da Reportagem</title>
+  <programme channel="SBT NEWS HD" start="20270104234500 +0000" stop="20270105020000 +0000">
+    <title>News Noite</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231080000 +0000" stop="20261231090000 +0000">
-    <title>Trio de Ataque</title>
+  <programme channel="SBT NEWS HD" start="20270105020000 +0000" stop="20270105030000 +0000">
+    <title>SBT Brasil  - reprise</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231090000 +0000" stop="20261231093000 +0000">
-    <title>Discotoca</title>
+  <programme channel="SBT NEWS HD" start="20270105030000 +0000" stop="20270105050000 +0000">
+    <title>Jornal do SBT News  - reprise</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231093000 +0000" stop="20261231100000 +0000">
-    <title>Agro Educativa</title>
+  <programme channel="SBT NEWS HD" start="20270105050000 +0000" stop="20270105090000 +0000">
+    <title>SBT Notícias</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231100000 +0000" stop="20261231100600 +0000">
-    <title>Esse é o Bicho!</title>
+  <programme channel="SBT NEWS HD" start="20270105090000 +0000" stop="20270105113000 +0000">
+    <title>News Primeira Edição</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231100600 +0000" stop="20261231101400 +0000">
-    <title>Lia, Pedro e o Minimundo</title>
+  <programme channel="SBT NEWS HD" start="20270105113000 +0000" stop="20270105140000 +0000">
+    <title>News Manhã</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231101400 +0000" stop="20261231102900 +0000">
-    <title>Playpolis</title>
+  <programme channel="SBT NEWS HD" start="20270105140000 +0000" stop="20270105163000 +0000">
+    <title>Radar News</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231102900 +0000" stop="20261231104400 +0000">
-    <title>Playpolis</title>
+  <programme channel="SBT NEWS HD" start="20270105163000 +0000" stop="20270105190000 +0000">
+    <title>Central de Notícias</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231104400 +0000" stop="20261231105100 +0000">
-    <title>Carlos Babies</title>
+  <programme channel="SBT NEWS HD" start="20270105190000 +0000" stop="20270105213000 +0000">
+    <title>Poder Expresso</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231105100 +0000" stop="20261231105800 +0000">
-    <title>Tropa Troco</title>
+  <programme channel="SBT NEWS HD" start="20270105213000 +0000" stop="20270105224500 +0000">
+    <title>Jornal do SBT News</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231105800 +0000" stop="20261231110200 +0000">
-    <title>Mundo Bita</title>
+  <programme channel="SBT NEWS HD" start="20270105224500 +0000" stop="20270105234500 +0000">
+    <title>SBT Brasil</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231110200 +0000" stop="20261231111400 +0000">
-    <title>Massinhas</title>
+  <programme channel="SBT NEWS HD" start="20270105234500 +0000" stop="20270106020000 +0000">
+    <title>News Noite</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231111400 +0000" stop="20261231112600 +0000">
-    <title>Massinhas</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231112600 +0000" stop="20261231112800 +0000">
-    <title>Carlos</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231112800 +0000" stop="20261231113200 +0000">
-    <title>Mundo Bita</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231113200 +0000" stop="20261231113800 +0000">
-    <title>Vai Ficar Tudo Bem</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231113800 +0000" stop="20261231115100 +0000">
-    <title>Lupita no Planeta de Gente Grande</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231115100 +0000" stop="20261231120400 +0000">
-    <title>Lupita no Planeta de Gente Grande</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231120400 +0000" stop="20261231120800 +0000">
-    <title>Mundo Bita</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231120800 +0000" stop="20261231122000 +0000">
-    <title>Igarapé Mágico</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231122000 +0000" stop="20261231123200 +0000">
-    <title>Igarapé Mágico</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231123200 +0000" stop="20261231123600 +0000">
-    <title>Tubarão Martelo e os Habitantes do Fundo do Mar</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231123600 +0000" stop="20261231124700 +0000">
-    <title>Sonhos e Sapatilhas</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231124700 +0000" stop="20261231125300 +0000">
-    <title>Celeste</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231125300 +0000" stop="20261231130100 +0000">
-    <title>Os Chocolix</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231130100 +0000" stop="20261231130400 +0000">
-    <title>Educadinho</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231130400 +0000" stop="20261231131500 +0000">
-    <title>O Portão Mágico</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231131500 +0000" stop="20261231132000 +0000">
-    <title>Mundo Bita</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231132000 +0000" stop="20261231132900 +0000">
-    <title>Histórias Atrás da Porta</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231132900 +0000" stop="20261231133700 +0000">
-    <title>O Diário de Mika</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231133700 +0000" stop="20261231135000 +0000">
-    <title>Criança de Raiz</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231135000 +0000" stop="20261231135700 +0000">
-    <title>As Aventuras de Tita</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231135700 +0000" stop="20261231141000 +0000">
-    <title>Ninhos em Movimento</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231141000 +0000" stop="20261231141500 +0000">
-    <title>Além da Lenda</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231141500 +0000" stop="20261231142800 +0000">
-    <title>Júlio e Verne - Os Irmãos Gemiais</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231142800 +0000" stop="20261231144100 +0000">
-    <title>Júlio e Verne - Os Irmãos Gemiais</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231144100 +0000" stop="20261231145400 +0000">
-    <title>Iuri &amp; Udi</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231145400 +0000" stop="20261231150700 +0000">
-    <title>Iuri &amp; Udi</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231150700 +0000" stop="20261231153000 +0000">
-    <title>Heroínas Negras Brasileiras</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231153000 +0000" stop="20261231160000 +0000">
-    <title>Destino Pernambuco</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231160000 +0000" stop="20261231170000 +0000">
-    <title>Repórter Brasil Tarde - ao vivo</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231170000 +0000" stop="20261231173000 +0000">
-    <title>Estações</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231173000 +0000" stop="20261231180000 +0000">
-    <title>Faróis do Brasil</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231180000 +0000" stop="20261231183000 +0000">
-    <title>Olhar Brasil</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231183000 +0000" stop="20261231190000 +0000">
-    <title>Expedições</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231190000 +0000" stop="20261231210000 +0000">
-    <title>Sem Censura</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231210000 +0000" stop="20261231213000 +0000">
-    <title>Brasil Sobre Duas Rodas</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231213000 +0000" stop="20261231220000 +0000">
-    <title>Stadium</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231220000 +0000" stop="20261231230000 +0000">
-    <title>Repórter Brasil</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20261231230000 +0000" stop="20270101000000 +0000">
-    <title>Um Milagre</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270101000000 +0000" stop="20270101010000 +0000">
-    <title>Criaturas do Grande Azul</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270101010000 +0000" stop="20270101020000 +0000">
-    <title>Especial Economia e Futuro</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270101020000 +0000" stop="20270101023000 +0000">
-    <title>Tem Saída?</title>
+  <programme channel="SBT NEWS HD" start="20270106020000 +0000" stop="20270106030000 +0000">
+    <title>SBT Brasil  - reprise</title>
   </programme>
   <programme channel="TVBrasil.br@SD" start="20270101023000 +0000" stop="20270101043000 +0000">
     <title>Sem Censura</title>
@@ -984,32 +2094,14 @@
   <programme channel="TVBrasil.br@SD" start="20270101230000 +0000" stop="20270102000000 +0000">
     <title>Um Milagre</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20270102000000 +0000" stop="20270102003000 +0000">
-    <title>Batalha dos Alfas</title>
+  <programme channel="TVBrasil.br@SD" start="20270102000000 +0000" stop="20270102050000 +0000">
+    <title>Especial " O Pôr do Som" Daniela Mercury</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20270102003000 +0000" stop="20270102010000 +0000">
-    <title>Educação Financeira: Urgente e Essencial</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270102010000 +0000" stop="20270102020000 +0000">
-    <title>Doc Brasil</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270102020000 +0000" stop="20270102023000 +0000">
-    <title>Trilha de Letras</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270102023000 +0000" stop="20270102043000 +0000">
+  <programme channel="TVBrasil.br@SD" start="20270102050000 +0000" stop="20270102070000 +0000">
     <title>Sem Censura</title>
   </programme>
-  <programme channel="TVBrasil.br@SD" start="20270102043000 +0000" stop="20270102053000 +0000">
+  <programme channel="TVBrasil.br@SD" start="20270102070000 +0000" stop="20270102080000 +0000">
     <title>Um Milagre</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270102053000 +0000" stop="20270102060000 +0000">
-    <title>Batalha dos Alfas</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270102060000 +0000" stop="20270102073000 +0000">
-    <title>Educação Financeira: Urgente e Essencial</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270102073000 +0000" stop="20270102080000 +0000">
-    <title>Trilha de Letras</title>
   </programme>
   <programme channel="TVBrasil.br@SD" start="20270102080000 +0000" stop="20270102083000 +0000">
     <title>Estações</title>
@@ -1524,245 +2616,95 @@
   <programme channel="TVBrasil.br@SD" start="20270105020000 +0000" stop="20270105030000 +0000">
     <title>Cena Musical</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231030000 +0000" stop="20261231040000 +0000">
-    <title>Os Outros</title>
+  <programme channel="TVBrasil.br@SD" start="20270105030000 +0000" stop="20270105033000 +0000">
+    <title>Duelo de Guitarras</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231040000 +0000" stop="20261231050000 +0000">
-    <title>Sombras do Passado</title>
+  <programme channel="TVBrasil.br@SD" start="20270105033000 +0000" stop="20270105040000 +0000">
+    <title>Estações</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231050000 +0000" stop="20261231053000 +0000">
-    <title>Caliente</title>
+  <programme channel="TVBrasil.br@SD" start="20270105040000 +0000" stop="20270105043000 +0000">
+    <title>Afiadas</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231053000 +0000" stop="20261231053500 +0000">
-    <title>Interferência 90s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105043000 +0000" stop="20270105053000 +0000">
+    <title>Um Milagre</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231053500 +0000" stop="20261231054000 +0000">
-    <title>Interferência 90s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105053000 +0000" stop="20270105060000 +0000">
+    <title>Caminhos da Reportagem</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231054000 +0000" stop="20261231054500 +0000">
-    <title>Interferência 90s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105060000 +0000" stop="20270105073000 +0000">
+    <title>Sessão de Cinema: Pajeú</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231054500 +0000" stop="20261231055000 +0000">
-    <title>Interferência 90s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105073000 +0000" stop="20270105080000 +0000">
+    <title>Sessão de Cinema: Vazio do Lado de Fora</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231055000 +0000" stop="20261231055500 +0000">
-    <title>Interferência 90s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105080000 +0000" stop="20270105083000 +0000">
+    <title>Estações</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231055500 +0000" stop="20261231060000 +0000">
-    <title>Interferência 90s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105083000 +0000" stop="20270105090000 +0000">
+    <title>Brasil Sobre Duas Rodas</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231060000 +0000" stop="20261231060500 +0000">
-    <title>Interferência 00s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105090000 +0000" stop="20270105093000 +0000">
+    <title>Retratos de Fé</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231060500 +0000" stop="20261231061000 +0000">
-    <title>Interferência 00s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105093000 +0000" stop="20270105100000 +0000">
+    <title>De às Escrituras</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231061000 +0000" stop="20261231061500 +0000">
-    <title>Interferência 00s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105100000 +0000" stop="20270105110000 +0000">
+    <title>Palavras de Vida</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231061500 +0000" stop="20261231062000 +0000">
-    <title>Interferência 00s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105110000 +0000" stop="20270105120000 +0000">
+    <title>Santa Missa - ao vivo</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231062000 +0000" stop="20261231062500 +0000">
-    <title>Interferência 00s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105120000 +0000" stop="20270105130000 +0000">
+    <title>Vale Agrícola</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231062500 +0000" stop="20261231063000 +0000">
-    <title>Interferência 00s Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105130000 +0000" stop="20270105150000 +0000">
+    <title>Canto e Sabor do Brasil</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231063000 +0000" stop="20261231063500 +0000">
-    <title>Ponto Pop Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105150000 +0000" stop="20270105153000 +0000">
+    <title>Sessão de Cinema: Doce de Coco</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231063500 +0000" stop="20261231064000 +0000">
-    <title>Ponto Pop Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105153000 +0000" stop="20270105160000 +0000">
+    <title>Expedições</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231064000 +0000" stop="20261231064500 +0000">
-    <title>Ponto Pop Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105160000 +0000" stop="20270105173000 +0000">
+    <title>Samba na Gamboa</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231064500 +0000" stop="20261231065000 +0000">
-    <title>Ponto Pop Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105173000 +0000" stop="20270105180000 +0000">
+    <title>Faróis do Brasil</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231065000 +0000" stop="20261231065500 +0000">
-    <title>Ponto Pop Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105180000 +0000" stop="20270105183000 +0000">
+    <title>Olhar Brasil</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231065500 +0000" stop="20261231070000 +0000">
-    <title>Ponto Pop Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105183000 +0000" stop="20270105190000 +0000">
+    <title>Expedições</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231070000 +0000" stop="20261231070500 +0000">
-    <title>Clip-K Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105190000 +0000" stop="20270105203000 +0000">
+    <title>Sessão de Cinema: Poropopó</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231070500 +0000" stop="20261231071000 +0000">
-    <title>Clip-K Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105203000 +0000" stop="20270105210000 +0000">
+    <title>É Logo Ali!</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231071000 +0000" stop="20261231071500 +0000">
-    <title>Clip-K Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105210000 +0000" stop="20270105213000 +0000">
+    <title>Brasil Sobre Duas Rodas</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231071500 +0000" stop="20261231072000 +0000">
-    <title>Clip-K Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105213000 +0000" stop="20270105220000 +0000">
+    <title>Meu Pedaço do Brasil</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231072000 +0000" stop="20261231072500 +0000">
-    <title>Clip-K Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105220000 +0000" stop="20270105223000 +0000">
+    <title>Recordar é TV</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231072500 +0000" stop="20261231073000 +0000">
-    <title>Clip-K Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105223000 +0000" stop="20270105233000 +0000">
+    <title>África: Garras e Mandíbulas</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231073000 +0000" stop="20261231073500 +0000">
-    <title>100% Brasil Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270105233000 +0000" stop="20270106003000 +0000">
+    <title>Criaturas do Grande Azul</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231073500 +0000" stop="20261231074000 +0000">
-    <title>100% Brasil Drops</title>
+  <programme channel="TVBrasil.br@SD" start="20270106003000 +0000" stop="20270106020000 +0000">
+    <title>Sessão de Cinema: Um Jóquei Cearense na Coréia</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20261231074000 +0000" stop="20261231074500 +0000">
-    <title>100% Brasil Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231074500 +0000" stop="20261231075000 +0000">
-    <title>100% Brasil Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231075000 +0000" stop="20261231075500 +0000">
-    <title>100% Brasil Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231075500 +0000" stop="20261231080000 +0000">
-    <title>100% Brasil Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231080000 +0000" stop="20261231080500 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231080500 +0000" stop="20261231081000 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231081000 +0000" stop="20261231081500 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231081500 +0000" stop="20261231082000 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231082000 +0000" stop="20261231082500 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231082500 +0000" stop="20261231083000 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231083000 +0000" stop="20261231083500 +0000">
-    <title>Interferência 90s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231083500 +0000" stop="20261231084000 +0000">
-    <title>Interferência 90s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231084000 +0000" stop="20261231084500 +0000">
-    <title>Interferência 90s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231084500 +0000" stop="20261231085000 +0000">
-    <title>Interferência 90s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231085000 +0000" stop="20261231085500 +0000">
-    <title>Interferência 90s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231085500 +0000" stop="20261231090000 +0000">
-    <title>Interferência 90s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231090000 +0000" stop="20261231093000 +0000">
-    <title>Ponto Pop</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231093000 +0000" stop="20261231100000 +0000">
-    <title>PlayHit</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231100000 +0000" stop="20261231103000 +0000">
-    <title>Euqmando</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231103000 +0000" stop="20261231110000 +0000">
-    <title>Lofi</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231110000 +0000" stop="20261231113000 +0000">
-    <title>100% Brasil</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231113000 +0000" stop="20261231120000 +0000">
-    <title>Interferência 00s</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231120000 +0000" stop="20261231123000 +0000">
-    <title>Sonic X</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231123000 +0000" stop="20261231130000 +0000">
-    <title>The Lost Canvas</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231130000 +0000" stop="20261231141500 +0000">
-    <title>OPERAÇÃO ZENKAI - Yu-Gi-Oh!</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231141500 +0000" stop="20261231144500 +0000">
-    <title>Semana Pop</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231144500 +0000" stop="20261231150000 +0000">
-    <title>PLAY NEWS - Michael Jackson</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231150000 +0000" stop="20261231160000 +0000">
-    <title>DEBATE PLACAR - Tier List 2026</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231160000 +0000" stop="20261231161500 +0000">
-    <title>História dos Games - GTA 1</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231161500 +0000" stop="20261231171500 +0000">
-    <title>Placar Aberto - ao vivo</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231171500 +0000" stop="20261231172000 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231172000 +0000" stop="20261231172500 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231172500 +0000" stop="20261231173000 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231173000 +0000" stop="20261231173500 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231173500 +0000" stop="20261231174000 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231174000 +0000" stop="20261231174500 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231174500 +0000" stop="20261231175000 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231175000 +0000" stop="20261231175500 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231175500 +0000" stop="20261231180000 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231180000 +0000" stop="20261231190000 +0000">
-    <title>Sombras do Passado</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231190000 +0000" stop="20261231203000 +0000">
-    <title>Jornal da Bntv - ao vivo</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231203000 +0000" stop="20261231214500 +0000">
-    <title>Ela Era Bonita</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231214500 +0000" stop="20261231220000 +0000">
-    <title>História dos Games - GTA 1</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231220000 +0000" stop="20261231230000 +0000">
-    <title>PONTO KPOP - Ano Novo e Melhores de 2026</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231230000 +0000" stop="20261231233000 +0000">
-    <title>Semana Pop</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20261231233000 +0000" stop="20270101000000 +0000">
-    <title>GAME OVER - Especial Reprise 2026</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101000000 +0000" stop="20270101003000 +0000">
-    <title>NERD RANK - Top 10 Jogos de Luta</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101003000 +0000" stop="20270101004500 +0000">
-    <title>PLAY NEWS - Coyote vs. Acme</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101004500 +0000" stop="20270101020000 +0000">
-    <title>Operação Zenkai - Yu-gi-oh! e Ryukendo</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101020000 +0000" stop="20270101024500 +0000">
-    <title>Especial Trip Astana</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101024500 +0000" stop="20270101030000 +0000">
-    <title>PONTO KPOP - Ano Novo e Melhores de 2026</title>
+  <programme channel="TVBrasil.br@SD" start="20270106020000 +0000" stop="20270106033000 +0000">
+    <title>Sessão de Cinema: Che, Memórias de Um Ano Secreto</title>
   </programme>
   <programme channel="PlayTV.br@SD" start="20270101030000 +0000" stop="20270101034500 +0000">
     <title>PONTO KPOP - Ano Novo e Melhores de 2026</title>
@@ -2457,92 +3399,23 @@
   <programme channel="PlayTV.br@SD" start="20270104230000 +0000" stop="20270105030000 +0000">
     <title>Programação PLAY TV</title>
   </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231030000 +0000" stop="20261231040000 +0000">
-    <title>UOL News</title>
+  <programme channel="PlayTV.br@SD" start="20270105030000 +0000" stop="20270105070000 +0000">
+    <title>Programação PLAY TV</title>
   </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231040000 +0000" stop="20261231064500 +0000">
-    <title>Libertadores de Futsal - Carlos Barbosa x Magnus 31/05</title>
+  <programme channel="PlayTV.br@SD" start="20270105070000 +0000" stop="20270105110000 +0000">
+    <title>Programação PLAY TV</title>
   </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231064500 +0000" stop="20261231070500 +0000">
-    <title>Aventura Fotográfica</title>
+  <programme channel="PlayTV.br@SD" start="20270105110000 +0000" stop="20270105150000 +0000">
+    <title>Programação PLAY TV</title>
   </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231070500 +0000" stop="20261231080000 +0000">
-    <title>UOL News</title>
+  <programme channel="PlayTV.br@SD" start="20270105150000 +0000" stop="20270105190000 +0000">
+    <title>Programação PLAY TV</title>
   </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231080000 +0000" stop="20261231090000 +0000">
-    <title>Na Pilha Com Tati Bernardi - Nova Temporada - estreia</title>
+  <programme channel="PlayTV.br@SD" start="20270105190000 +0000" stop="20270105230000 +0000">
+    <title>Programação PLAY TV</title>
   </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231090000 +0000" stop="20261231093000 +0000">
-    <title>100 Amigos</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231093000 +0000" stop="20261231100000 +0000">
-    <title>Que Energia É Essa?</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231100000 +0000" stop="20261231120000 +0000">
-    <title>Qatar Super Cup - Al Jazira x Al Gharafa</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231120000 +0000" stop="20261231130000 +0000">
-    <title>Na Pilha Com Tati Bernardi - Nova Temporada - estreia</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231130000 +0000" stop="20261231133000 +0000">
-    <title>Central Splash</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231133000 +0000" stop="20261231140000 +0000">
-    <title>O Povo Quer Saber</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231140000 +0000" stop="20261231150000 +0000">
-    <title>UOL Líderes</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231150000 +0000" stop="20261231153000 +0000">
-    <title>Mídia &amp; Marketing</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231153000 +0000" stop="20261231163000 +0000">
-    <title>Na Pilha Com Tati Bernardi - Nova Temporada - estreia</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231163000 +0000" stop="20261231173000 +0000">
-    <title>De Primeira - Gravado</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231173000 +0000" stop="20261231180000 +0000">
-    <title>O Povo Quer Saber</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231180000 +0000" stop="20261231183000 +0000">
-    <title>Splash Show</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231183000 +0000" stop="20261231190000 +0000">
-    <title>Mídia &amp; Marketing</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231190000 +0000" stop="20261231200000 +0000">
-    <title>UOL News Especial - ao vivo</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231200000 +0000" stop="20261231203000 +0000">
-    <title>Central Splash</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231203000 +0000" stop="20261231210000 +0000">
-    <title>100 Amigos</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231210000 +0000" stop="20261231213000 +0000">
-    <title>Vamos de Vinho</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231213000 +0000" stop="20261231220000 +0000">
-    <title>Splash Show</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231220000 +0000" stop="20261231223000 +0000">
-    <title>Duelo Dos Marceneiros</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231223000 +0000" stop="20261231230000 +0000">
-    <title>Chefs do Brasil</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20261231230000 +0000" stop="20270101000000 +0000">
-    <title>De Primeira - Gravado</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20270101000000 +0000" stop="20270101010000 +0000">
-    <title>UOL News Especial</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20270101010000 +0000" stop="20270101020000 +0000">
-    <title>Alt Tabet</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20270101020000 +0000" stop="20270101030000 +0000">
-    <title>Profissão Montanhista</title>
+  <programme channel="PlayTV.br@SD" start="20270105230000 +0000" stop="20270106030000 +0000">
+    <title>Programação PLAY TV</title>
   </programme>
   <programme channel="CanalUOL.br@SD" start="20270101030000 +0000" stop="20270101040000 +0000">
     <title>UOL News Especial</title>
@@ -2876,6 +3749,54 @@
   </programme>
   <programme channel="CanalUOL.br@SD" start="20270105020000 +0000" stop="20270105030000 +0000">
     <title>Profissão Montanhista</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105030000 +0000" stop="20270105033000 +0000">
+    <title>UOL Líderes</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105033000 +0000" stop="20270105053000 +0000">
+    <title>UOL News</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105053000 +0000" stop="20270105060000 +0000">
+    <title>Divã de CNPJ</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105060000 +0000" stop="20270105070500 +0000">
+    <title>Alt Tabet</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105070500 +0000" stop="20270105090000 +0000">
+    <title>UOL News</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105090000 +0000" stop="20270105093000 +0000">
+    <title>UOL Líderes</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105093000 +0000" stop="20270105113000 +0000">
+    <title>Taça de Portugal - Gil Vicente x Braga</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105113000 +0000" stop="20270105130000 +0000">
+    <title>UOL News Esporte - ao vivo</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105130000 +0000" stop="20270105220000 +0000">
+    <title>UOL News 1ª Edição - Posse Presidêncial - ao vivo</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105220000 +0000" stop="20270105223000 +0000">
+    <title>O Impensável</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105223000 +0000" stop="20270105230000 +0000">
+    <title>100 Amigos</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270105230000 +0000" stop="20270106000000 +0000">
+    <title>Central Splash</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270106000000 +0000" stop="20270106010000 +0000">
+    <title>Splash Show</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270106010000 +0000" stop="20270106020000 +0000">
+    <title>O Povo Quer Saber</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270106020000 +0000" stop="20270106023000 +0000">
+    <title>Duelo Dos Marceneiros</title>
+  </programme>
+  <programme channel="CanalUOL.br@SD" start="20270106023000 +0000" stop="20270106030000 +0000">
+    <title>Aventura Fotográfica</title>
   </programme>
   <programme channel="DocumentaryPlus.us@US" start="20270101000900 +0000" stop="20270101015800 +0000">
     <title>State of Firsts</title>
@@ -3872,5 +4793,419 @@
   </programme>
   <programme channel="GBNews.uk@SD" start="20270103230000 +0000" stop="20270104000000 +0000">
     <title>Alex Armstrong Tonight Late Edition</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20261231143056 +0000" stop="20261231152814 +0000">
+    <title>Leoa</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20261231152814 +0000" stop="20261231162847 +0000">
+    <title>Leoa</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20261231162847 +0000" stop="20261231191558 +0000">
+    <title>Departamento Q: O Efeito Marco</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20261231191558 +0000" stop="20261231211040 +0000">
+    <title>A Lei da Terra</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20261231211040 +0000" stop="20261231233103 +0000">
+    <title>O Piloto: Uma Batalha pela Sobrevivência</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20261231233103 +0000" stop="20270101020007 +0000">
+    <title>Dose Dupla</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101020007 +0000" stop="20270101025113 +0000">
+    <title>Leoa</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101025113 +0000" stop="20270101034313 +0000">
+    <title>Leoa</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101034313 +0000" stop="20270101054956 +0000">
+    <title>Upa Meu Monstro Favorito</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101054956 +0000" stop="20270101074834 +0000">
+    <title>Synchronicity</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101074834 +0000" stop="20270101101950 +0000">
+    <title>Kompromat</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101101950 +0000" stop="20270101121403 +0000">
+    <title>Agentes Duplos</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101121403 +0000" stop="20270101141009 +0000">
+    <title>Uma Crueldade</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101141009 +0000" stop="20270101150516 +0000">
+    <title>Leoa</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101150516 +0000" stop="20270101160217 +0000">
+    <title>Leoa</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101160217 +0000" stop="20270101182731 +0000">
+    <title>Upa Meu Monstro Favorito</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101182731 +0000" stop="20270101204309 +0000">
+    <title>Synchronicity</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101204309 +0000" stop="20270101233227 +0000">
+    <title>Kompromat</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270101233227 +0000" stop="20270102014010 +0000">
+    <title>Agentes Duplos</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270102014010 +0000" stop="20270102035559 +0000">
+    <title>Departamento Q : O Ausente</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270102035559 +0000" stop="20270102060350 +0000">
+    <title>As Confissões</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270102060350 +0000" stop="20270102082023 +0000">
+    <title>Darkland: O Retorno</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270102082023 +0000" stop="20270102100305 +0000">
+    <title>A Lei da Terra</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270102100305 +0000" stop="20270102120220 +0000">
+    <title>O que nos mantêm vivos</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270102120220 +0000" stop="20270102141402 +0000">
+    <title>À Procura</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270102141402 +0000" stop="20270102160848 +0000">
+    <title>Um Toque de Felicidade</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270102160848 +0000" stop="20270102181637 +0000">
+    <title>As Confissões</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270102181637 +0000" stop="20270102203309 +0000">
+    <title>Darkland: O Retorno</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270102203309 +0000" stop="20270102223451 +0000">
+    <title>Cães de Aluguel</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270102223451 +0000" stop="20270103014103 +0000">
+    <title>Traffic: Ninguém Sai Limpo</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270103014103 +0000" stop="20270103033157 +0000">
+    <title>Departamento Q: O Guardião das Causas Perdidas</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270103033157 +0000" stop="20270103053721 +0000">
+    <title>A Espiã</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270103053721 +0000" stop="20270103080236 +0000">
+    <title>Kompromat</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270103080236 +0000" stop="20270103095354 +0000">
+    <title>O Homem da Máfia</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270103095354 +0000" stop="20270103120426 +0000">
+    <title>Darkland: O Retorno</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270103120426 +0000" stop="20270103135457 +0000">
+    <title>Sozinho com o Inimigo</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270103135457 +0000" stop="20270103160652 +0000">
+    <title>O que nos mantêm vivos</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270103160652 +0000" stop="20270103183025 +0000">
+    <title>Missão de Honra</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270103183025 +0000" stop="20270103211230 +0000">
+    <title>Kompromat</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270103211230 +0000" stop="20270103231508 +0000">
+    <title>O Homem da Máfia</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270103231508 +0000" stop="20270104014120 +0000">
+    <title>Darkland: O Retorno</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104014120 +0000" stop="20270104024257 +0000">
+    <title>The Dreamer: Memórias de Uma Escritora</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104024257 +0000" stop="20270104034739 +0000">
+    <title>Pure: Operação Secreta</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104034739 +0000" stop="20270104045136 +0000">
+    <title>Pure: Operação Secreta</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104045136 +0000" stop="20270104065537 +0000">
+    <title>A Lei da Terra</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104065537 +0000" stop="20270104095044 +0000">
+    <title>Departamento Q: O Efeito Marco</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104095044 +0000" stop="20270104121746 +0000">
+    <title>O Piloto: Uma Batalha pela Sobrevivência</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104121746 +0000" stop="20270104150448 +0000">
+    <title>Upa Meu Monstro Favorito</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104150448 +0000" stop="20270104160624 +0000">
+    <title>The Dreamer: Memórias de Uma Escritora</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104160624 +0000" stop="20270104171107 +0000">
+    <title>Pure: Operação Secreta</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104171107 +0000" stop="20270104181504 +0000">
+    <title>Pure: Operação Secreta</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104181504 +0000" stop="20270104201504 +0000">
+    <title>A Lei da Terra</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104201504 +0000" stop="20270104231012 +0000">
+    <title>Departamento Q: O Efeito Marco</title>
+  </programme>
+  <programme channel="CINDIETV.br@HD" start="20270104231012 +0000" stop="20270105014213 +0000">
+    <title>O Piloto: Uma Batalha pela Sobrevivência</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270101030000 +0000" stop="20270101070000 +0000">
+    <title>Miami Night</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270101070000 +0000" stop="20270101110000 +0000">
+    <title>#Totalmusic80s</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270101110000 +0000" stop="20270101150000 +0000">
+    <title>Golden Decade</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270101150000 +0000" stop="20270101190000 +0000">
+    <title>Totalmusic 80s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270101190000 +0000" stop="20270101230000 +0000">
+    <title>Emotion</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270101230000 +0000" stop="20270102030000 +0000">
+    <title>Retro Hits</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270102030000 +0000" stop="20270102070000 +0000">
+    <title>Miami Night</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270102070000 +0000" stop="20270102110000 +0000">
+    <title>#Totalmusic80s</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270102110000 +0000" stop="20270102150000 +0000">
+    <title>Golden Decade</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270102150000 +0000" stop="20270102190000 +0000">
+    <title>Totalmusic 80s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270102190000 +0000" stop="20270102230000 +0000">
+    <title>Emotion</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270102230000 +0000" stop="20270103030000 +0000">
+    <title>Retro Hits</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270103030000 +0000" stop="20270103070000 +0000">
+    <title>Miami Night</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270103070000 +0000" stop="20270103110000 +0000">
+    <title>#Totalmusic80s</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270103110000 +0000" stop="20270103150000 +0000">
+    <title>Golden Decade</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270103150000 +0000" stop="20270103190000 +0000">
+    <title>Totalmusic 80s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270103190000 +0000" stop="20270103230000 +0000">
+    <title>Emotion</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270103230000 +0000" stop="20270104030000 +0000">
+    <title>Retro Hits</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270104030000 +0000" stop="20270104070000 +0000">
+    <title>Miami Night</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270104070000 +0000" stop="20270104110000 +0000">
+    <title>#Totalmusic80s</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270104110000 +0000" stop="20270104150000 +0000">
+    <title>Golden Decade</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270104150000 +0000" stop="20270104190000 +0000">
+    <title>Totalmusic 80s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270104190000 +0000" stop="20270104230000 +0000">
+    <title>Emotion</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270104230000 +0000" stop="20270105030000 +0000">
+    <title>Retro Hits</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270105030000 +0000" stop="20270105070000 +0000">
+    <title>Miami Night</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270105070000 +0000" stop="20270105110000 +0000">
+    <title>#Totalmusic80s</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270105110000 +0000" stop="20270105150000 +0000">
+    <title>Golden Decade</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270105150000 +0000" stop="20270105190000 +0000">
+    <title>Totalmusic 80s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270105190000 +0000" stop="20270105230000 +0000">
+    <title>Emotion</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270105230000 +0000" stop="20270106030000 +0000">
+    <title>Retro Hits</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270106030000 +0000" stop="20270106070000 +0000">
+    <title>Miami Night</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270106070000 +0000" stop="20270106110000 +0000">
+    <title>#Totalmusic80s</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270106110000 +0000" stop="20270106150000 +0000">
+    <title>Golden Decade</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270106150000 +0000" stop="20270106190000 +0000">
+    <title>Totalmusic 80s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270106190000 +0000" stop="20270106230000 +0000">
+    <title>Emotion</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270106230000 +0000" stop="20270107030000 +0000">
+    <title>Retro Hits</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270107030000 +0000" stop="20270107070000 +0000">
+    <title>Miami Night</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270107070000 +0000" stop="20270107110000 +0000">
+    <title>#Totalmusic80s</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270107110000 +0000" stop="20270107150000 +0000">
+    <title>Golden Decade</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270107150000 +0000" stop="20270107190000 +0000">
+    <title>Totalmusic 80s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270107190000 +0000" stop="20270107230000 +0000">
+    <title>Emotion</title>
+  </programme>
+  <programme channel="Totalmusic80s.uk@HD" start="20270107230000 +0000" stop="20270108030000 +0000">
+    <title>Retro Hits</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270101030000 +0000" stop="20270101070000 +0000">
+    <title>Pop Rewind</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270101070000 +0000" stop="20270101110000 +0000">
+    <title>Replay 2000</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270101110000 +0000" stop="20270101150000 +0000">
+    <title>Total Hits</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270101150000 +0000" stop="20270101190000 +0000">
+    <title>Totalmusic 2000s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270101190000 +0000" stop="20270101230000 +0000">
+    <title>Music Non-Stop</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270101230000 +0000" stop="20270102030000 +0000">
+    <title>New Millennium</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270102030000 +0000" stop="20270102070000 +0000">
+    <title>Pop Rewind</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270102070000 +0000" stop="20270102110000 +0000">
+    <title>Replay 2000</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270102110000 +0000" stop="20270102150000 +0000">
+    <title>Total Hits</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270102150000 +0000" stop="20270102190000 +0000">
+    <title>Totalmusic 2000s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270102190000 +0000" stop="20270102230000 +0000">
+    <title>Music Non-Stop</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270102230000 +0000" stop="20270103030000 +0000">
+    <title>New Millennium</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270103030000 +0000" stop="20270103070000 +0000">
+    <title>Pop Rewind</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270103070000 +0000" stop="20270103110000 +0000">
+    <title>Replay 2000</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270103110000 +0000" stop="20270103150000 +0000">
+    <title>Total Hits</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270103150000 +0000" stop="20270103190000 +0000">
+    <title>Totalmusic 2000s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270103190000 +0000" stop="20270103230000 +0000">
+    <title>Music Non-Stop</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270103230000 +0000" stop="20270104030000 +0000">
+    <title>New Millennium</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270104030000 +0000" stop="20270104070000 +0000">
+    <title>Pop Rewind</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270104070000 +0000" stop="20270104110000 +0000">
+    <title>Replay 2000</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270104110000 +0000" stop="20270104150000 +0000">
+    <title>Total Hits</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270104150000 +0000" stop="20270104190000 +0000">
+    <title>Totalmusic 2000s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270104190000 +0000" stop="20270104230000 +0000">
+    <title>Music Non-Stop</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270104230000 +0000" stop="20270105030000 +0000">
+    <title>New Millennium</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270105030000 +0000" stop="20270105070000 +0000">
+    <title>Pop Rewind</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270105070000 +0000" stop="20270105110000 +0000">
+    <title>Replay 2000</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270105110000 +0000" stop="20270105150000 +0000">
+    <title>Total Hits</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270105150000 +0000" stop="20270105190000 +0000">
+    <title>Totalmusic 2000s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270105190000 +0000" stop="20270105230000 +0000">
+    <title>Music Non-Stop</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270105230000 +0000" stop="20270106030000 +0000">
+    <title>New Millennium</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270106030000 +0000" stop="20270106070000 +0000">
+    <title>Pop Rewind</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270106070000 +0000" stop="20270106110000 +0000">
+    <title>Replay 2000</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270106110000 +0000" stop="20270106150000 +0000">
+    <title>Total Hits</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270106150000 +0000" stop="20270106190000 +0000">
+    <title>Totalmusic 2000s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270106190000 +0000" stop="20270106230000 +0000">
+    <title>Music Non-Stop</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270106230000 +0000" stop="20270107030000 +0000">
+    <title>New Millennium</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270107030000 +0000" stop="20270107070000 +0000">
+    <title>Pop Rewind</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270107070000 +0000" stop="20270107110000 +0000">
+    <title>Replay 2000</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270107110000 +0000" stop="20270107150000 +0000">
+    <title>Total Hits</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270107150000 +0000" stop="20270107190000 +0000">
+    <title>Totalmusic 2000s Shuffle</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270107190000 +0000" stop="20270107230000 +0000">
+    <title>Music Non-Stop</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270107230000 +0000" stop="20270108030000 +0000">
+    <title>New Millennium</title>
   </programme>
 </tv>
