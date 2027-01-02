@@ -10,27 +10,64 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 BASE = 'https://epgshare01.online/epgshare01/epg_ripper_'
-FONTES = {
-    'https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml': {
-        'SONY CHANNEL': ('SonyChannel.br@SD', 'Sony Channel'),
-        'AXN': ('AXN.br@SD', 'AXN'),
-        'HISTORY': ('History.br@SD', 'History'),
-        'RECORD NEWS': ('RecordNews.br@SD', 'Record News'),
-        'SBT NEWS HD': ('SBT NEWS HD', 'SBT News'),
-        'TV BRASIL': ('TVBrasil.br@SD', 'TV Brasil'),
-        'PLAY TV': ('PlayTV.br@SD', 'Play TV'),
-        'CANAL UOL': ('CanalUOL.br@SD', 'Canal UOL')},
-    BASE+'PLEX1.xml.gz': {
-        'plex.tv.Documentary+.plex': ('DocumentaryPlus.us@US', 'Documentary+'),
-        'plex.tv.History.Hit.plex': ('HistoryHit.uk@SD', 'History Hit')},
-    BASE+'US2.xml.gz': {'Game+.Game.Plus.HD.us2': ('GamePlus.ca@SD', 'Game+')},
-    BASE+'UK1.xml.gz': {'GB.News.HD.uk': ('GBNews.uk@SD', 'GB News')},
+ORDEM = {
+    1: ('LamoreRockShowWebTV.br', 'Lamore Rock Show WebTV'),
+    2: ('QelloConcertsbyStingray.ca', 'Qello Concerts by Stingray'),
+    3: ('StingrayClassicRock.ca', 'Stingray Classic Rock'),
+    4: ('StingrayAlternative.ca', 'Stingray Alternative'),
+    5: ('StingrayFlashback70s.ca', 'Stingray Flashback 70s'),
+    6: ('Totalmusic80s.uk@HD', 'Totalmusic 80s'),
+    7: ('Totalmusic2000s.uk@HD', 'Totalmusic 2000s'),
+    8: ('StingrayGreatestHits.ca', 'Stingray Greatest Hits'),
+    9: ('ComedyCentral.us', 'Comedy Central US'),
+    10: ('SNLVault.us', 'SNL Vault'),
+    11: ('MrBeanLiveAction.uk', 'Mr Bean Live Action'),
+    12: ('ComedyDynamics.us', 'Comedy Dynamics'),
+    13: ('Lke.br', 'Canal Like'),
+    14: ('SonyChannel.br@SD', 'Sony Channel'),
+    15: ('AXN.br@SD', 'AXN'),
+    16: ('MyTimeMovieNetwork.br', 'MyTime Movie Network Brasil'),
+    18: ('DoctorWhoClassic.us', 'Doctor Who Classic'),
+    19: ('AMCThrillers.us', 'AMC Thrillers'),
+    20: ('DarkMatterTV.us', 'Dark Matter TV'),
+    21: ('TheWalkingDeadUniverse.us', 'The Walking Dead Universe'),
+    22: ('ScaresbyShudder.us', 'Scares by Shudder'),
+    23: ('CampSpoopy.us', 'Camp Spoopy'),
+    24: ('PlayTV.br@SD', 'Play TV'),
+    26: ('GameShowCentral.us', 'Game Show Central'),
+    27: ('MonsterJam.us', 'Monster Jam'),
+    28: ('History.br@SD', 'History'),
+    29: ('HistoryHit.uk@SD', 'History Hit'),
+    30: ('DocumentaryPlus.us@US', 'Documentary+'),
+    31: ('BloombergOriginals.us', 'Bloomberg Originals'),
+    32: ('Unidentified.us', 'Unidentified'),
+    33: ('EnglishClubTV.uk', 'English Club TV'),
+    34: ('CanalUOL.br@SD', 'Canal UOL'),
+    35: ('TVBrasil.br@SD', 'TV Brasil'),
+    36: ('CanalGov.br', 'Canal Gov'),
+    37: ('RedeBrasil.br', 'Rede Brasil'),
 }
-CANAIS = dict(par for mapa in FONTES.values() for par in mapa.values())
+
+def mapa(origens):
+    return {origem: ORDEM[i] for i, origem in origens.items()}
+
+PLEX = {2:'Qello.Concerts', 10:'SNL.Vault', 12:'Comedy.Dynamics',
+        18:'Classic.Doctor.Who', 19:'AMC.Thrillers', 20:'Dark.Matter.TV',
+        21:'The.Walking.Dead.Universe', 22:'Scares.by.Shudder', 23:'Camp.Spoopy',
+        26:'Game.Show.Central', 27:'Monster.Jam', 29:'History.Hit', 30:'Documentary+',
+        31:'Bloomberg.Originals', 32:'Unidentified'}
+FONTES = {
+    'https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml':
+        mapa({13:'LIKE', 14:'SONY CHANNEL', 15:'AXN', 24:'PLAY TV', 28:'HISTORY',
+              34:'CANAL UOL', 35:'TV BRASIL', 36:'Canal GOV HD'}),
+    BASE+'PLEX1.xml.gz': mapa({i:'plex.tv.'+v+'.plex' for i,v in PLEX.items()}),
+    BASE+'US2.xml.gz': mapa({9:'Comedy.Central.HD.us2'}),
+    'https://dearbulut.github.io/iptv/epg/guide.xml.gz':
+        mapa({i:ORDEM[i][0].split('@')[0] for i in [1,3,4,5,8,11,16,33,37,*PLEX]}),
+}
+CANAIS = dict(ORDEM.values())
 MUSICA = {'Totalmusic80s.uk@HD': 'totalmusic80s', 'Totalmusic2000s.uk@HD': 'totalmusic00s'}
-CANAIS.update({'CINDIETV.br@HD': 'CINDIE TV', 'Totalmusic80s.uk@HD': 'Totalmusic 80s',
-               'Totalmusic2000s.uk@HD': 'Totalmusic 2000s'})
-OPCIONAIS = {*MUSICA, 'CINDIETV.br@HD', 'SonyChannel.br@SD', 'History.br@SD', 'AXN.br@SD'}
+OPCIONAIS = set(CANAIS) - {ORDEM[i][0] for i in (24,29,30,34,35)}
 ERROS = (subprocess.CalledProcessError, OSError, ValueError, KeyError, TypeError, AttributeError, OverflowError)
 FORMATO = '%Y%m%d%H%M%S %z'
 UTC = dt.timezone.utc
@@ -86,35 +123,17 @@ def musica(slug):
             grade[inicio] = (fim, titulo)
     return grade
 
-def cindie(agora):
-    grade = {}
-    for deslocamento in range(-1, 4):
-        dia = agora.date() + dt.timedelta(days=deslocamento)
-        try:
-            dados = consultar_json('https://epg.provider.plex.tv/grid?'
-                                   f'channelGridKey=6685ad945ffde3f71a3977d5&date={dia}')
-            for item in dados['MediaContainer']['Metadata']:
-                titulo = (item.get('grandparentTitle') or item.get('title') or '').strip()
-                for midia in item['Media']:
-                    inicio, fim = (dt.datetime.fromtimestamp(midia[k], UTC)
-                                   for k in ('beginsAt', 'endsAt'))
-                    if titulo and inicio < fim:
-                        grade[inicio] = (fim, titulo)
-        except ERROS as erro:
-            print('::warning::CINDIE TV', dia, type(erro).__name__)
-    return grade
-
-
 def gerar():
     agora = dt.datetime.now(UTC)
     anterior = ler(SAIDA, {k:(k,v) for k,v in CANAIS.items()}) if SAIDA.exists() else {}
     novos = {}
     for url, mapa in FONTES.items():
         try:
-            novos.update(baixar(url, mapa))
+            for cid, grade in baixar(url, mapa).items():
+                if any(fim > agora for fim, _ in grade.values()):
+                    novos.setdefault(cid, grade)
         except (subprocess.CalledProcessError, OSError, EOFError, ET.ParseError, ValueError) as erro:
             print('::warning::Falha em', url, type(erro).__name__)
-    novos['CINDIETV.br@HD'] = cindie(agora)
     for cid, slug in MUSICA.items():
         try:
             novos[cid] = musica(slug)
@@ -131,13 +150,21 @@ def gerar():
                 print('::warning::Sem grade futura para', nome)
                 continue
             sys.exit('Sem grade válida para '+nome+'. Arquivo anterior preservado.')
+        grade = {i:v for i,v in grade.items() if v[0] > agora-dt.timedelta(days=1)
+                 and i < agora+dt.timedelta(days=8)}
+        if not grade:
+            continue
         ET.SubElement(ET.SubElement(tv, 'channel', id=cid), 'display-name').text = nome
         novos[cid] = grade
         print(nome, len(grade))
     for canal in tv.findall('channel'):
         cid = canal.get('id')
         grade = novos[cid]
-        for inicio, (fim, titulo) in sorted(grade.items()):
+        horarios = sorted(grade)
+        for j, inicio in enumerate(horarios):
+            fim, titulo = grade[inicio]
+            if j+1 < len(horarios):
+                fim = min(fim, horarios[j+1])
             evento = ET.SubElement(tv, 'programme', channel=cid,
                                    start=inicio.strftime(FORMATO), stop=fim.strftime(FORMATO))
             ET.SubElement(evento, 'title').text = titulo
