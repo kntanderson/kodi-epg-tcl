@@ -102,42 +102,6 @@
   <channel id="RedeBrasil.br">
     <display-name>Rede Brasil</display-name>
   </channel>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101011000 +0000" stop="20270101030200 +0000">
-    <title>Bachman &amp; Turner - Live</title>
-  </programme>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101030200 +0000" stop="20270101050000 +0000">
-    <title>Def Leppard - Hysteria At The O2</title>
-  </programme>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101050000 +0000" stop="20270101070100 +0000">
-    <title>Elton John: Live in London 2013</title>
-  </programme>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101070100 +0000" stop="20270101091800 +0000">
-    <title>Paul McCartney - The Space Within US</title>
-  </programme>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101091800 +0000" stop="20270101100300 +0000">
-    <title>Bastille - Reading and Leeds Festival 2022</title>
-  </programme>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101100300 +0000" stop="20270101113000 +0000">
-    <title>The Everly Brothers Reunion Concert</title>
-  </programme>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101113000 +0000" stop="20270101144200 +0000">
-    <title>Lynyrd Skynyrd: Gone With the Wind</title>
-  </programme>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101144200 +0000" stop="20270101165400 +0000">
-    <title>Toto - Falling In Between</title>
-  </programme>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101165400 +0000" stop="20270101194000 +0000">
-    <title>Journey - Live in Manila</title>
-  </programme>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101194000 +0000" stop="20270101212100 +0000">
-    <title>Heart - Live At The Royal Albert Hall</title>
-  </programme>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101212100 +0000" stop="20270101231800 +0000">
-    <title>Def Leppard - Hysteria At The O2</title>
-  </programme>
-  <programme channel="QelloConcertsbyStingray.ca" start="20270101231800 +0000" stop="20270102015200 +0000">
-    <title>Various Artists - Move Me Brightly: Celebrating Jerry Garcia's 70th Birthday</title>
-  </programme>
   <programme channel="QelloConcertsbyStingray.ca" start="20270102015200 +0000" stop="20270102034200 +0000">
     <title>Alabama &amp; Friends - Live at the Ryman</title>
   </programme>
@@ -267,23 +231,44 @@
   <programme channel="QelloConcertsbyStingray.ca" start="20270104235600 +0000" stop="20270105011200 +0000">
     <title>Johnny Cash: Live at Montreux 1994</title>
   </programme>
-  <programme channel="StingrayClassicRock.ca" start="20270101000000 +0000" stop="20270101130000 +0000">
-    <title>Classic Rock</title>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105011200 +0000" stop="20270105021600 +0000">
+    <title>Tom Petty &amp; The Heartbreakers - Live at Soundstage</title>
   </programme>
-  <programme channel="StingrayClassicRock.ca" start="20270101130000 +0000" stop="20270101150000 +0000">
-    <title>Stingray Classic Rock</title>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105021600 +0000" stop="20270105050000 +0000">
+    <title>Eric Clapton &amp; Steve Winwood - Live from Madison Square Garden</title>
   </programme>
-  <programme channel="StingrayClassicRock.ca" start="20270101150000 +0000" stop="20270101170000 +0000">
-    <title>Stingray Classic Rock</title>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105050000 +0000" stop="20270105062500 +0000">
+    <title>The Everly Brothers Reunion Concert</title>
   </programme>
-  <programme channel="StingrayClassicRock.ca" start="20270101170000 +0000" stop="20270101190000 +0000">
-    <title>Stingray Classic Rock</title>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105062500 +0000" stop="20270105085300 +0000">
+    <title>George Michael - Live in London</title>
   </programme>
-  <programme channel="StingrayClassicRock.ca" start="20270101190000 +0000" stop="20270101210000 +0000">
-    <title>Stingray Classic Rock</title>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105085300 +0000" stop="20270105090800 +0000">
+    <title>Qello Concerts' Best</title>
   </programme>
-  <programme channel="StingrayClassicRock.ca" start="20270101210000 +0000" stop="20270101230000 +0000">
-    <title>Stingray Classic Rock</title>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105090800 +0000" stop="20270105105900 +0000">
+    <title>Depeche Mode - Rock Am Ring</title>
+  </programme>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105105900 +0000" stop="20270105131400 +0000">
+    <title>A-ha: Unplugged - Summer Solstice</title>
+  </programme>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105131400 +0000" stop="20270105144200 +0000">
+    <title>John Denver - Rocky Mountain High: Live In Japan</title>
+  </programme>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105144200 +0000" stop="20270105155300 +0000">
+    <title>Jerry Lee Lewis - Jerry Lee Lewis and Friends</title>
+  </programme>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105155300 +0000" stop="20270105174600 +0000">
+    <title>Duran Duran - A Diamond In The Mind</title>
+  </programme>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105174600 +0000" stop="20270105190900 +0000">
+    <title>Maroon 5 -- Live in London 2014</title>
+  </programme>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105190900 +0000" stop="20270105200700 +0000">
+    <title>Snow Patrol - Live at Somerset House</title>
+  </programme>
+  <programme channel="QelloConcertsbyStingray.ca" start="20270105200700 +0000" stop="20270105223000 +0000">
+    <title>The Doobie Brothers - Live At Wolf Trap</title>
   </programme>
   <programme channel="StingrayClassicRock.ca" start="20270101230000 +0000" stop="20270102000000 +0000">
     <title>Stingray Classic Rock</title>
@@ -357,32 +342,20 @@
   <programme channel="StingrayClassicRock.ca" start="20270103170000 +0000" stop="20270103190000 +0000">
     <title>Stingray Classic Rock</title>
   </programme>
-  <programme channel="StingrayAlternative.ca" start="20270101000000 +0000" stop="20270102000000 +0000">
-    <title>Alternative</title>
+  <programme channel="StingrayClassicRock.ca" start="20270103190000 +0000" stop="20270103210000 +0000">
+    <title>Stingray Classic Rock</title>
+  </programme>
+  <programme channel="StingrayClassicRock.ca" start="20270103210000 +0000" stop="20270103230000 +0000">
+    <title>Stingray Classic Rock</title>
+  </programme>
+  <programme channel="StingrayClassicRock.ca" start="20270103230000 +0000" stop="20270104010000 +0000">
+    <title>Stingray Classic Rock</title>
   </programme>
   <programme channel="StingrayAlternative.ca" start="20270102000000 +0000" stop="20270103000000 +0000">
     <title>Alternative</title>
   </programme>
   <programme channel="StingrayAlternative.ca" start="20270103000000 +0000" stop="20270104000000 +0000">
     <title>Alternative</title>
-  </programme>
-  <programme channel="StingrayFlashback70s.ca" start="20270101000000 +0000" stop="20270101130000 +0000">
-    <title>Flashback 70s</title>
-  </programme>
-  <programme channel="StingrayFlashback70s.ca" start="20270101130000 +0000" stop="20270101150000 +0000">
-    <title>Stingray Flashback 70's</title>
-  </programme>
-  <programme channel="StingrayFlashback70s.ca" start="20270101150000 +0000" stop="20270101170000 +0000">
-    <title>Stingray Flashback 70's</title>
-  </programme>
-  <programme channel="StingrayFlashback70s.ca" start="20270101170000 +0000" stop="20270101190000 +0000">
-    <title>Stingray Flashback 70's</title>
-  </programme>
-  <programme channel="StingrayFlashback70s.ca" start="20270101190000 +0000" stop="20270101210000 +0000">
-    <title>Stingray Flashback 70's</title>
-  </programme>
-  <programme channel="StingrayFlashback70s.ca" start="20270101210000 +0000" stop="20270101230000 +0000">
-    <title>Stingray Flashback 70's</title>
   </programme>
   <programme channel="StingrayFlashback70s.ca" start="20270101230000 +0000" stop="20270102000000 +0000">
     <title>Stingray Flashback 70's</title>
@@ -456,23 +429,14 @@
   <programme channel="StingrayFlashback70s.ca" start="20270103170000 +0000" stop="20270103190000 +0000">
     <title>Stingray Flashback 70's</title>
   </programme>
-  <programme channel="Totalmusic80s.uk@HD" start="20270101030000 +0000" stop="20270101070000 +0000">
-    <title>Miami Night</title>
+  <programme channel="StingrayFlashback70s.ca" start="20270103190000 +0000" stop="20270103210000 +0000">
+    <title>Stingray Flashback 70's</title>
   </programme>
-  <programme channel="Totalmusic80s.uk@HD" start="20270101070000 +0000" stop="20270101110000 +0000">
-    <title>#Totalmusic80s</title>
+  <programme channel="StingrayFlashback70s.ca" start="20270103210000 +0000" stop="20270103230000 +0000">
+    <title>Stingray Flashback 70's</title>
   </programme>
-  <programme channel="Totalmusic80s.uk@HD" start="20270101110000 +0000" stop="20270101150000 +0000">
-    <title>Golden Decade</title>
-  </programme>
-  <programme channel="Totalmusic80s.uk@HD" start="20270101150000 +0000" stop="20270101190000 +0000">
-    <title>Totalmusic 80s Shuffle</title>
-  </programme>
-  <programme channel="Totalmusic80s.uk@HD" start="20270101190000 +0000" stop="20270101230000 +0000">
-    <title>Emotion</title>
-  </programme>
-  <programme channel="Totalmusic80s.uk@HD" start="20270101230000 +0000" stop="20270102030000 +0000">
-    <title>Retro Hits</title>
+  <programme channel="StingrayFlashback70s.ca" start="20270103230000 +0000" stop="20270104010000 +0000">
+    <title>Stingray Flashback 70's</title>
   </programme>
   <programme channel="Totalmusic80s.uk@HD" start="20270102030000 +0000" stop="20270102070000 +0000">
     <title>Miami Night</title>
@@ -582,23 +546,23 @@
   <programme channel="Totalmusic80s.uk@HD" start="20270107230000 +0000" stop="20270108030000 +0000">
     <title>Retro Hits</title>
   </programme>
-  <programme channel="Totalmusic2000s.uk@HD" start="20270101030000 +0000" stop="20270101070000 +0000">
-    <title>Pop Rewind</title>
+  <programme channel="Totalmusic80s.uk@HD" start="20270108030000 +0000" stop="20270108070000 +0000">
+    <title>Miami Night</title>
   </programme>
-  <programme channel="Totalmusic2000s.uk@HD" start="20270101070000 +0000" stop="20270101110000 +0000">
-    <title>Replay 2000</title>
+  <programme channel="Totalmusic80s.uk@HD" start="20270108070000 +0000" stop="20270108110000 +0000">
+    <title>#Totalmusic80s</title>
   </programme>
-  <programme channel="Totalmusic2000s.uk@HD" start="20270101110000 +0000" stop="20270101150000 +0000">
-    <title>Total Hits</title>
+  <programme channel="Totalmusic80s.uk@HD" start="20270108110000 +0000" stop="20270108150000 +0000">
+    <title>Golden Decade</title>
   </programme>
-  <programme channel="Totalmusic2000s.uk@HD" start="20270101150000 +0000" stop="20270101190000 +0000">
-    <title>Totalmusic 2000s Shuffle</title>
+  <programme channel="Totalmusic80s.uk@HD" start="20270108150000 +0000" stop="20270108190000 +0000">
+    <title>Totalmusic 80s Shuffle</title>
   </programme>
-  <programme channel="Totalmusic2000s.uk@HD" start="20270101190000 +0000" stop="20270101230000 +0000">
-    <title>Music Non-Stop</title>
+  <programme channel="Totalmusic80s.uk@HD" start="20270108190000 +0000" stop="20270108230000 +0000">
+    <title>Emotion</title>
   </programme>
-  <programme channel="Totalmusic2000s.uk@HD" start="20270101230000 +0000" stop="20270102030000 +0000">
-    <title>New Millennium</title>
+  <programme channel="Totalmusic80s.uk@HD" start="20270108230000 +0000" stop="20270109030000 +0000">
+    <title>Retro Hits</title>
   </programme>
   <programme channel="Totalmusic2000s.uk@HD" start="20270102030000 +0000" stop="20270102070000 +0000">
     <title>Pop Rewind</title>
@@ -708,20 +672,23 @@
   <programme channel="Totalmusic2000s.uk@HD" start="20270107230000 +0000" stop="20270108030000 +0000">
     <title>New Millennium</title>
   </programme>
-  <programme channel="StingrayGreatestHits.ca" start="20270101130000 +0000" stop="20270101150000 +0000">
-    <title>Stingray Greatest Hits</title>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270108030000 +0000" stop="20270108070000 +0000">
+    <title>Pop Rewind</title>
   </programme>
-  <programme channel="StingrayGreatestHits.ca" start="20270101150000 +0000" stop="20270101170000 +0000">
-    <title>Stingray Greatest Hits</title>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270108070000 +0000" stop="20270108110000 +0000">
+    <title>Replay 2000</title>
   </programme>
-  <programme channel="StingrayGreatestHits.ca" start="20270101170000 +0000" stop="20270101190000 +0000">
-    <title>Stingray Greatest Hits</title>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270108110000 +0000" stop="20270108150000 +0000">
+    <title>Total Hits</title>
   </programme>
-  <programme channel="StingrayGreatestHits.ca" start="20270101190000 +0000" stop="20270101210000 +0000">
-    <title>Stingray Greatest Hits</title>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270108150000 +0000" stop="20270108190000 +0000">
+    <title>Totalmusic 2000s Shuffle</title>
   </programme>
-  <programme channel="StingrayGreatestHits.ca" start="20270101210000 +0000" stop="20270101230000 +0000">
-    <title>Stingray Greatest Hits</title>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270108190000 +0000" stop="20270108230000 +0000">
+    <title>Music Non-Stop</title>
+  </programme>
+  <programme channel="Totalmusic2000s.uk@HD" start="20270108230000 +0000" stop="20270109030000 +0000">
+    <title>New Millennium</title>
   </programme>
   <programme channel="StingrayGreatestHits.ca" start="20270101230000 +0000" stop="20270102010000 +0000">
     <title>Stingray Greatest Hits</title>
@@ -789,8 +756,14 @@
   <programme channel="StingrayGreatestHits.ca" start="20270103170000 +0000" stop="20270103190000 +0000">
     <title>Stingray Greatest Hits</title>
   </programme>
-  <programme channel="ComedyCentral.us" start="20270101060000 +0000" stop="20270101063000 +0000">
-    <title>South Park</title>
+  <programme channel="StingrayGreatestHits.ca" start="20270103190000 +0000" stop="20270103210000 +0000">
+    <title>Stingray Greatest Hits</title>
+  </programme>
+  <programme channel="StingrayGreatestHits.ca" start="20270103210000 +0000" stop="20270103230000 +0000">
+    <title>Stingray Greatest Hits</title>
+  </programme>
+  <programme channel="StingrayGreatestHits.ca" start="20270103230000 +0000" stop="20270104010000 +0000">
+    <title>Stingray Greatest Hits</title>
   </programme>
   <programme channel="ComedyCentral.us" start="20270101063000 +0000" stop="20270101070000 +0000">
     <title>South Park</title>
@@ -1284,84 +1257,6 @@
   <programme channel="ComedyCentral.us" start="20270105053000 +0000" stop="20270105060000 +0000">
     <title>Family Guy</title>
   </programme>
-  <programme channel="SNLVault.us" start="20270101002300 +0000" stop="20270101011700 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101011700 +0000" stop="20270101022100 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101022100 +0000" stop="20270101031200 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101031200 +0000" stop="20270101040500 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101040500 +0000" stop="20270101045200 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101045200 +0000" stop="20270101054700 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101054700 +0000" stop="20270101063900 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101063900 +0000" stop="20270101073700 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101073700 +0000" stop="20270101083900 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101083900 +0000" stop="20270101093900 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101093900 +0000" stop="20270101103900 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101103900 +0000" stop="20270101113800 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101113800 +0000" stop="20270101123500 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101123500 +0000" stop="20270101132700 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101132700 +0000" stop="20270101142300 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101142300 +0000" stop="20270101151500 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101151500 +0000" stop="20270101161000 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101161000 +0000" stop="20270101170600 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101170600 +0000" stop="20270101175900 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101175900 +0000" stop="20270101185400 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101185400 +0000" stop="20270101194900 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101194900 +0000" stop="20270101204800 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101204800 +0000" stop="20270101214500 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101214500 +0000" stop="20270101223900 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101223900 +0000" stop="20270101233300 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
-  <programme channel="SNLVault.us" start="20270101233300 +0000" stop="20270102002900 +0000">
-    <title>Saturday Night Live</title>
-  </programme>
   <programme channel="SNLVault.us" start="20270102002900 +0000" stop="20270102012500 +0000">
     <title>Saturday Night Live</title>
   </programme>
@@ -1590,89 +1485,80 @@
   <programme channel="SNLVault.us" start="20270104222800 +0000" stop="20270104232200 +0000">
     <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101132503 +0000" stop="20270101135607 +0000">
-    <title>Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270104232200 +0000" stop="20270105001800 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101135607 +0000" stop="20270101142439 +0000">
-    <title>Back to School Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105001800 +0000" stop="20270105010700 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101142439 +0000" stop="20270101145538 +0000">
-    <title>Tee Off, Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105010700 +0000" stop="20270105020200 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101145538 +0000" stop="20270101145539 +0000">
-    <title>Good Night Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105020200 +0000" stop="20270105025800 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101145539 +0000" stop="20270101152546 +0000">
-    <title>Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105025800 +0000" stop="20270105035400 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101152546 +0000" stop="20270101155802 +0000">
-    <title>Hair by Mr Bean of London</title>
+  <programme channel="SNLVault.us" start="20270105035400 +0000" stop="20270105044600 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101155802 +0000" stop="20270101155803 +0000">
-    <title>Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105044600 +0000" stop="20270105053800 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101155803 +0000" stop="20270101162719 +0000">
-    <title>Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105053800 +0000" stop="20270105062400 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101162719 +0000" stop="20270101165832 +0000">
-    <title>The Return of Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105062400 +0000" stop="20270105072700 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101165832 +0000" stop="20270101172719 +0000">
-    <title>The Curse of Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105082300 +0000" stop="20270105092100 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101172719 +0000" stop="20270101172720 +0000">
-    <title>Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105092100 +0000" stop="20270105101800 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101172720 +0000" stop="20270101175527 +0000">
-    <title>Mr Bean goes to Town</title>
+  <programme channel="SNLVault.us" start="20270105101800 +0000" stop="20270105111600 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101175527 +0000" stop="20270101182610 +0000">
-    <title>The Trouble with Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105111600 +0000" stop="20270105121300 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101182610 +0000" stop="20270101182611 +0000">
-    <title>Mr Bean Rides Again</title>
+  <programme channel="SNLVault.us" start="20270105121300 +0000" stop="20270105130800 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101182611 +0000" stop="20270101185559 +0000">
-    <title>Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105130800 +0000" stop="20270105140500 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101185559 +0000" stop="20270101185600 +0000">
-    <title>Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105140500 +0000" stop="20270105150000 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101185600 +0000" stop="20270101192728 +0000">
-    <title>Merry Christmas Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105150000 +0000" stop="20270105155600 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101192728 +0000" stop="20270101195800 +0000">
-    <title>Mr Bean in Room 426</title>
+  <programme channel="SNLVault.us" start="20270105155600 +0000" stop="20270105165900 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101195800 +0000" stop="20270101202624 +0000">
-    <title>Mind the Baby, Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105165900 +0000" stop="20270105180200 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101202624 +0000" stop="20270101205728 +0000">
-    <title>Do it Yourself Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105180200 +0000" stop="20270105190800 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101205728 +0000" stop="20270101212600 +0000">
-    <title>Back to School Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105190800 +0000" stop="20270105201000 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101212600 +0000" stop="20270101215700 +0000">
-    <title>Tee Off, Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105201000 +0000" stop="20270105211600 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101215700 +0000" stop="20270101222708 +0000">
-    <title>Good Night Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105211600 +0000" stop="20270105222400 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101222708 +0000" stop="20270101225924 +0000">
-    <title>Hair by Mr Bean of London</title>
+  <programme channel="SNLVault.us" start="20270105222400 +0000" stop="20270105231800 +0000">
+    <title>Saturday Night Live</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101225924 +0000" stop="20270101232840 +0000">
-    <title>Mr Bean</title>
-  </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101232840 +0000" stop="20270101235953 +0000">
-    <title>The Return of Mr Bean</title>
-  </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101235953 +0000" stop="20270101235954 +0000">
-    <title>Mr Bean</title>
-  </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270101235954 +0000" stop="20270102002841 +0000">
-    <title>The Curse of Mr Bean</title>
+  <programme channel="SNLVault.us" start="20270105231800 +0000" stop="20270106001400 +0000">
+    <title>Saturday Night Live</title>
   </programme>
   <programme channel="MrBeanLiveAction.uk" start="20270102002841 +0000" stop="20270102005713 +0000">
     <title>Back to School Mr Bean</title>
@@ -1987,100 +1873,52 @@
     <title>Mr Bean Rides Again</title>
   </programme>
   <programme channel="MrBeanLiveAction.uk" start="20270103180807 +0000" stop="20270103183935 +0000">
-    <title>Mr Bean</title>
+    <title>Merry Christmas Mr Bean</title>
   </programme>
   <programme channel="MrBeanLiveAction.uk" start="20270103183935 +0000" stop="20270103191007 +0000">
+    <title>Mr Bean in Room 426</title>
+  </programme>
+  <programme channel="MrBeanLiveAction.uk" start="20270103191007 +0000" stop="20270103191008 +0000">
     <title>Mr Bean</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270103191007 +0000" stop="20270103193832 +0000">
-    <title>Mr Bean</title>
+  <programme channel="MrBeanLiveAction.uk" start="20270103191008 +0000" stop="20270103193832 +0000">
+    <title>Mind the Baby, Mr Bean</title>
   </programme>
   <programme channel="MrBeanLiveAction.uk" start="20270103193832 +0000" stop="20270103200936 +0000">
-    <title>Mr Bean</title>
+    <title>Do it Yourself Mr Bean</title>
   </programme>
   <programme channel="MrBeanLiveAction.uk" start="20270103200936 +0000" stop="20270103203808 +0000">
-    <title>Mr Bean</title>
+    <title>Back to School Mr Bean</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270103203808 +0000" stop="20270103210908 +0000">
-    <title>Mr Bean</title>
+  <programme channel="MrBeanLiveAction.uk" start="20270103203808 +0000" stop="20270103210907 +0000">
+    <title>Tee Off, Mr Bean</title>
+  </programme>
+  <programme channel="MrBeanLiveAction.uk" start="20270103210907 +0000" stop="20270103210908 +0000">
+    <title>Good Night Mr Bean</title>
   </programme>
   <programme channel="MrBeanLiveAction.uk" start="20270103210908 +0000" stop="20270103213915 +0000">
     <title>Mr Bean</title>
   </programme>
   <programme channel="MrBeanLiveAction.uk" start="20270103213915 +0000" stop="20270103221131 +0000">
+    <title>Hair by Mr Bean of London</title>
+  </programme>
+  <programme channel="MrBeanLiveAction.uk" start="20270103221131 +0000" stop="20270103221132 +0000">
     <title>Mr Bean</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270103221131 +0000" stop="20270103224048 +0000">
+  <programme channel="MrBeanLiveAction.uk" start="20270103221132 +0000" stop="20270103224048 +0000">
     <title>Mr Bean</title>
   </programme>
   <programme channel="MrBeanLiveAction.uk" start="20270103224048 +0000" stop="20270103231201 +0000">
-    <title>Mr Bean</title>
+    <title>The Return of Mr Bean</title>
   </programme>
   <programme channel="MrBeanLiveAction.uk" start="20270103231201 +0000" stop="20270103234048 +0000">
+    <title>The Curse of Mr Bean</title>
+  </programme>
+  <programme channel="MrBeanLiveAction.uk" start="20270103234048 +0000" stop="20270103234049 +0000">
     <title>Mr Bean</title>
   </programme>
-  <programme channel="MrBeanLiveAction.uk" start="20270103234048 +0000" stop="20270104000856 +0000">
-    <title>Mr Bean</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101004000 +0000" stop="20270101015500 +0000">
-    <title>Gabriel Iglesias: I'm Not Fat... I'm Fluffy</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101015500 +0000" stop="20270101034000 +0000">
-    <title>Gabriel Iglesias: Aloha Fluffy</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101034000 +0000" stop="20270101045400 +0000">
-    <title>Gina Yashere: Laughing To America</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101045400 +0000" stop="20270101055900 +0000">
-    <title>Lance Woods: Undeniable</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101055900 +0000" stop="20270101062500 +0000">
-    <title>Landry: Hair Chronicles</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101062500 +0000" stop="20270101072900 +0000">
-    <title>Jackie Fabulous: Menoplause</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101072900 +0000" stop="20270101075400 +0000">
-    <title>Jasmine Ellis: Nobody's Queen</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101075400 +0000" stop="20270101091600 +0000">
-    <title>Tom Segura: Completely Normal</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101091600 +0000" stop="20270101105800 +0000">
-    <title>Sinbad: Make Me Wanna Holla</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101105800 +0000" stop="20270101120700 +0000">
-    <title>Alonzo Bodden: Historically Incorrect</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101120700 +0000" stop="20270101131000 +0000">
-    <title>My Breakfast With Blassie</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101131000 +0000" stop="20270101141600 +0000">
-    <title>Arnez J: Racially Motivated</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101141600 +0000" stop="20270101154600 +0000">
-    <title>Bob the Drag Queen: This Is Wild</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101154600 +0000" stop="20270101163100 +0000">
-    <title>Jeff Dunham's 250th Red, White, And Blue Birthday Special</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101163100 +0000" stop="20270101180500 +0000">
-    <title>Jeff Dunham: All Over the Map</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101180500 +0000" stop="20270101195400 +0000">
-    <title>Jeff Dunham: Controlled Chaos</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101195400 +0000" stop="20270101204200 +0000">
-    <title>Jeff Dunham: I'm With Cupid</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101204200 +0000" stop="20270101221300 +0000">
-    <title>Jeff Dunham: Minding the Monsters</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101221300 +0000" stop="20270101234100 +0000">
-    <title>Jeff Dunham: Spark of Insanity</title>
-  </programme>
-  <programme channel="ComedyDynamics.us" start="20270101234100 +0000" stop="20270102010000 +0000">
-    <title>Jeff Dunham: Unhinged in Hollywood</title>
+  <programme channel="MrBeanLiveAction.uk" start="20270103234049 +0000" stop="20270104000856 +0000">
+    <title>Mr Bean goes to Town</title>
   </programme>
   <programme channel="ComedyDynamics.us" start="20270102010000 +0000" stop="20270102022400 +0000">
     <title>Funny Women of a Certain Age</title>
@@ -2259,6 +2097,66 @@
   <programme channel="ComedyDynamics.us" start="20270104213700 +0000" stop="20270104230200 +0000">
     <title>Jim Gaffigan: Quality Time</title>
   </programme>
+  <programme channel="ComedyDynamics.us" start="20270104230200 +0000" stop="20270105001700 +0000">
+    <title>Gabriel Iglesias: Hot and Fluffy</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105001700 +0000" stop="20270105011700 +0000">
+    <title>Jimmy O. Yang: Guess How Much?</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105011700 +0000" stop="20270105022100 +0000">
+    <title>Joel McHale: Live From Pyongyang</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105022100 +0000" stop="20270105031000 +0000">
+    <title>Jeff Dunham: I'm With Cupid</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105031000 +0000" stop="20270105042400 +0000">
+    <title>Larry the Cable Guy: Remain Seated</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105042400 +0000" stop="20270105060200 +0000">
+    <title>Lavell Crawford: New Look Same Funny! (Extended Edition)</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105060200 +0000" stop="20270105070600 +0000">
+    <title>Preacher Lawson: Get To Know Me</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105070600 +0000" stop="20270105084800 +0000">
+    <title>Sinbad: Where U Been?</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105084800 +0000" stop="20270105095400 +0000">
+    <title>Arnez J: Racially Motivated</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105095400 +0000" stop="20270105110000 +0000">
+    <title>The Guest List</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105110000 +0000" stop="20270105120100 +0000">
+    <title>Ward Anderson: Kind of, Sort of, Grown Up</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105120100 +0000" stop="20270105130400 +0000">
+    <title>Tom Rhodes: Light, Sweet, Crude</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105130400 +0000" stop="20270105134400 +0000">
+    <title>Steven Chen: Pretty Good</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105134400 +0000" stop="20270105144500 +0000">
+    <title>Steve Trevino: 'Til Death</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105144500 +0000" stop="20270105155500 +0000">
+    <title>Sklar Brothers: Hipster Ghosts</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105155500 +0000" stop="20270105164400 +0000">
+    <title>Robert Mac: Know More</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105164400 +0000" stop="20270105180800 +0000">
+    <title>Paul Rodriguez: The Here and Wow</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105180800 +0000" stop="20270105194200 +0000">
+    <title>Jeff Dunham: All Over the Map</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105194200 +0000" stop="20270105210000 +0000">
+    <title>Jeff Dunham: Arguing With Myself</title>
+  </programme>
+  <programme channel="ComedyDynamics.us" start="20270105210000 +0000" stop="20270105224900 +0000">
+    <title>Jeff Dunham: Controlled Chaos</title>
+  </programme>
   <programme channel="Lke.br" start="20270101030000 +0000" stop="20270101090000 +0000">
     <title>Dicas do Que Assistir? Aqui Tem!</title>
   </programme>
@@ -2333,15 +2231,6 @@
   </programme>
   <programme channel="Lke.br" start="20270106010000 +0000" stop="20270106030000 +0000">
     <title>Todas as Novidades da Sua TV Por Assinatura</title>
-  </programme>
-  <programme channel="SonyChannel.br@SD" start="20270101025000 +0000" stop="20270101034000 +0000">
-    <title>Shaking The Bar</title>
-  </programme>
-  <programme channel="SonyChannel.br@SD" start="20270101034000 +0000" stop="20270101061500 +0000">
-    <title>Especial - Recarregando para a Ação - Homem-Aranha - Sem para Casa</title>
-  </programme>
-  <programme channel="SonyChannel.br@SD" start="20270101061500 +0000" stop="20270101064500 +0000">
-    <title>The Nanny</title>
   </programme>
   <programme channel="SonyChannel.br@SD" start="20270101064500 +0000" stop="20270101071500 +0000">
     <title>The Nanny</title>
@@ -2708,21 +2597,6 @@
   </programme>
   <programme channel="SonyChannel.br@SD" start="20270106011500 +0000" stop="20270106030000 +0000">
     <title>O Auto da Boa Mentira</title>
-  </programme>
-  <programme channel="AXN.br@SD" start="20270101011000 +0000" stop="20270101031000 +0000">
-    <title>Bacurau</title>
-  </programme>
-  <programme channel="AXN.br@SD" start="20270101031000 +0000" stop="20270101040000 +0000">
-    <title>S.W.A.T.</title>
-  </programme>
-  <programme channel="AXN.br@SD" start="20270101040000 +0000" stop="20270101045000 +0000">
-    <title>S.W.A.T.</title>
-  </programme>
-  <programme channel="AXN.br@SD" start="20270101045000 +0000" stop="20270101054000 +0000">
-    <title>S.W.A.T.</title>
-  </programme>
-  <programme channel="AXN.br@SD" start="20270101054000 +0000" stop="20270101063000 +0000">
-    <title>S.W.A.T.</title>
   </programme>
   <programme channel="AXN.br@SD" start="20270101063000 +0000" stop="20270101072000 +0000">
     <title>S.W.A.T.</title>
@@ -3129,51 +3003,6 @@
   <programme channel="AXN.br@SD" start="20270106011000 +0000" stop="20270106030000 +0000">
     <title>Reação Em Cadeia</title>
   </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101123507 +0000" stop="20270101130524 +0000">
-    <title>Mistletoe over Manhattan</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101130524 +0000" stop="20270101133523 +0000">
-    <title>Nieve de verano</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101133523 +0000" stop="20270101142047 +0000">
-    <title>Dance Together</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101142047 +0000" stop="20270101144531 +0000">
-    <title>Secret Millionaire</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101144531 +0000" stop="20270101151546 +0000">
-    <title>Todo es relativo</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101151546 +0000" stop="20270101160013 +0000">
-    <title>Buried Secrets</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101160013 +0000" stop="20270101170553 +0000">
-    <title>Against the Wild: The Great Elephant Adventure</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101170553 +0000" stop="20270101174504 +0000">
-    <title>The Best Version of Love</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101174504 +0000" stop="20270101185036 +0000">
-    <title>Game of Love</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101185036 +0000" stop="20270101193035 +0000">
-    <title>The Bouquet</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101193035 +0000" stop="20270101203557 +0000">
-    <title>The Music in Me</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101203557 +0000" stop="20270101211522 +0000">
-    <title>Lemonade Stand Romance</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101211522 +0000" stop="20270101222004 +0000">
-    <title>Mistletoe over Manhattan</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101222004 +0000" stop="20270101224020 +0000">
-    <title>Midnight Stallion</title>
-  </programme>
-  <programme channel="MyTimeMovieNetwork.br" start="20270101224020 +0000" stop="20270101230000 +0000">
-    <title>The Baby Proposal</title>
-  </programme>
   <programme channel="MyTimeMovieNetwork.br" start="20270101230000 +0000" stop="20270101230018 +0000">
     <title>La Impostora</title>
   </programme>
@@ -3437,156 +3266,6 @@
   </programme>
   <programme channel="MyTimeMovieNetwork.br" start="20270103221021 +0000" stop="20270104000016 +0000">
     <title>The New Wife</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101003200 +0000" stop="20270101010100 +0000">
-    <title>Doctor Who: Spearhead from Space</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101010100 +0000" stop="20270101012900 +0000">
-    <title>Classic Doctor Who: The Silurians</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101012900 +0000" stop="20270101015600 +0000">
-    <title>Classic Doctor Who: The Silurians</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101015600 +0000" stop="20270101022400 +0000">
-    <title>Classic Doctor Who: The Silurians</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101022400 +0000" stop="20270101025300 +0000">
-    <title>Classic Doctor Who: The Silurians</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101025300 +0000" stop="20270101032100 +0000">
-    <title>Classic Doctor Who: The Silurians</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101032100 +0000" stop="20270101034900 +0000">
-    <title>Classic Doctor Who: The Silurians</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101034900 +0000" stop="20270101041600 +0000">
-    <title>Classic Doctor Who: The Silurians</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101041600 +0000" stop="20270101044500 +0000">
-    <title>Classic Doctor Who</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101044500 +0000" stop="20270101051400 +0000">
-    <title>Classic Doctor Who</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101051400 +0000" stop="20270101054200 +0000">
-    <title>Classic Doctor Who</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101054200 +0000" stop="20270101061100 +0000">
-    <title>Classic Doctor Who</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101061100 +0000" stop="20270101063900 +0000">
-    <title>Classic Doctor Who</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101063900 +0000" stop="20270101070800 +0000">
-    <title>Classic Doctor Who</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101070800 +0000" stop="20270101073700 +0000">
-    <title>Classic Doctor Who</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101073700 +0000" stop="20270101080400 +0000">
-    <title>Classic Doctor Who: Inferno</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101080400 +0000" stop="20270101083000 +0000">
-    <title>Classic Doctor Who: Inferno</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101083000 +0000" stop="20270101085900 +0000">
-    <title>Classic Doctor Who: Inferno</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101085900 +0000" stop="20270101092800 +0000">
-    <title>Classic Doctor Who: Inferno</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101092800 +0000" stop="20270101095600 +0000">
-    <title>Classic Doctor Who: Inferno</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101095600 +0000" stop="20270101102300 +0000">
-    <title>Classic Doctor Who: Inferno</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101102300 +0000" stop="20270101105200 +0000">
-    <title>Classic Doctor Who: Inferno</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101105200 +0000" stop="20270101112100 +0000">
-    <title>Classic Doctor Who: Terror Of The Autons</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101112100 +0000" stop="20270101115000 +0000">
-    <title>Classic Doctor Who: Terror Of The Autons</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101115000 +0000" stop="20270101121700 +0000">
-    <title>Classic Doctor Who: Terror Of The Autons</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101121700 +0000" stop="20270101124400 +0000">
-    <title>Classic Doctor Who: Terror Of The Autons</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101124400 +0000" stop="20270101131200 +0000">
-    <title>Doctor Who: The Mind of Evil</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101131200 +0000" stop="20270101134100 +0000">
-    <title>Doctor Who: The Mind of Evil</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101134100 +0000" stop="20270101141000 +0000">
-    <title>Doctor Who: The Mind of Evil</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101141000 +0000" stop="20270101143900 +0000">
-    <title>Doctor Who: The Mind of Evil</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101143900 +0000" stop="20270101150600 +0000">
-    <title>Doctor Who: The Mind of Evil</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101150600 +0000" stop="20270101153500 +0000">
-    <title>Doctor Who: The Mind of Evil</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101153500 +0000" stop="20270101160300 +0000">
-    <title>Classic Doctor Who</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101160300 +0000" stop="20270101163100 +0000">
-    <title>Classic Doctor Who</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101163100 +0000" stop="20270101165900 +0000">
-    <title>Classic Doctor Who</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101165900 +0000" stop="20270101172900 +0000">
-    <title>Classic Doctor Who</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101172900 +0000" stop="20270101175700 +0000">
-    <title>Classic Doctor Who: Colony In Space</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101175700 +0000" stop="20270101182400 +0000">
-    <title>Classic Doctor Who: Colony In Space</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101182400 +0000" stop="20270101185200 +0000">
-    <title>Classic Doctor Who: Colony In Space</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101185200 +0000" stop="20270101192000 +0000">
-    <title>Classic Doctor Who: Colony In Space</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101192000 +0000" stop="20270101194900 +0000">
-    <title>Classic Doctor Who: Colony In Space</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101194900 +0000" stop="20270101201900 +0000">
-    <title>Classic Doctor Who: Colony In Space</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101201900 +0000" stop="20270101204800 +0000">
-    <title>Classic Doctor Who: The Daemons</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101204800 +0000" stop="20270101211600 +0000">
-    <title>Classic Doctor Who: The Daemons</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101211600 +0000" stop="20270101214500 +0000">
-    <title>Classic Doctor Who: The Daemons</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101214500 +0000" stop="20270101221300 +0000">
-    <title>Classic Doctor Who: The Daemons</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101221300 +0000" stop="20270101224200 +0000">
-    <title>Classic Doctor Who: The Daemons</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101224200 +0000" stop="20270101230900 +0000">
-    <title>Doctor Who: Day of the Daleks</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101230900 +0000" stop="20270101233700 +0000">
-    <title>Doctor Who: Day of the Daleks</title>
-  </programme>
-  <programme channel="DoctorWhoClassic.us" start="20270101233700 +0000" stop="20270102000500 +0000">
-    <title>Doctor Who: Day of the Daleks</title>
   </programme>
   <programme channel="DoctorWhoClassic.us" start="20270102000500 +0000" stop="20270102003400 +0000">
     <title>Doctor Who: Day of the Daleks</title>
@@ -4041,44 +3720,155 @@
   <programme channel="DoctorWhoClassic.us" start="20270104233400 +0000" stop="20270104235900 +0000">
     <title>Classic Doctor Who</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101013600 +0000" stop="20270101030700 +0000">
-    <title>The Den</title>
+  <programme channel="DoctorWhoClassic.us" start="20270104235900 +0000" stop="20270105002700 +0000">
+    <title>Classic Doctor Who: Horror of Fang Rock</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101030700 +0000" stop="20270101051500 +0000">
-    <title>The Clovehitch Killer</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105002700 +0000" stop="20270105005600 +0000">
+    <title>Classic Doctor Who: Horror of Fang Rock</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101051500 +0000" stop="20270101070300 +0000">
-    <title>Relic</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105005600 +0000" stop="20270105012300 +0000">
+    <title>Classic Doctor Who: Horror of Fang Rock</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101070300 +0000" stop="20270101090100 +0000">
-    <title>The Shed</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105012300 +0000" stop="20270105015100 +0000">
+    <title>Classic Doctor Who: Horror of Fang Rock</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101090100 +0000" stop="20270101110600 +0000">
-    <title>Come True</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105015100 +0000" stop="20270105022000 +0000">
+    <title>Classic Doctor Who: Image of the Fendahl</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101110600 +0000" stop="20270101130800 +0000">
-    <title>The Poltergeist of Borley Forest</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105022000 +0000" stop="20270105024800 +0000">
+    <title>Classic Doctor Who: Image of the Fendahl</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101130800 +0000" stop="20270101150000 +0000">
-    <title>Way of the Wicked</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105024800 +0000" stop="20270105031700 +0000">
+    <title>Classic Doctor Who: Image of the Fendahl</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101150000 +0000" stop="20270101163500 +0000">
-    <title>Nobody Gets Out Alive</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105031700 +0000" stop="20270105034200 +0000">
+    <title>Classic Doctor Who: Image of the Fendahl</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101163500 +0000" stop="20270101183100 +0000">
-    <title>The Pact II</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105034200 +0000" stop="20270105041100 +0000">
+    <title>Classic Doctor Who: The Sunmakers</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101183100 +0000" stop="20270101201400 +0000">
-    <title>All Hallows' Eve 2</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105041100 +0000" stop="20270105044000 +0000">
+    <title>Classic Doctor Who: The Sunmakers</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101201400 +0000" stop="20270101215700 +0000">
-    <title>Z</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105044000 +0000" stop="20270105050900 +0000">
+    <title>Classic Doctor Who: The Sunmakers</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101215700 +0000" stop="20270101234700 +0000">
-    <title>Feral</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105050900 +0000" stop="20270105053800 +0000">
+    <title>Classic Doctor Who: The Sunmakers</title>
   </programme>
-  <programme channel="AMCThrillers.us" start="20270101234700 +0000" stop="20270102014000 +0000">
-    <title>Cabin Fever: Patient Zero</title>
+  <programme channel="DoctorWhoClassic.us" start="20270105053800 +0000" stop="20270105060500 +0000">
+    <title>Classic Doctor Who: Underworld</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105060500 +0000" stop="20270105063000 +0000">
+    <title>Classic Doctor Who: Underworld</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105063000 +0000" stop="20270105065700 +0000">
+    <title>Classic Doctor Who: Underworld</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105065700 +0000" stop="20270105072400 +0000">
+    <title>Classic Doctor Who: Underworld</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105072400 +0000" stop="20270105075300 +0000">
+    <title>Classic Doctor Who: The Invasion of Time</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105075300 +0000" stop="20270105082300 +0000">
+    <title>Classic Doctor Who: The Invasion of Time</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105082300 +0000" stop="20270105085300 +0000">
+    <title>Classic Doctor Who: The Invasion of Time</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105085300 +0000" stop="20270105092100 +0000">
+    <title>Classic Doctor Who: The Invasion of Time</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105092100 +0000" stop="20270105095100 +0000">
+    <title>Classic Doctor Who: The Invasion of Time</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105095100 +0000" stop="20270105102100 +0000">
+    <title>Classic Doctor Who: The Invasion of Time</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105102100 +0000" stop="20270105105000 +0000">
+    <title>Classic Doctor Who: The Ribos Operation</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105105000 +0000" stop="20270105111900 +0000">
+    <title>Classic Doctor Who: The Ribos Operation</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105111900 +0000" stop="20270105114800 +0000">
+    <title>Classic Doctor Who: The Ribos Operation</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105114800 +0000" stop="20270105121700 +0000">
+    <title>Classic Doctor Who: The Ribos Operation</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105121700 +0000" stop="20270105124600 +0000">
+    <title>Classic Doctor Who: The Pirate Planet</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105124600 +0000" stop="20270105131600 +0000">
+    <title>Classic Doctor Who: The Pirate Planet</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105131600 +0000" stop="20270105134700 +0000">
+    <title>Classic Doctor Who: The Pirate Planet</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105134700 +0000" stop="20270105141700 +0000">
+    <title>Classic Doctor Who: The Pirate Planet</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105141700 +0000" stop="20270105144500 +0000">
+    <title>Classic Doctor Who: The Stones of Blood</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105144500 +0000" stop="20270105151300 +0000">
+    <title>Classic Doctor Who: The Stones of Blood</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105151300 +0000" stop="20270105154200 +0000">
+    <title>Classic Doctor Who: The Stones of Blood</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105154200 +0000" stop="20270105160900 +0000">
+    <title>Classic Doctor Who: The Stones of Blood</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105160900 +0000" stop="20270105163800 +0000">
+    <title>Classic Doctor Who: The Androids of Tara</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105163800 +0000" stop="20270105170700 +0000">
+    <title>Classic Doctor Who: The Androids of Tara</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105170700 +0000" stop="20270105173500 +0000">
+    <title>Classic Doctor Who: The Androids of Tara</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105173500 +0000" stop="20270105180400 +0000">
+    <title>Classic Doctor Who: The Androids of Tara</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105180400 +0000" stop="20270105183100 +0000">
+    <title>Classic Doctor Who: The Power of Kroll</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105183100 +0000" stop="20270105185900 +0000">
+    <title>Classic Doctor Who: The Power of Kroll</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105185900 +0000" stop="20270105192500 +0000">
+    <title>Classic Doctor Who: The Power of Kroll</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105192500 +0000" stop="20270105195100 +0000">
+    <title>Classic Doctor Who: The Power of Kroll</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105195100 +0000" stop="20270105202000 +0000">
+    <title>Classic Doctor Who: The Armageddon Factor</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105202000 +0000" stop="20270105204800 +0000">
+    <title>Classic Doctor Who: The Armageddon Factor</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105204800 +0000" stop="20270105211700 +0000">
+    <title>Classic Doctor Who: The Armageddon Factor</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105211700 +0000" stop="20270105214600 +0000">
+    <title>Classic Doctor Who: The Armageddon Factor</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105214600 +0000" stop="20270105221500 +0000">
+    <title>Classic Doctor Who: The Armageddon Factor</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105221500 +0000" stop="20270105224500 +0000">
+    <title>Classic Doctor Who: The Armageddon Factor</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105224500 +0000" stop="20270105231300 +0000">
+    <title>Classic Doctor Who: Destiny of the Daleks</title>
+  </programme>
+  <programme channel="DoctorWhoClassic.us" start="20270105231300 +0000" stop="20270105234200 +0000">
+    <title>Classic Doctor Who: Destiny of the Daleks</title>
   </programme>
   <programme channel="AMCThrillers.us" start="20270102014000 +0000" stop="20270102032800 +0000">
     <title>State of Emergency</title>
@@ -4188,44 +3978,44 @@
   <programme channel="AMCThrillers.us" start="20270104184200 +0000" stop="20270104205500 +0000">
     <title>2067</title>
   </programme>
+  <programme channel="AMCThrillers.us" start="20270104205500 +0000" stop="20270104225800 +0000">
+    <title>God's Country</title>
+  </programme>
   <programme channel="AMCThrillers.us" start="20270104225800 +0000" stop="20270105005000 +0000">
     <title>Way of the Wicked</title>
   </programme>
-  <programme channel="DarkMatterTV.us" start="20270101001100 +0000" stop="20270101020700 +0000">
-    <title>Mother Krampus 2: Slay Ride</title>
+  <programme channel="AMCThrillers.us" start="20270105024400 +0000" stop="20270105042000 +0000">
+    <title>Airborne</title>
   </programme>
-  <programme channel="DarkMatterTV.us" start="20270101020700 +0000" stop="20270101035500 +0000">
-    <title>The Elf</title>
+  <programme channel="AMCThrillers.us" start="20270105042000 +0000" stop="20270105064100 +0000">
+    <title>Infected</title>
   </programme>
-  <programme channel="DarkMatterTV.us" start="20270101035500 +0000" stop="20270101052700 +0000">
-    <title>Slay Belles</title>
+  <programme channel="AMCThrillers.us" start="20270105064100 +0000" stop="20270105083200 +0000">
+    <title>Feral</title>
   </programme>
-  <programme channel="DarkMatterTV.us" start="20270101052700 +0000" stop="20270101070900 +0000">
-    <title>Terrifier</title>
+  <programme channel="AMCThrillers.us" start="20270105083200 +0000" stop="20270105101800 +0000">
+    <title>State of Emergency</title>
   </programme>
-  <programme channel="DarkMatterTV.us" start="20270101070900 +0000" stop="20270101094900 +0000">
-    <title>Terrifier 2</title>
+  <programme channel="AMCThrillers.us" start="20270105120900 +0000" stop="20270105135800 +0000">
+    <title>All Hallows' Eve 2</title>
   </programme>
-  <programme channel="DarkMatterTV.us" start="20270101094900 +0000" stop="20270101113900 +0000">
-    <title>Wind Walkers</title>
+  <programme channel="AMCThrillers.us" start="20270105135800 +0000" stop="20270105155400 +0000">
+    <title>The Pact II</title>
   </programme>
-  <programme channel="DarkMatterTV.us" start="20270101113900 +0000" stop="20270101142300 +0000">
-    <title>I Saw the Devil</title>
+  <programme channel="AMCThrillers.us" start="20270105155400 +0000" stop="20270105172700 +0000">
+    <title>Nobody Gets Out Alive</title>
   </programme>
-  <programme channel="DarkMatterTV.us" start="20270101142300 +0000" stop="20270101161800 +0000">
-    <title>We Have Always Lived in the Castle</title>
+  <programme channel="AMCThrillers.us" start="20270105172700 +0000" stop="20270105193300 +0000">
+    <title>Come True</title>
   </programme>
-  <programme channel="DarkMatterTV.us" start="20270101161800 +0000" stop="20270101183200 +0000">
-    <title>Let The Right One In</title>
+  <programme channel="AMCThrillers.us" start="20270105193300 +0000" stop="20270105212000 +0000">
+    <title>ATM</title>
   </programme>
-  <programme channel="DarkMatterTV.us" start="20270101183200 +0000" stop="20270101204500 +0000">
-    <title>The Endless</title>
+  <programme channel="AMCThrillers.us" start="20270105212000 +0000" stop="20270105233100 +0000">
+    <title>The Clovehitch Killer</title>
   </programme>
-  <programme channel="DarkMatterTV.us" start="20270101204500 +0000" stop="20270101225900 +0000">
-    <title>We Need to Talk About Kevin</title>
-  </programme>
-  <programme channel="DarkMatterTV.us" start="20270101225900 +0000" stop="20270102003400 +0000">
-    <title>Hallowed Ground</title>
+  <programme channel="AMCThrillers.us" start="20270105233100 +0000" stop="20270106012200 +0000">
+    <title>The Babadook</title>
   </programme>
   <programme channel="DarkMatterTV.us" start="20270102003400 +0000" stop="20270102024800 +0000">
     <title>Marrowbone</title>
@@ -4302,6 +4092,9 @@
   <programme channel="DarkMatterTV.us" start="20270103222300 +0000" stop="20270104002700 +0000">
     <title>St. Agatha</title>
   </programme>
+  <programme channel="DarkMatterTV.us" start="20270104002700 +0000" stop="20270104021700 +0000">
+    <title>The Lodgers</title>
+  </programme>
   <programme channel="DarkMatterTV.us" start="20270104021700 +0000" stop="20270104035000 +0000">
     <title>The Last Exorcist</title>
   </programme>
@@ -4341,83 +4134,35 @@
   <programme channel="DarkMatterTV.us" start="20270104234300 +0000" stop="20270105013300 +0000">
     <title>Monsters in the Closet</title>
   </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101004100 +0000" stop="20270101013600 +0000">
-    <title>The Walking Dead</title>
+  <programme channel="DarkMatterTV.us" start="20270105013300 +0000" stop="20270105032500 +0000">
+    <title>Mermaid Down</title>
   </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101013600 +0000" stop="20270101023000 +0000">
-    <title>The Walking Dead</title>
+  <programme channel="DarkMatterTV.us" start="20270105032500 +0000" stop="20270105050600 +0000">
+    <title>Impossible Monsters</title>
   </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101023000 +0000" stop="20270101032400 +0000">
-    <title>The Walking Dead</title>
+  <programme channel="DarkMatterTV.us" start="20270105050600 +0000" stop="20270105064800 +0000">
+    <title>Terrifier</title>
   </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101032400 +0000" stop="20270101041900 +0000">
-    <title>The Walking Dead</title>
+  <programme channel="DarkMatterTV.us" start="20270105064800 +0000" stop="20270105092800 +0000">
+    <title>Terrifier 2</title>
   </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101041900 +0000" stop="20270101051800 +0000">
-    <title>The Walking Dead</title>
+  <programme channel="DarkMatterTV.us" start="20270105092800 +0000" stop="20270105111800 +0000">
+    <title>Wind Walkers</title>
   </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101051800 +0000" stop="20270101061300 +0000">
-    <title>The Walking Dead</title>
+  <programme channel="DarkMatterTV.us" start="20270105111800 +0000" stop="20270105140200 +0000">
+    <title>I Saw the Devil</title>
   </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101061300 +0000" stop="20270101070900 +0000">
-    <title>The Walking Dead</title>
+  <programme channel="DarkMatterTV.us" start="20270105155700 +0000" stop="20270105181100 +0000">
+    <title>Let The Right One In</title>
   </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101070900 +0000" stop="20270101080500 +0000">
-    <title>The Walking Dead</title>
+  <programme channel="DarkMatterTV.us" start="20270105181100 +0000" stop="20270105202400 +0000">
+    <title>The Endless</title>
   </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101080500 +0000" stop="20270101085900 +0000">
-    <title>The Walking Dead</title>
+  <programme channel="DarkMatterTV.us" start="20270105202400 +0000" stop="20270105223800 +0000">
+    <title>We Need to Talk About Kevin</title>
   </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101085900 +0000" stop="20270101095200 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101095200 +0000" stop="20270101104600 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101104600 +0000" stop="20270101114100 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101114100 +0000" stop="20270101123200 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101123200 +0000" stop="20270101132900 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101132900 +0000" stop="20270101142300 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101142300 +0000" stop="20270101151700 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101151700 +0000" stop="20270101161200 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101161200 +0000" stop="20270101170600 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101170600 +0000" stop="20270101175800 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101175800 +0000" stop="20270101185200 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101185200 +0000" stop="20270101194600 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101194600 +0000" stop="20270101204200 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101204200 +0000" stop="20270101213600 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101213600 +0000" stop="20270101223200 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101223200 +0000" stop="20270101232600 +0000">
-    <title>The Walking Dead</title>
-  </programme>
-  <programme channel="TheWalkingDeadUniverse.us" start="20270101232600 +0000" stop="20270102001900 +0000">
-    <title>The Walking Dead</title>
+  <programme channel="DarkMatterTV.us" start="20270105223800 +0000" stop="20270106001300 +0000">
+    <title>Hallowed Ground</title>
   </programme>
   <programme channel="TheWalkingDeadUniverse.us" start="20270102001900 +0000" stop="20270102011500 +0000">
     <title>The Walking Dead</title>
@@ -4599,6 +4344,9 @@
   <programme channel="TheWalkingDeadUniverse.us" start="20270104051500 +0000" stop="20270104061100 +0000">
     <title>The Walking Dead</title>
   </programme>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270104061100 +0000" stop="20270104070500 +0000">
+    <title>The Walking Dead</title>
+  </programme>
   <programme channel="TheWalkingDeadUniverse.us" start="20270104070500 +0000" stop="20270104080100 +0000">
     <title>The Walking Dead</title>
   </programme>
@@ -4629,6 +4377,9 @@
   <programme channel="TheWalkingDeadUniverse.us" start="20270104151600 +0000" stop="20270104161100 +0000">
     <title>The Walking Dead</title>
   </programme>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270104161100 +0000" stop="20270104170500 +0000">
+    <title>The Walking Dead</title>
+  </programme>
   <programme channel="TheWalkingDeadUniverse.us" start="20270104170500 +0000" stop="20270104180100 +0000">
     <title>The Walking Dead</title>
   </programme>
@@ -4653,53 +4404,80 @@
   <programme channel="TheWalkingDeadUniverse.us" start="20270104232800 +0000" stop="20270105002100 +0000">
     <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101001900 +0000" stop="20270101011400 +0000">
-    <title>Creepshow</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105002100 +0000" stop="20270105011700 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101011400 +0000" stop="20270101020800 +0000">
-    <title>A Creepshow Animated Special</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105011700 +0000" stop="20270105021300 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101020800 +0000" stop="20270101030300 +0000">
-    <title>Creepshow</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105021300 +0000" stop="20270105030700 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101030300 +0000" stop="20270101035700 +0000">
-    <title>Creepshow</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105030700 +0000" stop="20270105035900 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101035700 +0000" stop="20270101045000 +0000">
-    <title>Creepshow</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105035900 +0000" stop="20270105045100 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101045000 +0000" stop="20270101054000 +0000">
-    <title>Creepshow</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105045100 +0000" stop="20270105054300 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101054000 +0000" stop="20270101071600 +0000">
-    <title>The Djinn</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105054300 +0000" stop="20270105063900 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101071600 +0000" stop="20270101085300 +0000">
-    <title>Almost Human</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105063900 +0000" stop="20270105073000 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101085300 +0000" stop="20270101104200 +0000">
-    <title>Berberian Sound Studio</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105073000 +0000" stop="20270105082200 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101104200 +0000" stop="20270101123000 +0000">
-    <title>Downrange</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105082200 +0000" stop="20270105091500 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101123000 +0000" stop="20270101143400 +0000">
-    <title>I Am Not a Serial Killer</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105091500 +0000" stop="20270105101000 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101143400 +0000" stop="20270101164600 +0000">
-    <title>Color Out of Space</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105101000 +0000" stop="20270105110100 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101164600 +0000" stop="20270101183700 +0000">
-    <title>Good Madam</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105115500 +0000" stop="20270105124700 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101183700 +0000" stop="20270101203800 +0000">
-    <title>Vicious Fun</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105124700 +0000" stop="20270105134000 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101203800 +0000" stop="20270101223500 +0000">
-    <title>A Banquet</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105134000 +0000" stop="20270105143200 +0000">
+    <title>The Walking Dead</title>
   </programme>
-  <programme channel="ScaresbyShudder.us" start="20270101223500 +0000" stop="20270102005400 +0000">
-    <title>Superdeep</title>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105143200 +0000" stop="20270105152500 +0000">
+    <title>The Walking Dead</title>
+  </programme>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105152500 +0000" stop="20270105161800 +0000">
+    <title>The Walking Dead</title>
+  </programme>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105161800 +0000" stop="20270105171000 +0000">
+    <title>The Walking Dead</title>
+  </programme>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105171000 +0000" stop="20270105180200 +0000">
+    <title>The Walking Dead</title>
+  </programme>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105180200 +0000" stop="20270105185700 +0000">
+    <title>The Walking Dead</title>
+  </programme>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105185700 +0000" stop="20270105194900 +0000">
+    <title>The Walking Dead</title>
+  </programme>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105194900 +0000" stop="20270105204100 +0000">
+    <title>The Walking Dead</title>
+  </programme>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105213300 +0000" stop="20270105222900 +0000">
+    <title>The Walking Dead</title>
+  </programme>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105222900 +0000" stop="20270105232100 +0000">
+    <title>The Walking Dead</title>
+  </programme>
+  <programme channel="TheWalkingDeadUniverse.us" start="20270105232100 +0000" stop="20270106001100 +0000">
+    <title>The Walking Dead</title>
   </programme>
   <programme channel="ScaresbyShudder.us" start="20270102005400 +0000" stop="20270102022900 +0000">
     <title>The Ranger</title>
@@ -4818,32 +4596,53 @@
   <programme channel="ScaresbyShudder.us" start="20270104222100 +0000" stop="20270104232200 +0000">
     <title>Hell Motel</title>
   </programme>
-  <programme channel="CampSpoopy.us" start="20270101020000 +0000" stop="20270101030000 +0000">
-    <title>Camp Spoopy</title>
+  <programme channel="ScaresbyShudder.us" start="20270104232200 +0000" stop="20270105001500 +0000">
+    <title>Hell Motel</title>
   </programme>
-  <programme channel="CampSpoopy.us" start="20270101030000 +0000" stop="20270101050000 +0000">
-    <title>Camp Spoopy</title>
+  <programme channel="ScaresbyShudder.us" start="20270105011200 +0000" stop="20270105020900 +0000">
+    <title>Hell Motel</title>
   </programme>
-  <programme channel="CampSpoopy.us" start="20270101050000 +0000" stop="20270101080000 +0000">
-    <title>Camp Spoopy</title>
+  <programme channel="ScaresbyShudder.us" start="20270105020900 +0000" stop="20270105030100 +0000">
+    <title>Hell Motel</title>
   </programme>
-  <programme channel="CampSpoopy.us" start="20270101080000 +0000" stop="20270101110000 +0000">
-    <title>Camp Spoopy</title>
+  <programme channel="ScaresbyShudder.us" start="20270105030100 +0000" stop="20270105035300 +0000">
+    <title>Hell Motel</title>
   </programme>
-  <programme channel="CampSpoopy.us" start="20270101110000 +0000" stop="20270101140000 +0000">
-    <title>Camp Spoopy</title>
+  <programme channel="ScaresbyShudder.us" start="20270105035300 +0000" stop="20270105044800 +0000">
+    <title>Hell Motel</title>
   </programme>
-  <programme channel="CampSpoopy.us" start="20270101140000 +0000" stop="20270101170000 +0000">
-    <title>Camp Spoopy</title>
+  <programme channel="ScaresbyShudder.us" start="20270105044800 +0000" stop="20270105054200 +0000">
+    <title>Hell Motel</title>
   </programme>
-  <programme channel="CampSpoopy.us" start="20270101170000 +0000" stop="20270101200000 +0000">
-    <title>Camp Spoopy</title>
+  <programme channel="ScaresbyShudder.us" start="20270105054200 +0000" stop="20270105075200 +0000">
+    <title>Scare Package</title>
   </programme>
-  <programme channel="CampSpoopy.us" start="20270101200000 +0000" stop="20270101230000 +0000">
-    <title>Camp Spoopy</title>
+  <programme channel="ScaresbyShudder.us" start="20270105075200 +0000" stop="20270105095100 +0000">
+    <title>Scare Package II: Rad Chad's Revenge</title>
   </programme>
-  <programme channel="CampSpoopy.us" start="20270101230000 +0000" stop="20270102020000 +0000">
-    <title>Camp Spoopy</title>
+  <programme channel="ScaresbyShudder.us" start="20270105095100 +0000" stop="20270105113000 +0000">
+    <title>All Hallows' Eve 2</title>
+  </programme>
+  <programme channel="ScaresbyShudder.us" start="20270105113000 +0000" stop="20270105131300 +0000">
+    <title>All Hallows' Eve 2</title>
+  </programme>
+  <programme channel="ScaresbyShudder.us" start="20270105131300 +0000" stop="20270105145200 +0000">
+    <title>Almost Human</title>
+  </programme>
+  <programme channel="ScaresbyShudder.us" start="20270105145200 +0000" stop="20270105163700 +0000">
+    <title>Monster Party</title>
+  </programme>
+  <programme channel="ScaresbyShudder.us" start="20270105163700 +0000" stop="20270105181300 +0000">
+    <title>The Ranger</title>
+  </programme>
+  <programme channel="ScaresbyShudder.us" start="20270105181300 +0000" stop="20270105201800 +0000">
+    <title>Wolf Creek 2</title>
+  </programme>
+  <programme channel="ScaresbyShudder.us" start="20270105201800 +0000" stop="20270105221400 +0000">
+    <title>The Sacrifice Game</title>
+  </programme>
+  <programme channel="ScaresbyShudder.us" start="20270105221400 +0000" stop="20270106000100 +0000">
+    <title>It's a Wonderful Knife</title>
   </programme>
   <programme channel="CampSpoopy.us" start="20270102020000 +0000" stop="20270102020700 +0000">
     <title>Muertoons</title>
@@ -4965,6 +4764,9 @@
   <programme channel="CampSpoopy.us" start="20270104022400 +0000" stop="20270104022900 +0000">
     <title>AstroLOLogy</title>
   </programme>
+  <programme channel="CampSpoopy.us" start="20270104022900 +0000" stop="20270104023100 +0000">
+    <title>Om Nom Stories</title>
+  </programme>
   <programme channel="CampSpoopy.us" start="20270104023100 +0000" stop="20270104030000 +0000">
     <title>Francesca and Taydyn's Spoopy Halloween</title>
   </programme>
@@ -4992,74 +4794,29 @@
   <programme channel="CampSpoopy.us" start="20270104230000 +0000" stop="20270105020000 +0000">
     <title>Camp Spoopy</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20270101030000 +0000" stop="20270101034500 +0000">
-    <title>PONTO KPOP - Ano Novo e Melhores de 2026</title>
+  <programme channel="CampSpoopy.us" start="20270105030000 +0000" stop="20270105050000 +0000">
+    <title>Camp Spoopy</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20270101034500 +0000" stop="20270101041500 +0000">
-    <title>Clip-K</title>
+  <programme channel="CampSpoopy.us" start="20270105050000 +0000" stop="20270105080000 +0000">
+    <title>Camp Spoopy</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20270101041500 +0000" stop="20270101044500 +0000">
-    <title>Ponto Pop</title>
+  <programme channel="CampSpoopy.us" start="20270105080000 +0000" stop="20270105110000 +0000">
+    <title>Camp Spoopy</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20270101044500 +0000" stop="20270101051500 +0000">
-    <title>Caliente</title>
+  <programme channel="CampSpoopy.us" start="20270105110000 +0000" stop="20270105140000 +0000">
+    <title>Camp Spoopy</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20270101051500 +0000" stop="20270101052000 +0000">
-    <title>Interferência 80s Drops</title>
+  <programme channel="CampSpoopy.us" start="20270105140000 +0000" stop="20270105170000 +0000">
+    <title>Camp Spoopy</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20270101052000 +0000" stop="20270101052500 +0000">
-    <title>Interferência 80s Drops</title>
+  <programme channel="CampSpoopy.us" start="20270105170000 +0000" stop="20270105200000 +0000">
+    <title>Camp Spoopy</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20270101052500 +0000" stop="20270101053000 +0000">
-    <title>Interferência 80s Drops</title>
+  <programme channel="CampSpoopy.us" start="20270105200000 +0000" stop="20270105230000 +0000">
+    <title>Camp Spoopy</title>
   </programme>
-  <programme channel="PlayTV.br@SD" start="20270101053000 +0000" stop="20270101053500 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101053500 +0000" stop="20270101054000 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101054000 +0000" stop="20270101054500 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101054500 +0000" stop="20270101055000 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101055000 +0000" stop="20270101055500 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101055500 +0000" stop="20270101060000 +0000">
-    <title>Interferência 80s Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101060000 +0000" stop="20270101060500 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101060500 +0000" stop="20270101061000 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101061000 +0000" stop="20270101061500 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101061500 +0000" stop="20270101062000 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101062000 +0000" stop="20270101062500 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101062500 +0000" stop="20270101063000 +0000">
-    <title>Clip-K Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101063000 +0000" stop="20270101063500 +0000">
-    <title>100% Brasil Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101063500 +0000" stop="20270101064000 +0000">
-    <title>100% Brasil Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101064000 +0000" stop="20270101064500 +0000">
-    <title>100% Brasil Drops</title>
-  </programme>
-  <programme channel="PlayTV.br@SD" start="20270101064500 +0000" stop="20270101065000 +0000">
-    <title>100% Brasil Drops</title>
+  <programme channel="CampSpoopy.us" start="20270105230000 +0000" stop="20270106020000 +0000">
+    <title>Camp Spoopy</title>
   </programme>
   <programme channel="PlayTV.br@SD" start="20270101065000 +0000" stop="20270101065500 +0000">
     <title>100% Brasil Drops</title>
@@ -5703,159 +5460,6 @@
   <programme channel="PlayTV.br@SD" start="20270105230000 +0000" stop="20270106030000 +0000">
     <title>Programação PLAY TV</title>
   </programme>
-  <programme channel="GameShowCentral.us" start="20270101004100 +0000" stop="20270101010700 +0000">
-    <title>America Says</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101010700 +0000" stop="20270101013400 +0000">
-    <title>America Says</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101013400 +0000" stop="20270101020000 +0000">
-    <title>America Says</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101020000 +0000" stop="20270101022400 +0000">
-    <title>Common Knowledge</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101022400 +0000" stop="20270101025000 +0000">
-    <title>Common Knowledge</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101025000 +0000" stop="20270101031600 +0000">
-    <title>Idiotest</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101031600 +0000" stop="20270101034200 +0000">
-    <title>Idiotest</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101034200 +0000" stop="20270101040700 +0000">
-    <title>Catch 21</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101040700 +0000" stop="20270101043300 +0000">
-    <title>Catch 21</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101043300 +0000" stop="20270101050000 +0000">
-    <title>Catch 21</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101050000 +0000" stop="20270101052500 +0000">
-    <title>Baggage</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101052500 +0000" stop="20270101055000 +0000">
-    <title>Baggage</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101055000 +0000" stop="20270101061600 +0000">
-    <title>Baggage</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101061600 +0000" stop="20270101064100 +0000">
-    <title>Baggage</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101064100 +0000" stop="20270101070700 +0000">
-    <title>Mind of a Man</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101070700 +0000" stop="20270101073300 +0000">
-    <title>Divided</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101073300 +0000" stop="20270101080000 +0000">
-    <title>Divided</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101080000 +0000" stop="20270101082500 +0000">
-    <title>Baggage</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101082500 +0000" stop="20270101085100 +0000">
-    <title>Baggage</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101085100 +0000" stop="20270101091600 +0000">
-    <title>Baggage</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101091600 +0000" stop="20270101094200 +0000">
-    <title>Baggage</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101094200 +0000" stop="20270101100700 +0000">
-    <title>Mind of a Man</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101100700 +0000" stop="20270101103300 +0000">
-    <title>Divided</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101103300 +0000" stop="20270101110000 +0000">
-    <title>Divided</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101110000 +0000" stop="20270101112400 +0000">
-    <title>25 Words or Less</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101112400 +0000" stop="20270101114900 +0000">
-    <title>25 Words or Less</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101114900 +0000" stop="20270101121700 +0000">
-    <title>Family Feud Favorites</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101121700 +0000" stop="20270101130900 +0000">
-    <title>Minute to Win It</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101130900 +0000" stop="20270101133400 +0000">
-    <title>Person, Place or Thing</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101133400 +0000" stop="20270101135900 +0000">
-    <title>Pictionary</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101135900 +0000" stop="20270101142400 +0000">
-    <title>25 Words or Less</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101142400 +0000" stop="20270101144800 +0000">
-    <title>25 Words or Less</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101144800 +0000" stop="20270101151600 +0000">
-    <title>Family Feud Favorites</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101151600 +0000" stop="20270101160900 +0000">
-    <title>Minute to Win It 1025</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101160900 +0000" stop="20270101163400 +0000">
-    <title>Person, Place or Thing</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101163400 +0000" stop="20270101170000 +0000">
-    <title>Pictionary</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101170000 +0000" stop="20270101175000 +0000">
-    <title>Deal or No Deal</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101175000 +0000" stop="20270101181700 +0000">
-    <title>Flip Side</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101181700 +0000" stop="20270101184200 +0000">
-    <title>People Puzzler</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101184200 +0000" stop="20270101190800 +0000">
-    <title>America Says</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101190800 +0000" stop="20270101193400 +0000">
-    <title>America Says</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101193400 +0000" stop="20270101200000 +0000">
-    <title>America Says</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101200000 +0000" stop="20270101202500 +0000">
-    <title>Common Knowledge</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101202500 +0000" stop="20270101205100 +0000">
-    <title>Common Knowledge</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101205100 +0000" stop="20270101211700 +0000">
-    <title>Idiotest</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101211700 +0000" stop="20270101214300 +0000">
-    <title>Idiotest</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101214300 +0000" stop="20270101220800 +0000">
-    <title>Catch 21</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101220800 +0000" stop="20270101223300 +0000">
-    <title>Catch 21</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101223300 +0000" stop="20270101230000 +0000">
-    <title>Catch 21</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101230000 +0000" stop="20270101235100 +0000">
-    <title>Deal or No Deal</title>
-  </programme>
-  <programme channel="GameShowCentral.us" start="20270101235100 +0000" stop="20270102001700 +0000">
-    <title>Flip Side</title>
-  </programme>
   <programme channel="GameShowCentral.us" start="20270102001700 +0000" stop="20270102004200 +0000">
     <title>People Puzzler</title>
   </programme>
@@ -6261,6 +5865,9 @@
   <programme channel="GameShowCentral.us" start="20270104112500 +0000" stop="20270104115100 +0000">
     <title>Emogenius</title>
   </programme>
+  <programme channel="GameShowCentral.us" start="20270104115100 +0000" stop="20270104121800 +0000">
+    <title>Emogenius</title>
+  </programme>
   <programme channel="GameShowCentral.us" start="20270104121800 +0000" stop="20270104124300 +0000">
     <title>Get A Clue</title>
   </programme>
@@ -6333,71 +5940,158 @@
   <programme channel="GameShowCentral.us" start="20270104235000 +0000" stop="20270105001700 +0000">
     <title>Flip Side</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101005900 +0000" stop="20270101015900 +0000">
-    <title>Primetime</title>
+  <programme channel="GameShowCentral.us" start="20270105001700 +0000" stop="20270105004300 +0000">
+    <title>People Puzzler</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101015900 +0000" stop="20270101025900 +0000">
-    <title>Primetime</title>
+  <programme channel="GameShowCentral.us" start="20270105004300 +0000" stop="20270105010900 +0000">
+    <title>America Says</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101025900 +0000" stop="20270101035900 +0000">
-    <title>Primetime</title>
+  <programme channel="GameShowCentral.us" start="20270105010900 +0000" stop="20270105013400 +0000">
+    <title>America Says</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101035900 +0000" stop="20270101050000 +0000">
-    <title>Primetime</title>
+  <programme channel="GameShowCentral.us" start="20270105013400 +0000" stop="20270105020000 +0000">
+    <title>America Says</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101050000 +0000" stop="20270101055200 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105020000 +0000" stop="20270105022500 +0000">
+    <title>Common Knowledge</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101055200 +0000" stop="20270101072500 +0000">
-    <title>Monster Jam Fast Track</title>
+  <programme channel="GameShowCentral.us" start="20270105022500 +0000" stop="20270105025000 +0000">
+    <title>Common Knowledge</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101072500 +0000" stop="20270101081400 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105025000 +0000" stop="20270105031500 +0000">
+    <title>Idiotest</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101081400 +0000" stop="20270101090400 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105031500 +0000" stop="20270105034200 +0000">
+    <title>Idiotest</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101090400 +0000" stop="20270101095600 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105034200 +0000" stop="20270105040800 +0000">
+    <title>Catch 21</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101095600 +0000" stop="20270101104700 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105040800 +0000" stop="20270105043400 +0000">
+    <title>Catch 21</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101104700 +0000" stop="20270101114100 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105043400 +0000" stop="20270105050000 +0000">
+    <title>Catch 21</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101114100 +0000" stop="20270101123000 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105050000 +0000" stop="20270105052500 +0000">
+    <title>Baggage</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101123000 +0000" stop="20270101132000 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105052500 +0000" stop="20270105055100 +0000">
+    <title>Baggage</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101132000 +0000" stop="20270101140900 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105055100 +0000" stop="20270105061600 +0000">
+    <title>Baggage</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101140900 +0000" stop="20270101150200 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105061600 +0000" stop="20270105064100 +0000">
+    <title>Baggage</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101150200 +0000" stop="20270101155400 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105064100 +0000" stop="20270105070700 +0000">
+    <title>Mind of a Man</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101155400 +0000" stop="20270101170700 +0000">
-    <title>Monster Jam Replay</title>
+  <programme channel="GameShowCentral.us" start="20270105070700 +0000" stop="20270105073300 +0000">
+    <title>Divided</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101170700 +0000" stop="20270101175600 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105073300 +0000" stop="20270105080000 +0000">
+    <title>Divided</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101175600 +0000" stop="20270101202500 +0000">
-    <title>Stadium Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105080000 +0000" stop="20270105082500 +0000">
+    <title>Baggage</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101202500 +0000" stop="20270101211600 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105082500 +0000" stop="20270105085000 +0000">
+    <title>Baggage</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101211600 +0000" stop="20270101231200 +0000">
-    <title>Championship Series</title>
+  <programme channel="GameShowCentral.us" start="20270105085000 +0000" stop="20270105091600 +0000">
+    <title>Baggage</title>
   </programme>
-  <programme channel="MonsterJam.us" start="20270101231200 +0000" stop="20270102000600 +0000">
-    <title>World Finals</title>
+  <programme channel="GameShowCentral.us" start="20270105091600 +0000" stop="20270105094100 +0000">
+    <title>Baggage</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105094100 +0000" stop="20270105100700 +0000">
+    <title>Mind of a Man</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105100700 +0000" stop="20270105103300 +0000">
+    <title>Divided</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105103300 +0000" stop="20270105105900 +0000">
+    <title>Divided</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105105900 +0000" stop="20270105112400 +0000">
+    <title>25 Words or Less</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105112400 +0000" stop="20270105114900 +0000">
+    <title>25 Words or Less</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105114900 +0000" stop="20270105121600 +0000">
+    <title>Family Feud Favorites</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105121600 +0000" stop="20270105130900 +0000">
+    <title>Minute to Win It</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105130900 +0000" stop="20270105133400 +0000">
+    <title>Person, Place or Thing</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105133400 +0000" stop="20270105135900 +0000">
+    <title>Pictionary</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105135900 +0000" stop="20270105142400 +0000">
+    <title>25 Words or Less</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105142400 +0000" stop="20270105144900 +0000">
+    <title>25 Words or Less</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105144900 +0000" stop="20270105151600 +0000">
+    <title>Family Feud Favorites</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105151600 +0000" stop="20270105161000 +0000">
+    <title>Minute to Win It</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105161000 +0000" stop="20270105163500 +0000">
+    <title>Person, Place or Thing</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105163500 +0000" stop="20270105170000 +0000">
+    <title>Pictionary</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105170000 +0000" stop="20270105175100 +0000">
+    <title>Deal or No Deal</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105175100 +0000" stop="20270105181700 +0000">
+    <title>Flip Side</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105181700 +0000" stop="20270105184100 +0000">
+    <title>People Puzzler</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105184100 +0000" stop="20270105190700 +0000">
+    <title>America Says</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105190700 +0000" stop="20270105193200 +0000">
+    <title>America Says</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105193200 +0000" stop="20270105195800 +0000">
+    <title>America Says</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105195800 +0000" stop="20270105202400 +0000">
+    <title>Common Knowledge</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105202400 +0000" stop="20270105205000 +0000">
+    <title>Common Knowledge</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105205000 +0000" stop="20270105211600 +0000">
+    <title>Idiotest</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105211600 +0000" stop="20270105214100 +0000">
+    <title>Idiotest</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105214100 +0000" stop="20270105220700 +0000">
+    <title>Catch 21</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105220700 +0000" stop="20270105223300 +0000">
+    <title>Catch 21</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105230000 +0000" stop="20270105234800 +0000">
+    <title>Deal or No Deal</title>
+  </programme>
+  <programme channel="GameShowCentral.us" start="20270105234800 +0000" stop="20270106001400 +0000">
+    <title>Flip Side</title>
   </programme>
   <programme channel="MonsterJam.us" start="20270102000600 +0000" stop="20270102005700 +0000">
     <title>Championship Series</title>
@@ -6594,6 +6288,9 @@
   <programme channel="MonsterJam.us" start="20270104071400 +0000" stop="20270104080300 +0000">
     <title>Championship Series</title>
   </programme>
+  <programme channel="MonsterJam.us" start="20270104080300 +0000" stop="20270104090900 +0000">
+    <title>Monster Jam Replay</title>
+  </programme>
   <programme channel="MonsterJam.us" start="20270104090900 +0000" stop="20270104100200 +0000">
     <title>Primetime</title>
   </programme>
@@ -6645,20 +6342,83 @@
   <programme channel="MonsterJam.us" start="20270104231700 +0000" stop="20270105000800 +0000">
     <title>Championship Series</title>
   </programme>
-  <programme channel="History.br@SD" start="20270101024500 +0000" stop="20270101033500 +0000">
-    <title>Alienígenas do Passado</title>
+  <programme channel="MonsterJam.us" start="20270105000800 +0000" stop="20270105005600 +0000">
+    <title>Championship Series</title>
   </programme>
-  <programme channel="History.br@SD" start="20270101033500 +0000" stop="20270101042000 +0000">
-    <title>Alienígenas do Passado</title>
+  <programme channel="MonsterJam.us" start="20270105005600 +0000" stop="20270105014800 +0000">
+    <title>Championship Series</title>
   </programme>
-  <programme channel="History.br@SD" start="20270101042000 +0000" stop="20270101050500 +0000">
-    <title>Alienígenas do Passado</title>
+  <programme channel="MonsterJam.us" start="20270105014800 +0000" stop="20270105024000 +0000">
+    <title>Championship Series</title>
   </programme>
-  <programme channel="History.br@SD" start="20270101050500 +0000" stop="20270101055000 +0000">
-    <title>Alienígenas do Passado</title>
+  <programme channel="MonsterJam.us" start="20270105024000 +0000" stop="20270105042200 +0000">
+    <title>Monster Jam Fast Track</title>
   </programme>
-  <programme channel="History.br@SD" start="20270101055000 +0000" stop="20270101063500 +0000">
-    <title>Alienígenas do Passado</title>
+  <programme channel="MonsterJam.us" start="20270105042200 +0000" stop="20270105044000 +0000">
+    <title>Best of Monster Jam</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105044000 +0000" stop="20270105050700 +0000">
+    <title>Arena in 30</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105050700 +0000" stop="20270105063900 +0000">
+    <title>Monster Jam Fast Track</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105063900 +0000" stop="20270105073300 +0000">
+    <title>Primetime</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105073300 +0000" stop="20270105080900 +0000">
+    <title>Best of Monster Jam</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105080900 +0000" stop="20270105085200 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105085200 +0000" stop="20270105094400 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105094400 +0000" stop="20270105103300 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105103300 +0000" stop="20270105112100 +0000">
+    <title>Monster Jam Replay</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105112100 +0000" stop="20270105120000 +0000">
+    <title>Best of Monster Jam</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105120000 +0000" stop="20270105125400 +0000">
+    <title>Best of Monster Jam</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105125400 +0000" stop="20270105134500 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105134500 +0000" stop="20270105154000 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105154000 +0000" stop="20270105163000 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105163000 +0000" stop="20270105172200 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105172200 +0000" stop="20270105181100 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105181100 +0000" stop="20270105190400 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105190400 +0000" stop="20270105195300 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105195300 +0000" stop="20270105204500 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105204500 +0000" stop="20270105215000 +0000">
+    <title>World Finals</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105215000 +0000" stop="20270105224200 +0000">
+    <title>Championship Series</title>
+  </programme>
+  <programme channel="MonsterJam.us" start="20270105230900 +0000" stop="20270106000200 +0000">
+    <title>Championship Series</title>
   </programme>
   <programme channel="History.br@SD" start="20270101063500 +0000" stop="20270101072000 +0000">
     <title>Alienígenas do Passado</title>
@@ -7095,87 +6855,6 @@
   <programme channel="History.br@SD" start="20270106024500 +0000" stop="20270106033500 +0000">
     <title>Caçadores de Relíquias</title>
   </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101003100 +0000" stop="20270101010000 +0000">
-    <title>Where Were You?</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101010000 +0000" stop="20270101015900 +0000">
-    <title>King Arthur - The Legend</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101015900 +0000" stop="20270101031200 +0000">
-    <title>Marie Antoinette - The Downfall &amp; Death Of A Queen</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101031200 +0000" stop="20270101034800 +0000">
-    <title>The Road to the Crown - Elizabeth I's Coronation Procession</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101034800 +0000" stop="20270101042600 +0000">
-    <title>The Funeral of Queen Elizabeth IIOne Year On: Key Moments of the Day</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101042600 +0000" stop="20270101045500 +0000">
-    <title>Where Were You?</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101045500 +0000" stop="20270101052400 +0000">
-    <title>Where Were You?</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101052400 +0000" stop="20270101063400 +0000">
-    <title>Churchill: The Road to Victory</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101063400 +0000" stop="20270101070100 +0000">
-    <title>Secrets of the Churchill War Rooms</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101070100 +0000" stop="20270101080200 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101080200 +0000" stop="20270101090000 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101090000 +0000" stop="20270101100100 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101100100 +0000" stop="20270101110200 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101110200 +0000" stop="20270101120300 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101120300 +0000" stop="20270101130300 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101130300 +0000" stop="20270101140400 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101140400 +0000" stop="20270101150400 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101150400 +0000" stop="20270101160400 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101160400 +0000" stop="20270101170400 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101170400 +0000" stop="20270101180400 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101180400 +0000" stop="20270101190400 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101190400 +0000" stop="20270101200400 +0000">
-    <title>World War II In Colour</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101200400 +0000" stop="20270101205700 +0000">
-    <title>1945</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101205700 +0000" stop="20270101214900 +0000">
-    <title>1945</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101214900 +0000" stop="20270101224300 +0000">
-    <title>1945</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101224300 +0000" stop="20270101233500 +0000">
-    <title>1945</title>
-  </programme>
-  <programme channel="HistoryHit.uk@SD" start="20270101233500 +0000" stop="20270102002800 +0000">
-    <title>1945</title>
-  </programme>
   <programme channel="HistoryHit.uk@SD" start="20270102002800 +0000" stop="20270102012800 +0000">
     <title>World War II In Colour</title>
   </programme>
@@ -7380,59 +7059,83 @@
   <programme channel="HistoryHit.uk@SD" start="20270104203600 +0000" stop="20270104213800 +0000">
     <title>America The War Years</title>
   </programme>
+  <programme channel="HistoryHit.uk@SD" start="20270104213800 +0000" stop="20270104224000 +0000">
+    <title>America The War Years</title>
+  </programme>
   <programme channel="HistoryHit.uk@SD" start="20270104224000 +0000" stop="20270105004700 +0000">
     <title>Great American Generals</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101000900 +0000" stop="20270101015800 +0000">
-    <title>State of Firsts</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105004700 +0000" stop="20270105013400 +0000">
+    <title>The Room Where It Happened</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101015800 +0000" stop="20270101033200 +0000">
-    <title>Row Of Life</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105013400 +0000" stop="20270105030500 +0000">
+    <title>1945, The Year That Changed History</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101033200 +0000" stop="20270101042300 +0000">
-    <title>Built Different</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105030500 +0000" stop="20270105035900 +0000">
+    <title>Great Nazi Escape, The</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101042300 +0000" stop="20270101054700 +0000">
-    <title>Dirty Coin</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105035900 +0000" stop="20270105050100 +0000">
+    <title>Nazi Fugitives</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101054700 +0000" stop="20270101071800 +0000">
-    <title>The Hunt for Lady Olive &amp; the German Submarine</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105050100 +0000" stop="20270105055600 +0000">
+    <title>America The War Years</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101071800 +0000" stop="20270101091400 +0000">
-    <title>Six Inches of Soil</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105055600 +0000" stop="20270105065000 +0000">
+    <title>America The War Years</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101091400 +0000" stop="20270101093100 +0000">
-    <title>Silver Rush</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105065000 +0000" stop="20270105075200 +0000">
+    <title>America The War Years</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101093100 +0000" stop="20270101112100 +0000">
-    <title>Loch Ness: They Created a Monster</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105075200 +0000" stop="20270105085400 +0000">
+    <title>America The War Years</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101112100 +0000" stop="20270101122200 +0000">
-    <title>Ship Life</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105085400 +0000" stop="20270105095600 +0000">
+    <title>America The War Years</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101122200 +0000" stop="20270101125000 +0000">
-    <title>A Clawsome Tale</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105095600 +0000" stop="20270105120400 +0000">
+    <title>Great American Generals</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101125000 +0000" stop="20270101140700 +0000">
-    <title>Vanished: The Heather Elvis Case</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105120400 +0000" stop="20270105130600 +0000">
+    <title>Undermining The Nazis: Paris’ Secret Tunnels</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101140700 +0000" stop="20270101145600 +0000">
-    <title>Vanished: The Heather Elvis Case</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105130600 +0000" stop="20270105133400 +0000">
+    <title>In Defence Of The Reich: Hitler's Atlantic Wall</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101145600 +0000" stop="20270101160500 +0000">
-    <title>Vanished: The Heather Elvis Case</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105133400 +0000" stop="20270105140500 +0000">
+    <title>Castles That Made Britain</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101160500 +0000" stop="20270101165900 +0000">
-    <title>Lizzie Borden:  The Case Reopened</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105140500 +0000" stop="20270105144000 +0000">
+    <title>Castles That Made Britain</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101165900 +0000" stop="20270101204900 +0000">
-    <title>Girl Forgotten:  What Happened to Brianna Wells?</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105144000 +0000" stop="20270105152200 +0000">
+    <title>Castles That Made Britain</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101204900 +0000" stop="20270101222900 +0000">
-    <title>Sex Doll Hotel: Broca's Aphasia</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105152200 +0000" stop="20270105154800 +0000">
+    <title>Gwrych Castle: Catastrophe To Celebrity</title>
   </programme>
-  <programme channel="DocumentaryPlus.us@US" start="20270101222900 +0000" stop="20270102002000 +0000">
-    <title>Separated</title>
+  <programme channel="HistoryHit.uk@SD" start="20270105154800 +0000" stop="20270105163000 +0000">
+    <title>Mary, Queen of Scots - Not Just the Tudors... Lates</title>
+  </programme>
+  <programme channel="HistoryHit.uk@SD" start="20270105163000 +0000" stop="20270105171200 +0000">
+    <title>Margaret Beaufort: Mother of the Tudors</title>
+  </programme>
+  <programme channel="HistoryHit.uk@SD" start="20270105171200 +0000" stop="20270105180400 +0000">
+    <title>Henry VIII</title>
+  </programme>
+  <programme channel="HistoryHit.uk@SD" start="20270105180400 +0000" stop="20270105193300 +0000">
+    <title>Henry VIII - The Tudor Tyrant</title>
+  </programme>
+  <programme channel="HistoryHit.uk@SD" start="20270105193300 +0000" stop="20270105203200 +0000">
+    <title>Medieval Fight Book</title>
+  </programme>
+  <programme channel="HistoryHit.uk@SD" start="20270105203200 +0000" stop="20270105211800 +0000">
+    <title>Jane Seymour - Third Wife Of Henry VIII</title>
+  </programme>
+  <programme channel="HistoryHit.uk@SD" start="20270105211800 +0000" stop="20270105221600 +0000">
+    <title>Maya: Ancient Metropolis</title>
+  </programme>
+  <programme channel="HistoryHit.uk@SD" start="20270105221600 +0000" stop="20270105231500 +0000">
+    <title>Maya: Ancient Metropolis</title>
   </programme>
   <programme channel="DocumentaryPlus.us@US" start="20270102002000 +0000" stop="20270102015200 +0000">
     <title>Trapped</title>
@@ -7587,80 +7290,50 @@
   <programme channel="DocumentaryPlus.us@US" start="20270104202700 +0000" stop="20270104215000 +0000">
     <title>Azure Dust</title>
   </programme>
+  <programme channel="DocumentaryPlus.us@US" start="20270104215000 +0000" stop="20270104232200 +0000">
+    <title>Blues on Beale</title>
+  </programme>
   <programme channel="DocumentaryPlus.us@US" start="20270104232200 +0000" stop="20270105010400 +0000">
     <title>Breakthrough</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101030000 +0000" stop="20270101070000 +0000">
-    <title>Bloomberg Originals</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105010400 +0000" stop="20270105015500 +0000">
+    <title>Built Different</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101070000 +0000" stop="20270101110000 +0000">
-    <title>Bloomberg Originals</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105015500 +0000" stop="20270105034500 +0000">
+    <title>The Disappearance of Captain Nairac</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101110000 +0000" stop="20270101113000 +0000">
-    <title>Posthuman</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105034500 +0000" stop="20270105054200 +0000">
+    <title>Six Inches of Soil</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101113000 +0000" stop="20270101120000 +0000">
-    <title>Posthuman</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105054200 +0000" stop="20270105072600 +0000">
+    <title>Never Surrender: A Galaxy Quest Documentary</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101120000 +0000" stop="20270101130000 +0000">
-    <title>An Optimist's Guide to the Planet</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105072600 +0000" stop="20270105085800 +0000">
+    <title>Trapped</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101130000 +0000" stop="20270101140000 +0000">
-    <title>An Optimist's Guide to the Planet</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105085800 +0000" stop="20270105102700 +0000">
+    <title>Behind the Beard: Making Santa Real</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101140000 +0000" stop="20270101150000 +0000">
-    <title>An Optimist's Guide to the Planet</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105102700 +0000" stop="20270105122500 +0000">
+    <title>Praying for Armageddon</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101150000 +0000" stop="20270101160000 +0000">
-    <title>An Optimist's Guide to the Planet</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105122500 +0000" stop="20270105141400 +0000">
+    <title>Code is Law</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101160000 +0000" stop="20270101170000 +0000">
-    <title>An Optimist's Guide to the Planet</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105155700 +0000" stop="20270105175800 +0000">
+    <title>The Assassination and Mrs. Paine</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101170000 +0000" stop="20270101180000 +0000">
-    <title>An Optimist's Guide to the Planet</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105175800 +0000" stop="20270105195700 +0000">
+    <title>Piccadilly</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101180000 +0000" stop="20270101183000 +0000">
-    <title>Bloomberg Primer</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105195700 +0000" stop="20270105214500 +0000">
+    <title>Bear-Like</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101183000 +0000" stop="20270101190000 +0000">
-    <title>Bloomberg Primer</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105214500 +0000" stop="20270105233200 +0000">
+    <title>The Neutron Bomb</title>
   </programme>
-  <programme channel="BloombergOriginals.us" start="20270101190000 +0000" stop="20270101193000 +0000">
-    <title>Bloomberg Primer</title>
-  </programme>
-  <programme channel="BloombergOriginals.us" start="20270101193000 +0000" stop="20270101200000 +0000">
-    <title>Bloomberg Primer</title>
-  </programme>
-  <programme channel="BloombergOriginals.us" start="20270101200000 +0000" stop="20270101203000 +0000">
-    <title>Bloomberg Primer</title>
-  </programme>
-  <programme channel="BloombergOriginals.us" start="20270101203000 +0000" stop="20270101210000 +0000">
-    <title>Bloomberg Primer</title>
-  </programme>
-  <programme channel="BloombergOriginals.us" start="20270101210000 +0000" stop="20270101211500 +0000">
-    <title>How High Speed Traders Made Billions in India</title>
-  </programme>
-  <programme channel="BloombergOriginals.us" start="20270101211500 +0000" stop="20270101213000 +0000">
-    <title>Why China Generates Too Much Power</title>
-  </programme>
-  <programme channel="BloombergOriginals.us" start="20270101213000 +0000" stop="20270101214500 +0000">
-    <title>The World's Most Profitable Subway</title>
-  </programme>
-  <programme channel="BloombergOriginals.us" start="20270101214500 +0000" stop="20270101220000 +0000">
-    <title>Modi's Battle To Clean The Ganges</title>
-  </programme>
-  <programme channel="BloombergOriginals.us" start="20270101220000 +0000" stop="20270101223000 +0000">
-    <title>The Circuit With Emily Chang</title>
-  </programme>
-  <programme channel="BloombergOriginals.us" start="20270101223000 +0000" stop="20270101230000 +0000">
-    <title>The Circuit With Emily Chang</title>
-  </programme>
-  <programme channel="BloombergOriginals.us" start="20270101230000 +0000" stop="20270101233000 +0000">
-    <title>The Circuit With Emily Chang</title>
-  </programme>
-  <programme channel="BloombergOriginals.us" start="20270101233000 +0000" stop="20270102000000 +0000">
-    <title>The Circuit With Emily Chang</title>
+  <programme channel="DocumentaryPlus.us@US" start="20270105233200 +0000" stop="20270106013600 +0000">
+    <title>Sex in the Soviet Union</title>
   </programme>
   <programme channel="BloombergOriginals.us" start="20270102000000 +0000" stop="20270102005900 +0000">
     <title>Take the Lead</title>
@@ -7818,6 +7491,9 @@
   <programme channel="BloombergOriginals.us" start="20270104023000 +0000" stop="20270104033000 +0000">
     <title>Moonshot Conversations</title>
   </programme>
+  <programme channel="BloombergOriginals.us" start="20270104033000 +0000" stop="20270104050000 +0000">
+    <title>System Shock</title>
+  </programme>
   <programme channel="BloombergOriginals.us" start="20270104050000 +0000" stop="20270104110000 +0000">
     <title>Bloomberg Originals</title>
   </programme>
@@ -7833,65 +7509,110 @@
   <programme channel="BloombergOriginals.us" start="20270104230000 +0000" stop="20270105000000 +0000">
     <title>Bloomberg Originals</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101012700 +0000" stop="20270101025600 +0000">
-    <title>Escape From Area 51</title>
+  <programme channel="BloombergOriginals.us" start="20270105000000 +0000" stop="20270105003000 +0000">
+    <title>The Circuit With Emily Chang</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101025600 +0000" stop="20270101040100 +0000">
-    <title>The Skunk Ape Experiments</title>
+  <programme channel="BloombergOriginals.us" start="20270105003000 +0000" stop="20270105010000 +0000">
+    <title>The Circuit With Emily Chang</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101040100 +0000" stop="20270101050500 +0000">
-    <title>Alien Encounters: Roswell</title>
+  <programme channel="BloombergOriginals.us" start="20270105010000 +0000" stop="20270105013000 +0000">
+    <title>The Circuit With Emily Chang</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101050500 +0000" stop="20270101061100 +0000">
-    <title>Into the Cosmos: The Space Race, Mars and Beyond</title>
+  <programme channel="BloombergOriginals.us" start="20270105013000 +0000" stop="20270105015000 +0000">
+    <title>Bloomberg Primer</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101061100 +0000" stop="20270101070200 +0000">
-    <title>Alien Investigation</title>
+  <programme channel="BloombergOriginals.us" start="20270105015000 +0000" stop="20270105021000 +0000">
+    <title>Bloomberg Primer</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101070200 +0000" stop="20270101080400 +0000">
-    <title>Roswell UFO Conspiracy: Unlocked</title>
+  <programme channel="BloombergOriginals.us" start="20270105021000 +0000" stop="20270105023000 +0000">
+    <title>Bloomberg Primer</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101080400 +0000" stop="20270101085900 +0000">
-    <title>Alien Autopsy</title>
+  <programme channel="BloombergOriginals.us" start="20270105023000 +0000" stop="20270105025000 +0000">
+    <title>Bloomberg Primer: Inside the Race to Upgrade Transformers</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101085900 +0000" stop="20270101095500 +0000">
-    <title>Alien Autopsy</title>
+  <programme channel="BloombergOriginals.us" start="20270105025000 +0000" stop="20270105031000 +0000">
+    <title>Bloomberg Primer</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101095500 +0000" stop="20270101104900 +0000">
-    <title>Alien Autopsy</title>
+  <programme channel="BloombergOriginals.us" start="20270105031000 +0000" stop="20270105033000 +0000">
+    <title>Bloomberg Primer</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101104900 +0000" stop="20270101114400 +0000">
-    <title>Alien Autopsy</title>
+  <programme channel="BloombergOriginals.us" start="20270105033000 +0000" stop="20270105040000 +0000">
+    <title>Bloomberg Primer</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101114400 +0000" stop="20270101125100 +0000">
-    <title>Space Race to SpaceX</title>
+  <programme channel="BloombergOriginals.us" start="20270105040000 +0000" stop="20270105043000 +0000">
+    <title>Bloomberg Primer</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101125100 +0000" stop="20270101135700 +0000">
-    <title>The Pentagon UFO Files</title>
+  <programme channel="BloombergOriginals.us" start="20270105043000 +0000" stop="20270105050000 +0000">
+    <title>Bloomberg Primer</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101135700 +0000" stop="20270101150100 +0000">
-    <title>Space Force: The Dawn of Galactic Warfare</title>
+  <programme channel="BloombergOriginals.us" start="20270105050000 +0000" stop="20270105053000 +0000">
+    <title>The Circuit With Emily Chang</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101150100 +0000" stop="20270101161500 +0000">
-    <title>The Interdimensional Connection</title>
+  <programme channel="BloombergOriginals.us" start="20270105053000 +0000" stop="20270105060000 +0000">
+    <title>The Circuit With Emily Chang</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101161500 +0000" stop="20270101171800 +0000">
-    <title>The Roswell Coverup: 75 Years Later</title>
+  <programme channel="BloombergOriginals.us" start="20270105060000 +0000" stop="20270105063000 +0000">
+    <title>The Circuit With Emily Chang</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101171800 +0000" stop="20270101192000 +0000">
-    <title>Gurukulam</title>
+  <programme channel="BloombergOriginals.us" start="20270105063000 +0000" stop="20270105070000 +0000">
+    <title>The Circuit With Emily Chang</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101192000 +0000" stop="20270101204800 +0000">
-    <title>Escape From Area 51</title>
+  <programme channel="BloombergOriginals.us" start="20270105070000 +0000" stop="20270105073000 +0000">
+    <title>The Circuit With Emily Chang</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101204800 +0000" stop="20270101215400 +0000">
-    <title>The Skunk Ape Experiments</title>
+  <programme channel="BloombergOriginals.us" start="20270105073000 +0000" stop="20270105080000 +0000">
+    <title>The Circuit With Emily Chang</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101215400 +0000" stop="20270101225800 +0000">
-    <title>Alien Encounters: Roswell</title>
+  <programme channel="BloombergOriginals.us" start="20270105080000 +0000" stop="20270105081500 +0000">
+    <title>When Employees Turn AI Against the Company</title>
   </programme>
-  <programme channel="Unidentified.us" start="20270101225800 +0000" stop="20270102000400 +0000">
-    <title>Into the Cosmos: The Space Race, Mars and Beyond</title>
+  <programme channel="BloombergOriginals.us" start="20270105081500 +0000" stop="20270105083000 +0000">
+    <title>How Lab-Grown Diamonds Are Upending Botswana</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105083000 +0000" stop="20270105084500 +0000">
+    <title>Modi's Battle To Clean The Ganges</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105084500 +0000" stop="20270105090000 +0000">
+    <title>The World's Most Profitable Subway</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105090000 +0000" stop="20270105093000 +0000">
+    <title>The Future with Hannah Fry</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105093000 +0000" stop="20270105100000 +0000">
+    <title>The Future with Hannah Fry</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105100000 +0000" stop="20270105103000 +0000">
+    <title>The Future with Hannah Fry</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105103000 +0000" stop="20270105110000 +0000">
+    <title>The Future with Hannah Fry</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105110000 +0000" stop="20270105113000 +0000">
+    <title>The Future with Hannah Fry</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105113000 +0000" stop="20270105120000 +0000">
+    <title>The Future with Hannah Fry</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105120000 +0000" stop="20270105150000 +0000">
+    <title>Bloomberg Surveillance Radio</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105150000 +0000" stop="20270105170000 +0000">
+    <title>Bloomberg Intelligence</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105190000 +0000" stop="20270105220000 +0000">
+    <title>The Bloomberg Businessweek</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105220000 +0000" stop="20270105223000 +0000">
+    <title>LEADERS With Francine Lacqua</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105223000 +0000" stop="20270105230000 +0000">
+    <title>LEADERS With Francine Lacqua</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105230000 +0000" stop="20270105233000 +0000">
+    <title>LEADERS With Francine Lacqua</title>
+  </programme>
+  <programme channel="BloombergOriginals.us" start="20270105233000 +0000" stop="20270106000000 +0000">
+    <title>LEADERS With Francine Lacqua</title>
   </programme>
   <programme channel="Unidentified.us" start="20270102000400 +0000" stop="20270102005500 +0000">
     <title>Alien Investigation</title>
@@ -8052,6 +7773,9 @@
   <programme channel="Unidentified.us" start="20270104092600 +0000" stop="20270104102000 +0000">
     <title>Alien Autopsy</title>
   </programme>
+  <programme channel="Unidentified.us" start="20270104102000 +0000" stop="20270104111500 +0000">
+    <title>Alien Autopsy</title>
+  </programme>
   <programme channel="Unidentified.us" start="20270104111500 +0000" stop="20270104122200 +0000">
     <title>Space Race to SpaceX</title>
   </programme>
@@ -8085,248 +7809,65 @@
   <programme channel="Unidentified.us" start="20270104233500 +0000" stop="20270105002600 +0000">
     <title>Alien Investigation</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101135500 +0000" stop="20270101140000 +0000">
-    <title>Idiom kitchen , odc. 2</title>
+  <programme channel="Unidentified.us" start="20270105002600 +0000" stop="20270105012800 +0000">
+    <title>Roswell UFO Conspiracy: Unlocked</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101140000 +0000" stop="20270101141000 +0000">
-    <title>This day in history</title>
+  <programme channel="Unidentified.us" start="20270105012800 +0000" stop="20270105022400 +0000">
+    <title>Alien Autopsy</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101141000 +0000" stop="20270101142500 +0000">
-    <title>Labour of love , odc. 8</title>
+  <programme channel="Unidentified.us" start="20270105022400 +0000" stop="20270105031900 +0000">
+    <title>Alien Autopsy</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101142500 +0000" stop="20270101143000 +0000">
-    <title>What did they say , odc. 30</title>
+  <programme channel="Unidentified.us" start="20270105031900 +0000" stop="20270105041300 +0000">
+    <title>Alien Autopsy</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101143000 +0000" stop="20270101143500 +0000">
-    <title>What did they say , odc. 31</title>
+  <programme channel="Unidentified.us" start="20270105050800 +0000" stop="20270105061500 +0000">
+    <title>Space Race to SpaceX</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101143500 +0000" stop="20270101144500 +0000">
-    <title>Say it yourself , odc. 22</title>
+  <programme channel="Unidentified.us" start="20270105061500 +0000" stop="20270105072200 +0000">
+    <title>The Pentagon UFO Files</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101144500 +0000" stop="20270101150000 +0000">
-    <title>Keep fit , odc. 3</title>
+  <programme channel="Unidentified.us" start="20270105072200 +0000" stop="20270105082500 +0000">
+    <title>Space Force: The Dawn of Galactic Warfare</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101150000 +0000" stop="20270101150500 +0000">
-    <title>Wrong&amp;right , odc. 14</title>
+  <programme channel="Unidentified.us" start="20270105082500 +0000" stop="20270105093900 +0000">
+    <title>The Interdimensional Connection</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101150500 +0000" stop="20270101151000 +0000">
-    <title>Wrong&amp;right , odc. 41</title>
+  <programme channel="Unidentified.us" start="20270105093900 +0000" stop="20270105104200 +0000">
+    <title>The Roswell Coverup: 75 Years Later</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101151000 +0000" stop="20270101153000 +0000">
-    <title>Grammar wise , odc. 22</title>
+  <programme channel="Unidentified.us" start="20270105104200 +0000" stop="20270105124400 +0000">
+    <title>Gurukulam</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101153000 +0000" stop="20270101154000 +0000">
-    <title>English is the key , odc. 10</title>
+  <programme channel="Unidentified.us" start="20270105124400 +0000" stop="20270105141200 +0000">
+    <title>Escape From Area 51</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101154000 +0000" stop="20270101155000 +0000">
-    <title>English is the key , odc. 11</title>
+  <programme channel="Unidentified.us" start="20270105141200 +0000" stop="20270105151800 +0000">
+    <title>The Skunk Ape Experiments</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101155000 +0000" stop="20270101160000 +0000">
-    <title>English is the key , odc. 12</title>
+  <programme channel="Unidentified.us" start="20270105151800 +0000" stop="20270105162200 +0000">
+    <title>Alien Encounters: Roswell</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101160000 +0000" stop="20270101161000 +0000">
-    <title>Simple phrases , odc. 11</title>
+  <programme channel="Unidentified.us" start="20270105162200 +0000" stop="20270105172800 +0000">
+    <title>Into the Cosmos: The Space Race, Mars and Beyond</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101161000 +0000" stop="20270101161500 +0000">
-    <title>Life around , odc. 15</title>
+  <programme channel="Unidentified.us" start="20270105172800 +0000" stop="20270105181900 +0000">
+    <title>Alien Investigation</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101161500 +0000" stop="20270101162000 +0000">
-    <title>Life around , odc. 16</title>
+  <programme channel="Unidentified.us" start="20270105181900 +0000" stop="20270105192100 +0000">
+    <title>Roswell UFO Conspiracy: Unlocked</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101162000 +0000" stop="20270101162500 +0000">
-    <title>Life around , odc. 54</title>
+  <programme channel="Unidentified.us" start="20270105192100 +0000" stop="20270105201600 +0000">
+    <title>Alien Autopsy</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101162500 +0000" stop="20270101163500 +0000">
-    <title>City grammar , odc. 14</title>
+  <programme channel="Unidentified.us" start="20270105201600 +0000" stop="20270105211100 +0000">
+    <title>Alien Autopsy</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101163500 +0000" stop="20270101164000 +0000">
-    <title>Basic lexis , odc. 60</title>
+  <programme channel="Unidentified.us" start="20270105211100 +0000" stop="20270105220600 +0000">
+    <title>Alien Autopsy</title>
   </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101164000 +0000" stop="20270101164500 +0000">
-    <title>Basic lexis , odc. 61</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101164500 +0000" stop="20270101165000 +0000">
-    <title>Sing&amp;spell , odc. 4</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101165000 +0000" stop="20270101165500 +0000">
-    <title>Sing&amp;spell , odc. 5</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101165500 +0000" stop="20270101170000 +0000">
-    <title>Get a call , odc. 16</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101170000 +0000" stop="20270101170500 +0000">
-    <title>Coffee chat , odc. 29</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101170500 +0000" stop="20270101171000 +0000">
-    <title>Coffee chat , odc. 30</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101171000 +0000" stop="20270101171500 +0000">
-    <title>Coffee chat , odc. 55</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101171500 +0000" stop="20270101172000 +0000">
-    <title>Easy talk , odc. 15</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101172000 +0000" stop="20270101173500 +0000">
-    <title>Let's talk , odc. 15</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101173500 +0000" stop="20270101174500 +0000">
-    <title>English in focus , odc. 31</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101174500 +0000" stop="20270101175500 +0000">
-    <title>Words path , odc. 15</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101175500 +0000" stop="20270101180000 +0000">
-    <title>What did they say , odc. 1</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101180000 +0000" stop="20270101180500 +0000">
-    <title>Wrong&amp;right , odc. 57</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101180500 +0000" stop="20270101182000 +0000">
-    <title>English united , odc. 39</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101182000 +0000" stop="20270101183000 +0000">
-    <title>3ways2 , odc. 4</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101183000 +0000" stop="20270101184000 +0000">
-    <title>English in focus , odc. 35</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101184000 +0000" stop="20270101184500 +0000">
-    <title>English 911 2 , odc. 92</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101184500 +0000" stop="20270101185000 +0000">
-    <title>English 911 2 , odc. 93</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101185000 +0000" stop="20270101185500 +0000">
-    <title>English 911 2 , odc. 94</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101185500 +0000" stop="20270101190000 +0000">
-    <title>Idiom kitchen , odc. 3</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101190000 +0000" stop="20270101191500 +0000">
-    <title>The language of business , odc. 15</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101191500 +0000" stop="20270101193000 +0000">
-    <title>The language of business , odc. 16</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101193000 +0000" stop="20270101193500 +0000">
-    <title>Business words , odc. 15</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101193500 +0000" stop="20270101194000 +0000">
-    <title>Business words , odc. 16</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101194000 +0000" stop="20270101194500 +0000">
-    <title>3ways2 , odc. 16</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101194500 +0000" stop="20270101195000 +0000">
-    <title>3ways2 , odc. 17</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101195000 +0000" stop="20270101195500 +0000">
-    <title>Best of the best , odc. 15</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101195500 +0000" stop="20270101200000 +0000">
-    <title>Best of the best , odc. 16</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101200000 +0000" stop="20270101201000 +0000">
-    <title>This day in history</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101201000 +0000" stop="20270101202500 +0000">
-    <title>Labour of love , odc. 8</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101202500 +0000" stop="20270101203000 +0000">
-    <title>What did they say , odc. 30</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101203000 +0000" stop="20270101203500 +0000">
-    <title>What did they say , odc. 31</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101203500 +0000" stop="20270101204500 +0000">
-    <title>Say it yourself , odc. 22</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101204500 +0000" stop="20270101210000 +0000">
-    <title>Keep fit , odc. 3</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101210000 +0000" stop="20270101210500 +0000">
-    <title>Coffee chat , odc. 27</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101210500 +0000" stop="20270101211000 +0000">
-    <title>Coffee chat , odc. 28</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101211000 +0000" stop="20270101211500 +0000">
-    <title>Coffee chat , odc. 54</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101211500 +0000" stop="20270101212000 +0000">
-    <title>Easy talk , odc. 14</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101212000 +0000" stop="20270101213500 +0000">
-    <title>Let's talk , odc. 14</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101213500 +0000" stop="20270101214500 +0000">
-    <title>English in focus , odc. 30</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101214500 +0000" stop="20270101215000 +0000">
-    <title>English 911 2 , odc. 105</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101215000 +0000" stop="20270101220000 +0000">
-    <title>Words path , odc. 14</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101220000 +0000" stop="20270101220500 +0000">
-    <title>Easy talk , odc. 130</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101220500 +0000" stop="20270101221500 +0000">
-    <title>Easy talk , odc. 131</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101221500 +0000" stop="20270101222500 +0000">
-    <title>Digital world , odc. 11</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101222500 +0000" stop="20270101223000 +0000">
-    <title>All about , odc. 31</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101223000 +0000" stop="20270101223500 +0000">
-    <title>All about , odc. 32</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101223500 +0000" stop="20270101224000 +0000">
-    <title>All about , odc. 33</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101224000 +0000" stop="20270101225000 +0000">
-    <title>Here and there , odc. 21</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101225000 +0000" stop="20270101230000 +0000">
-    <title>Here and there , odc. 22</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101230000 +0000" stop="20270101230500 +0000">
-    <title>Wrong&amp;right , odc. 56</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101230500 +0000" stop="20270101232000 +0000">
-    <title>English united , odc. 38</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101232000 +0000" stop="20270101233000 +0000">
-    <title>3ways2 , odc. 2</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101233000 +0000" stop="20270101234000 +0000">
-    <title>English in focus , odc. 34</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101234000 +0000" stop="20270101234500 +0000">
-    <title>English 911 2 , odc. 87</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101234500 +0000" stop="20270101235000 +0000">
-    <title>The power of you , odc. 1</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101235000 +0000" stop="20270101235500 +0000">
-    <title>Idiom kitchen , odc. 30</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270101235500 +0000" stop="20270102000000 +0000">
-    <title>Idiom kitchen , odc. 2</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270102000000 +0000" stop="20270102000500 +0000">
-    <title>Coffee chat , odc. 29</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270102000500 +0000" stop="20270102001000 +0000">
-    <title>Coffee chat , odc. 30</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270102001000 +0000" stop="20270102001500 +0000">
-    <title>Coffee chat , odc. 55</title>
-  </programme>
-  <programme channel="EnglishClubTV.uk" start="20270102001500 +0000" stop="20270102002000 +0000">
-    <title>Easy talk , odc. 15</title>
+  <programme channel="Unidentified.us" start="20270105230100 +0000" stop="20270106000800 +0000">
+    <title>Space Race to SpaceX</title>
   </programme>
   <programme channel="EnglishClubTV.uk" start="20270102002000 +0000" stop="20270102003500 +0000">
     <title>Let's talk , odc. 15</title>
@@ -9384,12 +8925,6 @@
   <programme channel="EnglishClubTV.uk" start="20270104020000 +0000" stop="20270104030000 +0000">
     <title>Wrong&amp;right , odc. 61</title>
   </programme>
-  <programme channel="CanalUOL.br@SD" start="20270101030000 +0000" stop="20270101040000 +0000">
-    <title>UOL News Especial</title>
-  </programme>
-  <programme channel="CanalUOL.br@SD" start="20270101040000 +0000" stop="20270101063000 +0000">
-    <title>íssima Futsal - Brasil x Espanha 08/11</title>
-  </programme>
   <programme channel="CanalUOL.br@SD" start="20270101063000 +0000" stop="20270101070500 +0000">
     <title>Desculpa Alguma Coisa</title>
   </programme>
@@ -9764,15 +9299,6 @@
   </programme>
   <programme channel="CanalUOL.br@SD" start="20270106023000 +0000" stop="20270106030000 +0000">
     <title>Aventura Fotográfica</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270101023000 +0000" stop="20270101043000 +0000">
-    <title>Sem Censura</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270101043000 +0000" stop="20270101053000 +0000">
-    <title>Um Milagre</title>
-  </programme>
-  <programme channel="TVBrasil.br@SD" start="20270101053000 +0000" stop="20270101063000 +0000">
-    <title>Criaturas do Grande Azul</title>
   </programme>
   <programme channel="TVBrasil.br@SD" start="20270101063000 +0000" stop="20270101073000 +0000">
     <title>Especial Economia e Futuro</title>
@@ -10925,45 +10451,6 @@
   </programme>
   <programme channel="CanalGov.br" start="20270106010000 +0000" stop="20270106030000 +0000">
     <title>GOV Destaque</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101133000 +0000" stop="20270101140000 +0000">
-    <title>Zorro</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101140000 +0000" stop="20270101143000 +0000">
-    <title>Mr. Bean</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101143000 +0000" stop="20270101150000 +0000">
-    <title>Família Dinossauros</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101150000 +0000" stop="20270101160000 +0000">
-    <title>Brasil News</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101160000 +0000" stop="20270101174000 +0000">
-    <title>Beleza e Vida</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101174000 +0000" stop="20270101182000 +0000">
-    <title>Zorro</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101182000 +0000" stop="20270101184000 +0000">
-    <title>Agente 86</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101184000 +0000" stop="20270101190000 +0000">
-    <title>Os Três Patetas</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101190000 +0000" stop="20270101203000 +0000">
-    <title>Os Pássaros Feridos</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101203000 +0000" stop="20270101213000 +0000">
-    <title>Investigação Criminal</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101213000 +0000" stop="20270101230000 +0000">
-    <title>Cine RBTV Especial</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101230000 +0000" stop="20270101231500 +0000">
-    <title>Investigação Criminal News</title>
-  </programme>
-  <programme channel="RedeBrasil.br" start="20270101231500 +0000" stop="20270101235500 +0000">
-    <title>Sexta Nobre</title>
   </programme>
   <programme channel="RedeBrasil.br" start="20270101235500 +0000" stop="20270102004500 +0000">
     <title>Os Invasores</title>
